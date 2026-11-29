@@ -380,8 +380,8 @@
       "locationId": "",
       "communityId": "com_verci",
       "description": "We're bringing together the best female founders in NYC with a perfume workshop to design your own signature scent.\nHosts:\nVerci is a workspace and social space in NYC, meticulously curated for founders, artists, and creatives. Learn more at verci.com and read our manifesto at verci.com/manifesto.",
-      "startDate": "2026-12-10T23:00:00Z",
-      "endDate": "2026-12-11T01:30:00Z",
+      "startDate": "2026-12-11T23:00:00Z",
+      "endDate": "2026-12-12T01:30:00Z",
       "category": [
         "technology",
         "innovation",
@@ -644,5 +644,5 @@
       }
     }
   ],
-  "timestamp": "2026-11-28T16:33:53.417018"
+  "timestamp": "2026-11-29T16:42:05.323245"
 }
