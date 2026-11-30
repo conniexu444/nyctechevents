@@ -1,163 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_verci_b84e7935",
-      "name": "Cookie Cafe",
-      "type": "technology",
-      "locationId": "",
-      "communityId": "com_verci",
-      "description": "12th Floor - Cookie pop up from Rising Rose!",
-      "startDate": "2026-11-30T16:00:00Z",
-      "endDate": "2026-11-30T20:00:00Z",
-      "category": [
-        "technology",
-        "innovation",
-        "society",
-        "community"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-f491096e.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/pw0awzff",
-        "original_event_id": "_clr78bb7a90mmhbkdph4amj5c9pkgm20clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Verci Events",
-          "website": "https://luma.com/verci",
-          "instagram": "",
-          "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "Verci Flatiron\nVerci Flatiron, New York, New York",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Verci Events",
-          "url": "https://luma.com/verci",
-          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI3YTkwbW1oYmtkcGg0YW1qNWM5cGtnbTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
-      }
-    },
-    {
-      "id": "evt_gcal_com_verci_cb5efd2c",
-      "name": "BUILD YOUR OWN SPEAKERS",
-      "type": "technology",
-      "locationId": "",
-      "communityId": "com_verci",
-      "description": "Find more information on https://luma.com/verci",
-      "startDate": "2026-12-04T00:00:00Z",
-      "endDate": "2026-12-04T02:00:00Z",
-      "category": [
-        "technology",
-        "innovation",
-        "society",
-        "community"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/verci",
-        "original_event_id": "_cdgmopbm5lp44ki79d736jb5ehbmgebob506atj5dpq76bjcekn6qo8",
-        "organizer": {
-          "name": "Verci Events",
-          "website": "",
-          "instagram": "",
-          "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "https://posh.vip/e/build-your-own-speakers-hosted-by-conner-and-griffin",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWxwNDRraTc5ZDczNmpiNWVoYm1nZWJvYjUwNmF0ajVkcHE3NmJqY2VrbjZxbzggcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
-      }
-    },
-    {
-      "id": "evt_gcal_com_verci_5bf20d90",
-      "name": "Verci x Reunion Bathing Club",
-      "type": "technology",
-      "locationId": "",
-      "communityId": "com_verci",
-      "description": "Join us for an evening at the Bathhouse Flatiron baths led by  Matt, founder of Reunion Bathing Club.\nWe'll spend some time moving between the sauna and cold plunge.\nCome unwind, meet some new people, and ease into the rest of your week.\nVerci is subsidizing 50% of ticket cost.",
-      "startDate": "2026-12-04T00:00:00Z",
-      "endDate": "2026-12-04T02:00:00Z",
-      "category": [
-        "technology",
-        "innovation",
-        "society",
-        "community"
-      ],
-      "price": {
-        "amount": 20.0,
-        "type": "Paid",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-9d68d311.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/au0z3iwd",
-        "original_event_id": "_clr78b9kcd252lqaf9l44pi4dt7n8dq0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Verci Events",
-          "website": "https://luma.com/verci",
-          "instagram": "",
-          "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "Bathhouse Flatiron\nBathhouse Flatiron, New York, New York",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Verci Events",
-          "url": "https://luma.com/verci",
-          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjlrY2QyNTJscWFmOWw0NHBpNGR0N244ZHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_verci_23f5531c",
       "name": "Verci Girls' Night",
       "type": "technology",
@@ -320,12 +163,66 @@
       }
     },
     {
-      "id": "evt_gcal_com_verci_0d294ad0",
-      "name": "Startup Partnerships Dinner w/ Verci and Pearl Talent",
+      "id": "evt_gcal_com_verci_ae95da93",
+      "name": "Verci Movie Club",
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "We\u2019re bringing together the people leading startup partnerships, venture partnerships, and GTM in NYC\u2019s top companies and funds.\nWe'd love to see you there!\nHosts:\nVerci is a workspace and social space in NYC, meticulously curated for founders, artists, and creatives. Learn more at verci.com and read our manifesto at verci.com/manifesto.\nPearl Talent helps venture-backed founders build their companies with high-caliber, global talent. Pearl runs a community of 350+ health tech founders and investors too. More at health-command.com.\nSpace is limited. RSVP to save your spot.",
+      "description": "Welcome to second ever Verci movie club! We will be watching a movie (TBD) and then heading to a cafe / bar nearby to discuss. Verci will cover price of tickets!",
+      "startDate": "2026-12-08T23:00:00Z",
+      "endDate": "2026-12-09T01:00:00Z",
+      "category": [
+        "technology",
+        "innovation",
+        "society",
+        "community"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-ba2196eb.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/qjbm5kiz",
+        "original_event_id": "_clr78bbqdpak6pr6a9ammu9n8po6it20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Verci Events",
+          "website": "https://luma.com/verci",
+          "instagram": "",
+          "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "New York, NY\nNew York, New York",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Verci Events",
+          "url": "https://luma.com/verci",
+          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJxZHBhazZwcjZhOWFtbXU5bjhwbzZpdDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_verci_0d294ad0",
+      "name": "Startup Partnerships Dinner w/ Verci, Pearl Talent, and Harmonic",
+      "type": "technology",
+      "locationId": "",
+      "communityId": "com_verci",
+      "description": "We\u2019re bringing together the people leading startup partnerships, venture partnerships, and GTM in NYC\u2019s top companies and funds.\nWe'd love to see you there!\nHosts:\nVerci is a workspace and social space in NYC, meticulously curated for founders, artists, and creatives. Learn more at verci.com and read our manifesto at verci.com/manifesto.\nPearl Talent helps venture-backed founders build their companies with high-caliber, global talent. Pearl runs a community of 350+ health tech founders and investors too. More at health-command.com.\nHarmonic is the startup intelligence platform trusted by GTM teams like ElevenLabs and Anthropic, as well as thousands of investors from firms including Google Ventures, Founders Fund, and Antler.\nSpace is limited. RSVP to save your spot.",
       "startDate": "2026-12-10T00:00:00Z",
       "endDate": "2026-12-10T02:00:00Z",
       "category": [
@@ -371,6 +268,60 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJoYjUxNmdpaGk4NWJqZXEycWU1cW0yaDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_verci_5bf20d90",
+      "name": "Verci x Reunion Bathing Club",
+      "type": "technology",
+      "locationId": "",
+      "communityId": "com_verci",
+      "description": "Join us for an evening at the Bathhouse Flatiron baths led by  Matt, founder of Reunion Bathing Club.\nWe'll spend some time moving between the sauna and cold plunge.\nCome unwind, meet some new people, and ease into the rest of your week.\nVerci is subsidizing 50% of ticket cost.",
+      "startDate": "2026-12-11T00:00:00Z",
+      "endDate": "2026-12-11T02:00:00Z",
+      "category": [
+        "technology",
+        "innovation",
+        "society",
+        "community"
+      ],
+      "price": {
+        "amount": 20.0,
+        "type": "Paid",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-9d68d311.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/au0z3iwd",
+        "original_event_id": "_clr78b9kcd252lqaf9l44pi4dt7n8dq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Verci Events",
+          "website": "https://luma.com/verci",
+          "instagram": "",
+          "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "Bathhouse Flatiron\nBathhouse Flatiron, New York, New York",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Verci Events",
+          "url": "https://luma.com/verci",
+          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjlrY2QyNTJscWFmOWw0NHBpNGR0N244ZHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
     {
@@ -425,6 +376,60 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFvODVpa2NkcjM5NWg3Z3FqZzcxMG1lamEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_verci_053d9828",
+      "name": "Verci Holiday Party",
+      "type": "technology",
+      "locationId": "",
+      "communityId": "com_verci",
+      "description": "The Verci Holiday Party is coming! \u2744\ufe0f\nJoin the Verci community for a night celebrating the season. More details will be announced soon. Here's the plan for the evening:\n6:00 PM: Decentralized Dining Hall\nThe night starts with dinners hosted at several locations near Verci. Your dining spot will be shared before the event.\n8:30 PM: Holiday Party\nEveryone comes together for the Verci Holiday Party.\nTickets\nPlease get the ticket that matches your plans so we can get a headcount:\nVerci Dining Hall: active Verci members, dining hall only (free)\nVerci Holiday Party: active Verci members, party only (free)\nVerci All Access: active Verci members, both the dining hall and the party (free)\nGuest: guests and non-Verci members, party only ($15)\nWe can't wait to celebrate with you!",
+      "startDate": "2026-12-12T01:30:00Z",
+      "endDate": "2026-12-12T05:30:00Z",
+      "category": [
+        "technology",
+        "innovation",
+        "society",
+        "community"
+      ],
+      "price": {
+        "amount": 15.0,
+        "type": "Paid",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-0db5a937.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/i8gunsil",
+        "original_event_id": "_clr78ba3admjcj2nephn0ora8cskod20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Verci Events",
+          "website": "https://luma.com/verci",
+          "instagram": "",
+          "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "Verci Flatiron\nVerci Flatiron, New York, New York",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Verci Events",
+          "url": "https://luma.com/verci",
+          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmEzYWRtamNqMm5lcGhuMG9yYThjc2tvZDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
     {
@@ -536,6 +541,55 @@
       }
     },
     {
+      "id": "evt_gcal_com_verci_cb5efd2c",
+      "name": "BUILD YOUR OWN SPEAKERS",
+      "type": "technology",
+      "locationId": "",
+      "communityId": "com_verci",
+      "description": "Find more information on https://luma.com/verci",
+      "startDate": "2026-12-16T00:00:00Z",
+      "endDate": "2026-12-16T02:00:00Z",
+      "category": [
+        "technology",
+        "innovation",
+        "society",
+        "community"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/verci",
+        "original_event_id": "_cdgmopbm5lp44ki79d736jb5ehbmgebob506atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Verci Events",
+          "website": "",
+          "instagram": "",
+          "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://posh.vip/e/build-your-own-speakers-hosted-by-conner-and-griffin",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWxwNDRraTc5ZDczNmpiNWVoYm1nZWJvYjUwNmF0ajVkcHE3NmJqY2VrbjZxbzggcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_verci_8f49db5d",
       "name": "Into the Islands: Verci & Pearl Philippines",
       "type": "technology",
@@ -644,5 +698,5 @@
       }
     }
   ],
-  "timestamp": "2026-11-29T16:42:05.323245"
+  "timestamp": "2026-11-30T20:45:44.326689"
 }
