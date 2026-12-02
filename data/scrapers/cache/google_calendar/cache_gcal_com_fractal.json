@@ -1,55 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_0ba1d31b",
-      "name": "Video & Film Creators IRL",
-      "type": "tech",
-      "locationId": "",
-      "communityId": "com_fractal",
-      "description": "Find more information on https://luma.com/nyc-tech",
-      "startDate": "2026-11-30T23:00:00Z",
-      "endDate": "2026-12-01T01:30:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-tech",
-        "original_event_id": "_cdgmopbm5l1jgpqa9hh4qk3o957nem2ldp06atj5dpq76bjcekn6qo8",
-        "organizer": {
-          "name": "Fractal Campus NYC",
-          "website": "",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "https://partiful.com/e/1i8VrNtRaq2SFqDm3sLf?c=rkoRRDTD",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWwxamdwcWE5aGg0cWszbzk1N25lbTJsZHAwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_b2fa884a",
       "name": "\u26a1 Fractal Weekly Demo Party #14 \u26a1",
       "type": "tech",
@@ -155,6 +106,60 @@
           "type": "Person"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFmZGgxNjh0MmZldDZrbWxxNmU1Y25nZTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_9420a3ed",
+      "name": "NYC LC Tech Meet",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "NYC LC Tech Group Meet",
+      "startDate": "2026-12-03T23:00:00Z",
+      "endDate": "2026-12-04T00:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-3255cb2f.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/uojw4ht4",
+        "original_event_id": "_clr78bbfeh746iij8dc4gubhb9s30k20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Cleopatra J",
+          "website": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Cleopatra J",
+          "url": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
+          "image": "https://cdn.lu.ma/avatars-default/avatar_38.png",
+          "type": "Person"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJmZWg3NDZpaWo4ZGM0Z3ViaGI5czMwazIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -678,7 +683,7 @@
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "MERRY SHIPMAS \ud83c\udf84 The nerdiest Christmas hackathon.\nThis is the New York edition, together with Fractal Accelerator. Monday 14 December, 18:00 to 21:00, at Fractal Campus, Brooklyn.\nSanta's evil twin hung something on your tree. It's a laptop. \ud83c\udf81\n...what will you ship before Christmas? Find your first users in 7 days. Meet other builders, build something with AI, and get real people using it before the year ends.\nPRIZES \ud83c\udfc6\n$1,500 in prizes\n\ud83e\udd47 1st place: $1,000 in Nebius Token Factory credits\n\ud83e\udd48 2nd place: $500 in Nebius Token Factory credits\n\u26a1 Every builder who joins gets $100 in OpenAI API credits.\n\ud83c\udf85 More prizes and surprises are still in Santa's sack. Stay tuned. \ud83d\udc40\n\n\nHOW IT WORKS\n\ud83c\udf84 Saturday 12 December: the hackathon opens online, from anywhere.\n\ud83e\udd8c In person: San Francisco and Bangalore on Saturday 12, New York on Monday 14, London on Friday 18.\n\ud83d\udef7 Then 7 days online to ship, until Saturday 19 December, 23:59 PT.\n\ud83c\udf81 Judges to be revealed soon. Keep an eye on your inbox.\nSPONSORED BY\n\ud83d\udfe3 Fetch.ai. Build AI agents and put them in front of users with ASI:One. fetch.ai\n\ud83d\udfe2 OpenAI. The company behind ChatGPT and the GPT models. openai.com\n\ud83d\udc9c Lovable. Build apps and websites by chatting with AI. lovable.dev\n\ud83d\udd35 Nebius. The AI cloud: GPUs and inference to build and run AI. nebius.com\nLAST SEASON \u2744\ufe0f\nStranger Builds, our Halloween hackathon: 1,282 builders signed up and 109 projects shipped. This time, it is Christmas.\n\u26c4 Want to judge or sponsor? Write to hey@nerdconf.com\nJOIN THE OTHER EDITIONS\nSan Francisco: https://luma.com/5623x3ae\nBangalore: https://luma.com/t1bhjc0d\nLondon: https://luma.com/287lbg3w\nOnline: https://luma.com/26pn0mh3\nNERDCONF runs hackathons in San Francisco and around the world, with a global network of 25K+ builders. merryshipmas.com",
+      "description": "MERRY SHIPMAS \ud83c\udf84 The nerdiest Christmas hackathon.\nThis is the New York edition, together with Fractal Accelerator. Monday 14 December, 18:00 to 21:00, at Fractal Campus, Brooklyn.\nSanta's evil twin hung something on your tree. It's a laptop. \ud83c\udf81\n...what will you ship before Christmas? Find your first users in 7 days. Meet other builders, build something with AI, and get real people using it before the year ends.\n\nPRIZES \ud83c\udfc6\n$1,500 in prizes\n\ud83e\udd47 1st place: $1,000 in Nebius Token Factory credits\n\ud83e\udd48 2nd place: $500 in Nebius Token Factory credits\n\u26a1 Every builder who joins gets $100 in OpenAI API credits.\n\ud83c\udf85 More prizes and surprises are still in Santa's sack. Stay tuned. \ud83d\udc40\n\n\n\nHOW IT WORKS\n\ud83c\udf84 Saturday 12 December: the hackathon opens online, from anywhere.\n\ud83e\udd8c In person: San Francisco and Bangalore on Saturday 12, New York on Monday 14, London on Friday 18.\n\ud83d\udef7 Then 7 days online to ship, until Saturday 19 December, 23:59 PT.\n\ud83c\udf81 Judges to be revealed soon. Keep an eye on your inbox.\n\nSPONSORED BY\n\ud83d\udfe3 Fetch.ai. Build AI agents and put them in front of users with ASI:One. fetch.ai\n\ud83d\udfe2 OpenAI. The company behind ChatGPT and the GPT models. openai.com\n\ud83d\udc9c Lovable. Build apps and websites by chatting with AI. lovable.dev\n\ud83d\udd35 Nebius. The AI cloud: GPUs and inference to build and run AI. nebius.com\n\ud83d\udfe1 Linq. One API for every messaging channel, so your agent can text like a human. linqapp.com\n\ud83e\udd80 Shelled AI. Software that builds itself: one prompt in, working software out. shelled.ai\n\ud83d\udfe0 Luxor. Agent cloud: sandboxes for AI agents, fast CI runners and AI code review. luxor.ai\n\nLAST SEASON \u2744\ufe0f\nStranger Builds, our Halloween hackathon: 1,282 builders signed up and 109 projects shipped. This time, it is Christmas.\n\u26c4 Want to judge or sponsor? Write to hey@nerdconf.com\n\nJOIN THE OTHER EDITIONS\nSan Francisco: https://luma.com/5623x3ae\nBangalore: https://luma.com/t1bhjc0d\nLondon: https://luma.com/287lbg3w\nOnline: https://luma.com/26pn0mh3\nNERDCONF runs hackathons in San Francisco and around the world, with a global network of 25K+ builders. merryshipmas.com",
       "startDate": "2026-12-14T23:00:00Z",
       "endDate": "2026-12-15T02:00:00Z",
       "category": [
@@ -696,7 +701,7 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-1a01db01.jpg",
+      "image": "events/luma-event-2cf0fc05.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -1257,6 +1262,114 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_3d94dc73",
+      "name": "Foundations of Political Parties",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This class is for enrollees of the class only.",
+      "startDate": "2027-01-09T16:00:00Z",
+      "endDate": "2027-01-09T18:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-26c6d350.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/maximum-lqgu",
+        "original_event_id": "_clr78bbp8t84al3ma92k2p2q8ha6uiq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Maximum New York",
+          "website": "https://luma.com/maximumnewyork",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Maximum New York",
+          "url": "https://luma.com/maximumnewyork",
+          "image": "https://images.lumacdn.com/calendars/o5/066f5816-f982-46c3-ba46-7ab6b849a05e",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJwOHQ4NGFsM21hOTJrMnAycThoYTZ1aXEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_94550019",
+      "name": "Winter 2027 Orientation",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Welcome to the winter quarter of Maximum New York! This winter will be anchored by cohort 17 of The Foundations of New York and Cohort 3 of Foundations of the Liberal Arts. We will also welcome participants in the \"How to Be a Party Member\" salon, as well as the American history and immigration policy reading groups.\nThe orientation will be a chance to meet other students, meet alumni, meet esteemed guests, see where your class will be held, and have a great time in a lovely space.\nThe approximate order of the evening:\n6:30-7:00pm: arrival (grab a name tag and some snacks)\n~7:00pm: a brief presentation by Daniel from Maximum New York.\n~7:30pm onward: socializing, scheming, and having a great time\nDress code:\nSmart casual or business formal. If you think to yourself \"what does that mean,\" then wear what you think it means, and it'll probably be OK. Some people will be in suits, some people will be in jeans and a button down, some people will have great heels, others smart flats.\n+1s are welcome, just have them register",
+      "startDate": "2027-01-09T23:30:00Z",
+      "endDate": "2027-01-10T01:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-94e605c0.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/95r8k0hl",
+        "original_event_id": "_clr78b9napmkcdhm8lj4mpb2cdj3gtq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Maximum New York",
+          "website": "https://luma.com/maximumnewyork",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Maximum New York",
+          "url": "https://luma.com/maximumnewyork",
+          "image": "https://images.lumacdn.com/calendars/o5/066f5816-f982-46c3-ba46-7ab6b849a05e",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjluYXBta2NkaG04bGo0bXBiMmNkajNndHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_6a5ad911",
       "name": "SideQuest IRL #53",
       "type": "tech",
@@ -1311,6 +1424,168 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_57408db7",
+      "name": "Foundations of New York",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Get up-to-date information at: https://luma.com/nyc-u92s\n\nAddress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Only open to enrollees.\nBrooklyn, NY\nUnited States\n\nHosted by Daniel Golliher",
+      "startDate": "2027-01-11T23:30:00Z",
+      "endDate": "2027-01-12T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a06afa64.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-u92s",
+        "original_event_id": "_clr78bbqd0qlksam9pt4ie2qe4omge20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJxZDBxbGtzYW05cHQ0aWUycWU0b21nZTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_5e7fd4f8",
+      "name": "Foundations of the Liberal Arts",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This is a meeting of The Foundations of the Liberal Arts class, and is only open to enrollees. It will take place in the lounge.",
+      "startDate": "2027-01-12T23:30:00Z",
+      "endDate": "2027-01-13T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a2ea5cca.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-rdm2",
+        "original_event_id": "_clr78bbhd5ol6rqg6lonagbmd5qm2ia0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJoZDVvbDZycWc2bG9uYWdibWQ1cW0yaWEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_394ace64",
+      "name": "Foundations of Political Parties",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This class is for enrollees of the class only.",
+      "startDate": "2027-01-16T16:00:00Z",
+      "endDate": "2027-01-16T18:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-26c6d350.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/ib953p46",
+        "original_event_id": "_clr78bamatlkohb5e9r6sj3adspj2ua0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Maximum New York",
+          "website": "https://luma.com/maximumnewyork",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Maximum New York",
+          "url": "https://luma.com/maximumnewyork",
+          "image": "https://images.lumacdn.com/calendars/o5/066f5816-f982-46c3-ba46-7ab6b849a05e",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFtYXRsa29oYjVlOXI2c2ozYWRzcGoydWEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_f4fb3263",
       "name": "Jhana NYC Meditation",
       "type": "tech",
@@ -1362,6 +1637,114 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJtY2hyMzRrcTY4aG1uY3AzNTg5amo0cnEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_3c1ec664",
+      "name": "Foundations of New York",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Get up-to-date information at: https://luma.com/xvwe7e9w\n\nAddress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Only open to enrollees.\nBrooklyn, NY\nUnited States\n\nHosted by Daniel Golliher",
+      "startDate": "2027-01-18T23:30:00Z",
+      "endDate": "2027-01-19T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a06afa64.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/xvwe7e9w",
+        "original_event_id": "_clr78bbkccpkch3n65kmgkra6hik4lq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJrY2Nwa2NoM242NWttZ2tyYTZoaWs0bHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_48ea65c2",
+      "name": "Foundations of the Liberal Arts",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This is a meeting of The Foundations of the Liberal Arts class, and is only open to enrollees. It will take place in the lounge.",
+      "startDate": "2027-01-19T23:30:00Z",
+      "endDate": "2027-01-20T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a2ea5cca.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/f8m0bqhk",
+        "original_event_id": "_clr78bah6pt66lb3e9d3gui464o6qp20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFoNnB0NjZsYjNlOWQzZ3VpNDY0bzZxcDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -1473,6 +1856,60 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_b80e0125",
+      "name": "Foundations of Political Parties",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This class is for enrollees of the class only.",
+      "startDate": "2027-01-23T16:00:00Z",
+      "endDate": "2027-01-23T18:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-26c6d350.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/7anfd665",
+        "original_event_id": "_clr78bakccq4krq9694kcti588rnira0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Maximum New York",
+          "website": "https://luma.com/maximumnewyork",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Maximum New York",
+          "url": "https://luma.com/maximumnewyork",
+          "image": "https://images.lumacdn.com/calendars/o5/066f5816-f982-46c3-ba46-7ab6b849a05e",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFrY2NxNGtycTk2OTRrY3RpNTg4cm5pcmEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_968cf761",
       "name": "SideQuest IRL #54",
       "type": "tech",
@@ -1524,6 +1961,276 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJmNjE2NDhoMzJmOWdtMmpyMzZ0ajVnZ2EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_bdce1704",
+      "name": "Foundations of New York",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Get up-to-date information at: https://luma.com/8xfr4rvn\n\nAddress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Only open to enrollees.\nBrooklyn, NY\nUnited States\n\nHosted by Daniel Golliher",
+      "startDate": "2027-01-25T23:30:00Z",
+      "endDate": "2027-01-26T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a06afa64.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/8xfr4rvn",
+        "original_event_id": "_clr78bad6587cs9kdpan0choch8nce20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFkNjU4N2NzOWtkcGFuMGNob2NoOG5jZTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_43f78d68",
+      "name": "Foundations of the Liberal Arts",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This is a meeting of The Foundations of the Liberal Arts class, and is only open to enrollees. It will take place in the lounge.",
+      "startDate": "2027-01-26T23:30:00Z",
+      "endDate": "2027-01-27T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a2ea5cca.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/1mz2k7kl",
+        "original_event_id": "_clr78bbkdp44up2q6p8msrj1dtilek20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJrZHA0NHVwMnE2cDhtc3JqMWR0aWxlazIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_13323cc3",
+      "name": "Foundations of Political Parties",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This class is for enrollees of the class only.",
+      "startDate": "2027-01-30T16:00:00Z",
+      "endDate": "2027-01-30T18:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-26c6d350.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/ouv2t14o",
+        "original_event_id": "_clr78bafcpmmej1k6tlmemj49l956ka0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Maximum New York",
+          "website": "https://luma.com/maximumnewyork",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Maximum New York",
+          "url": "https://luma.com/maximumnewyork",
+          "image": "https://images.lumacdn.com/calendars/o5/066f5816-f982-46c3-ba46-7ab6b849a05e",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFmY3BtbWVqMWs2dGxtZW1qNDlsOTU2a2EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_06f871ec",
+      "name": "Foundations of New York",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Get up-to-date information at: https://luma.com/h2g6mx2b\n\nAddress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Only open to enrollees.\nBrooklyn, NY\nUnited States\n\nHosted by Daniel Golliher",
+      "startDate": "2027-02-01T23:30:00Z",
+      "endDate": "2027-02-02T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a06afa64.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/h2g6mx2b",
+        "original_event_id": "_clr78b9h6l9j4sqbd8o6kdqib9km8ia0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjloNmw5ajRzcWJkOG82a2RxaWI5a204aWEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_4cccc630",
+      "name": "Foundations of the Liberal Arts",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This is a meeting of The Foundations of the Liberal Arts class, and is only open to enrollees. It will take place in the lounge.",
+      "startDate": "2027-02-02T23:30:00Z",
+      "endDate": "2027-02-03T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a2ea5cca.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/x4u30c90",
+        "original_event_id": "_clr78bbb71bkqlai69mjcc9j719laia0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJiNzFia3FsYWk2OW1qY2M5ajcxOWxhaWEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -1689,6 +2396,222 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_7f4e6948",
+      "name": "Foundations of New York",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Get up-to-date information at: https://luma.com/se3hmss1\n\nAddress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Only open to enrollees.\nBrooklyn, NY\nUnited States\n\nHosted by Daniel Golliher",
+      "startDate": "2027-02-08T23:30:00Z",
+      "endDate": "2027-02-09T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a06afa64.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/se3hmss1",
+        "original_event_id": "_clr78bbm8t96qgbqf5plcgpja1ljami0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJtOHQ5NnFnYnFmNXBsY2dwamExbGphbWkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_876d5df7",
+      "name": "Foundations of the Liberal Arts",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This is a meeting of The Foundations of the Liberal Arts class, and is only open to enrollees. It will take place in the lounge.",
+      "startDate": "2027-02-09T23:30:00Z",
+      "endDate": "2027-02-10T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a2ea5cca.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/0bc6hhn3",
+        "original_event_id": "_clr78babalhkslqld9m58qrg9dgmojq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFiYWxoa3NscWxkOW01OHFyZzlkZ21vanEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_a8c3dbbd",
+      "name": "Foundations of New York",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Get up-to-date information at: https://luma.com/q8vekosw\n\nAddress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Only open to enrollees.\nBrooklyn, NY\nUnited States\n\nHosted by Daniel Golliher",
+      "startDate": "2027-02-15T23:30:00Z",
+      "endDate": "2027-02-16T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a06afa64.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/q8vekosw",
+        "original_event_id": "_clr78ba66l34shb985anama8695l6si0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE2NmwzNHNoYjk4NWFuYW1hODY5NWw2c2kwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_78964721",
+      "name": "Foundations of the Liberal Arts",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This is a meeting of The Foundations of the Liberal Arts class, and is only open to enrollees. It will take place in the lounge.",
+      "startDate": "2027-02-16T23:30:00Z",
+      "endDate": "2027-02-17T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a2ea5cca.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/u1blw51b",
+        "original_event_id": "_clr78ba98l856l3o9sq66hqi61i44di0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE5OGw4NTZsM285c3E2NmhxaTYxaTQ0ZGkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_75d60c70",
       "name": "Bible-plus-classics reading group, Session 2.6 - Job and Weil: Suffering and affliction",
       "type": "tech",
@@ -1797,6 +2720,222 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_63ed638c",
+      "name": "Foundations of New York",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Get up-to-date information at: https://luma.com/rqoe7c1e\n\nAddress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Only open to enrollees.\nBrooklyn, NY\nUnited States\n\nHosted by Daniel Golliher",
+      "startDate": "2027-02-22T23:30:00Z",
+      "endDate": "2027-02-23T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a06afa64.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/rqoe7c1e",
+        "original_event_id": "_clr78b9m610k6uhpf5nkgha6ckpkkgq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjltNjEwazZ1aHBmNW5rZ2hhNmNrcGtrZ3EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_ad16eea5",
+      "name": "Foundations of the Liberal Arts",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This is a meeting of The Foundations of the Liberal Arts class, and is only open to enrollees. It will take place in the lounge.",
+      "startDate": "2027-02-23T23:30:00Z",
+      "endDate": "2027-02-24T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a2ea5cca.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/oozjn9h4",
+        "original_event_id": "_clr78ba48p74udamb1am2lr8d1cn4si0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE0OHA3NHVkYW1iMWFtMmxyOGQxY240c2kwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_cf393522",
+      "name": "Foundations of New York",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Get up-to-date information at: https://luma.com/8jin3uzf\n\nAddress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Only open to enrollees.\nBrooklyn, NY\nUnited States\n\nHosted by Daniel Golliher",
+      "startDate": "2027-03-01T23:30:00Z",
+      "endDate": "2027-03-02T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a06afa64.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/8jin3uzf",
+        "original_event_id": "_clr78bb7akrn0hjqd18mqub7adq46ia0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI3YWtybjBoanFkMThtcXViN2FkcTQ2aWEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_3cc339d8",
+      "name": "Foundations of the Liberal Arts",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "This is a meeting of The Foundations of the Liberal Arts class, and is only open to enrollees. It will take place in the lounge.",
+      "startDate": "2027-03-02T23:30:00Z",
+      "endDate": "2027-03-03T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-a2ea5cca.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/z8hd3zgq",
+        "original_event_id": "_clr78ba2alj6sea88965ccrj6sqm2u20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "https://luma.com/nyc-tech",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Fractal Campus NYC",
+          "url": "https://luma.com/nyc-tech",
+          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmEyYWxqNnNlYTg4OTY1Y2NyajZzcW0ydTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_30a0fba6",
       "name": "Bible-plus-classics reading group, Session 2.7 - Dostoevsky: Rebellion and temptation",
       "type": "tech",
@@ -1902,6 +3041,60 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjlqZGNzNTZpaWs2OWlrZ2dqNzZwcW5ndDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_e510bf0a",
+      "name": "Maximum Graduation!",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Congratulations, Cohort 17!\nCome and celebrate the end of cohort 17 of The Foundations of New York, and those who successfully completed the final exam. They will receive their MNY credentials and other accolades, and we will all enjoy good company and food.\nThis event will take place in the Lounge.\nRun of show:\n6:00-6:30pm: arrival, food, and socializing\n6:30-6:50pm: presentation of credentials\n6:50-7:30pm (and beyond): enjoy good company\nMNY alumni, friends, and +1s are welcome! Just register on this Luma.",
+      "startDate": "2027-03-13T23:00:00Z",
+      "endDate": "2027-03-14T00:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-672ca1f2.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/y2mwr7y2",
+        "original_event_id": "_clr78bbi8d5kakr69p3j4jj16t0mcl20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Maximum New York",
+          "website": "https://luma.com/maximumnewyork",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Maximum New York",
+          "url": "https://luma.com/maximumnewyork",
+          "image": "https://images.lumacdn.com/calendars/o5/066f5816-f982-46c3-ba46-7ab6b849a05e",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJpOGQ1a2FrcjY5cDNqNGpqMTZ0MG1jbDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -2445,5 +3638,5 @@
       }
     }
   ],
-  "timestamp": "2026-11-30T20:45:34.606804"
+  "timestamp": "2026-12-02T05:16:46.234600"
 }

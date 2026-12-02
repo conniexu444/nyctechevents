@@ -1,112 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_nyc_resistor_b1455423",
-      "name": "Public Craft Night Mondays and Thursdays!",
-      "type": "hackerspace",
-      "locationId": "loc_nyc_resistor",
-      "communityId": "com_nyc_resistor",
-      "description": "RSVP https://www.eventbrite.com/e/public-craft-night-mondays-and-thursdays-tickets-1992098772053\n\nLearn, make and share at NYC Resistor (all events18+)Note this event is 18+\nWelcome to Craft Night! Masks are now OPTIONAL at all our Craft Nights, Mondays and Thursdays. Your RSVP here is much appreciated so we can notify you of any covid contact after the fact, but is not required. Come on out, bring your freinds, and stay safe out there! Looking for a masks-on version of Craft Night? Check out Masks-On Craft Night!\nNYC Resistor is open to the public for Craft Nights every Monday and Thursday from 6:30-9:30 PM! Come bring your current crafting project and work on it with other artists, crafters, and makers of all kinds. Resistors do everything from costumes to electronics to visual arts to woodworking; people and crafting projects of all sorts are enthusiastically welcome. We are a proactively inclusive space, and prioritize creating opportunities for the whole community to engage with our events, across all identities of race, creed, ethnicity, age, religion, gender, gender identity, sexual orientation, physical appearance, and ability; please read our Code of Conduct to familiarize yourself with our community's values before attending.\n",
-      "startDate": "2026-11-30T18:30:00-05:00",
-      "endDate": "2026-11-30T21:30:00-05:00",
-      "category": [
-        "hackerspace",
-        "maker",
-        "hardware",
-        "electronics",
-        "laser cutting",
-        "3d printing",
-        "microcontrollers",
-        "robotics"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": true,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://www.eventbrite.com/e/public-craft-night-mondays-and-thursdays-tickets-1992098772053",
-        "original_event_id": "0au2lakcl2vb7744hj4vkq52ap_20261130T233000Z",
-        "organizer": {
-          "name": "NYCResistor",
-          "website": "",
-          "instagram": "",
-          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "NYC Resistor\n87 Third Avenue\nBrooklyn, NY 11217",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": false,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=MGF1Mmxha2NsMnZiNzc0NGhqNHZrcTUyYXBfMjAyNjExMzBUMjMzMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn"
-      }
-    },
-    {
-      "id": "evt_gcal_com_nyc_resistor_1f6d1436",
-      "name": "Resistor Tuesday Members Meeting",
-      "type": "hackerspace",
-      "locationId": "loc_nyc_resistor",
-      "communityId": "com_nyc_resistor",
-      "description": "See the #members voice channel on discord.",
-      "startDate": "2026-12-01T20:00:00-05:00",
-      "endDate": "2026-12-01T21:00:00-05:00",
-      "category": [
-        "hackerspace",
-        "maker",
-        "hardware",
-        "electronics",
-        "laser cutting",
-        "3d printing",
-        "microcontrollers",
-        "robotics"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": null,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://www.google.com/calendar/event?eid=cDRmMTAwMWFucDFnaWlqazBpajJtNjM2djFfMjAyNjEyMDJUMDEwMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn",
-        "original_event_id": "p4f1001anp1giijk0ij2m636v1_20261202T010000Z",
-        "organizer": {
-          "name": "NYCResistor",
-          "website": "",
-          "instagram": "",
-          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "87 3rd Ave",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": false,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=cDRmMTAwMWFucDFnaWlqazBpajJtNjM2djFfMjAyNjEyMDJUMDEwMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn"
-      }
-    },
-    {
       "id": "evt_gcal_com_nyc_resistor_037105d1",
       "name": "Soldering Workshop: Make an LED Tile",
       "type": "hackerspace",
@@ -531,14 +425,14 @@
       }
     },
     {
-      "id": "evt_gcal_com_nyc_resistor_c6f3cf90",
-      "name": "Stitch Witches - sewing circle event",
+      "id": "evt_gcal_com_nyc_resistor_97bb6444",
+      "name": "Religious Robots - Already Among Us!",
       "type": "hackerspace",
       "locationId": "loc_nyc_resistor",
       "communityId": "com_nyc_resistor",
-      "description": "Kate and Keegan are gonna have a donation based sewing hangout. Will write copy and make flyer eventually",
-      "startDate": "2026-12-09T18:30:00-05:00",
-      "endDate": "2026-12-09T22:30:00-05:00",
+      "description": "RSVP https://www.eventbrite.com/e/religious-robots-already-among-us-tickets-2005671675974\n\nWhile the automation of religion may sound like science fiction, come hear a talk about religious robots already out working in the world.While the automation of religion may sound like science fiction, examples exist of physical religious robots already built and spanning most major religions. Religious robots confront us about the boundaries of personhood, and can provide insights of on the intersections of technology, spirituality, and society. In this talk, you will hear about the real world robots, and hopefully it will inspire as many new questions as it answers.\nThe suggested donation for this talk is $10.\nKari Love taught a class called \"Considering Religious Robots\" for a couple of years at NYU-ITP, and decided to do an encore session of this informal talk after requests from non-students.\nAs with all NYC Resistor events, this class is 18+ and governed by our Code of Conduct. The Code of Conduct, as well as accessibility information, can be found at www.nycresistor.com/participate/. Please note that refunds must be requested 24 hours in advance. If you have any questions, please email classes@nycresistor.com.\n",
+      "startDate": "2026-12-09T19:00:00-05:00",
+      "endDate": "2026-12-09T21:00:00-05:00",
       "category": [
         "hackerspace",
         "maker",
@@ -550,20 +444,20 @@
         "robotics"
       ],
       "price": {
-        "amount": 0,
-        "type": "Free",
+        "amount": 10.0,
+        "type": "Paid",
         "currency": "USD",
-        "details": ""
+        "details": "See event description for pricing details"
       },
       "capacity": null,
-      "registrationRequired": null,
+      "registrationRequired": true,
       "tags": [],
       "image": "",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
-        "source_url": "https://www.google.com/calendar/event?eid=MGg0czBpajZiOW5qaG8zdW5kOGFndWR0Z2cgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw",
-        "original_event_id": "0h4s0ij6b9njho3und8agudtgg",
+        "source_url": "https://www.eventbrite.com/e/religious-robots-already-among-us-tickets-2005671675974",
+        "original_event_id": "8jc5lql1p3rf8j7togfnmdkpdg",
         "organizer": {
           "name": "NYCResistor",
           "website": "",
@@ -572,7 +466,7 @@
         },
         "venue": {
           "name": "",
-          "address": "",
+          "address": "NYC Resistor\n87 Third Avenue\nBrooklyn, NY 11217",
           "type": "Offline"
         },
         "speakers": [],
@@ -580,7 +474,7 @@
         "featured": false,
         "luma_source": false,
         "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=MGg0czBpajZiOW5qaG8zdW5kOGFndWR0Z2cgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=OGpjNWxxbDFwM3JmOGo3dG9nZm5tZGtwZGcgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
       }
     },
     {
@@ -634,59 +528,6 @@
         "luma_source": false,
         "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=MnNrbnZoMzU0cmMxc3YwcHVwYTdoMzM4ZzYgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
-      }
-    },
-    {
-      "id": "evt_gcal_com_nyc_resistor_493d4b5f",
-      "name": "HOLD: Kari class",
-      "type": "hackerspace",
-      "locationId": "loc_nyc_resistor",
-      "communityId": "com_nyc_resistor",
-      "description": "",
-      "startDate": "2026-12-11T18:00:00-05:00",
-      "endDate": "2026-12-11T21:00:00-05:00",
-      "category": [
-        "hackerspace",
-        "maker",
-        "hardware",
-        "electronics",
-        "laser cutting",
-        "3d printing",
-        "microcontrollers",
-        "robotics"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": null,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://www.google.com/calendar/event?eid=MWxta2U1N2FkMTN0amFiZGxwMGYybTJsYXUgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw",
-        "original_event_id": "1lmke57ad13tjabdlp0f2m2lau",
-        "organizer": {
-          "name": "NYCResistor",
-          "website": "",
-          "instagram": "",
-          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": false,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=MWxta2U1N2FkMTN0amFiZGxwMGYybTJsYXUgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
       }
     },
     {
@@ -793,6 +634,59 @@
         "luma_source": false,
         "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=M3NqZjIwbm1lYzlvNzhsNjFyMTNjb3BwaTUgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
+      }
+    },
+    {
+      "id": "evt_gcal_com_nyc_resistor_9f53153e",
+      "name": "Jewelry Making: Intro to Wire-Wrapping",
+      "type": "hackerspace",
+      "locationId": "loc_nyc_resistor",
+      "communityId": "com_nyc_resistor",
+      "description": "RSVP https://www.eventbrite.com/e/jewelry-making-intro-to-wire-wrapping-tickets-2005705660623\n\nLearn wrapped loops with metal wire to connect beaded components by making  earrings, and these same skills can be applied to other jewelry.In this class you'll learn how to make wrapped loops with metal wire to connect beaded components. While we'll learn by making a pair of earrings, these same skills can be applied to make pendants, necklaces, and bracelets.You'll leave with a pair of earrings, ready to wear! A wonderful gift for a loved one (or yourself \u2728).No prior experience necessary. All materials and tools will be provided.\n\nYour instructor:\nJewelry Maker, Teacher &amp; EnthusiastHi! I\u2019m Jewel (yes, the name worked out haha) and I love handmade jewelry. I\u2019ve been making jewelry since I was little, and teaching since 2017.I teach 1-on-1 lessons and group classes to adults and children independently as well as through Beads of Paradise in Union Square, and Lunessa, a fine jewelry boutique formerly located in SoHo, now offering jewelry making parties throughout the city.\nAs with all NYC Resistor events, this class is 18+ and governed by our Code of Conduct. The Code of Conduct, as well as accessibility information, can be found at www.nycresistor.com/participate/. Please note that refunds must be requested 24 hours in advance. If you have any questions, please email classes@nycresistor.com.\n",
+      "startDate": "2026-12-12T15:00:00-05:00",
+      "endDate": "2026-12-12T17:30:00-05:00",
+      "category": [
+        "hackerspace",
+        "maker",
+        "hardware",
+        "electronics",
+        "laser cutting",
+        "3d printing",
+        "microcontrollers",
+        "robotics"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": true,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://www.eventbrite.com/e/jewelry-making-intro-to-wire-wrapping-tickets-2005705660623",
+        "original_event_id": "b9sqvcb179hd9j8eife0es9toc",
+        "organizer": {
+          "name": "NYCResistor",
+          "website": "",
+          "instagram": "",
+          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "NYC Resistor\n87 Third Avenue\nBrooklyn, NY 11217",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": false,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=YjlzcXZjYjE3OWhkOWo4ZWlmZTBlczl0b2MgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
       }
     },
     {
@@ -1164,6 +1058,59 @@
         "luma_source": false,
         "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=NnNxM2NjMWpjb3AzY2I5ZzY1ajM0YjlrY2NwajBiYjE3MHM2NmJiNmM1aTYyYzFoNmtxNjZwMWxjNCBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn"
+      }
+    },
+    {
+      "id": "evt_gcal_com_nyc_resistor_b0504f3f",
+      "name": "Pseudonymous Identities with Tails OS",
+      "type": "hackerspace",
+      "locationId": "loc_nyc_resistor",
+      "communityId": "com_nyc_resistor",
+      "description": "RSVP https://www.eventbrite.com/e/pseudonymous-identities-with-tails-os-tickets-2005670447299\n\nLearn an operating system that lets you keep a secret online identity in a USB drive to keep your daytime and internet identities separate.Learn an operating system that lets you keep a secret online identity in a USB drive to keep your daytime and internet identities separate.\nIn this hands-on workshop, we\u2019ll cover an introduction to using Tails, an operating system that will let you keep a secret online identity in a USB drive. Aside from its worst-case-scenario-protection security design, Tails routes all internet traffic through Tor, a global anonymity network, which allows anyone to use the internet without correlating what you do on the internet to your daytime identity. We'll be setting up Tails USB drives, encrypted/persistent storage, as well as some of the general operational security practices around that.\nUSB drives will be provided but you'll need to bring an Intel-based PC (no Chromebooks, no Macs) to run Tails.\nThis class will be taught by NYC Resistor member David Huerta. David Huerta is an artist and technologist whose work includes digital security education, cybersecurity reporting, and a nascent creative practice. When he's not doing that he's reading security vulnerability disclosures and not-so-silently judging the technologies affected.\nThis is a masks optional event.\nAs with all NYC Resistor events, this class is 18+ and governed by our Code of Conduct. The Code of Conduct, as well as accessibility information, can be found at https://www.nycresistor.com/participate/.\n",
+      "startDate": "2026-12-18T19:00:00-05:00",
+      "endDate": "2026-12-18T21:00:00-05:00",
+      "category": [
+        "hackerspace",
+        "maker",
+        "hardware",
+        "electronics",
+        "laser cutting",
+        "3d printing",
+        "microcontrollers",
+        "robotics"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": true,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://www.eventbrite.com/e/pseudonymous-identities-with-tails-os-tickets-2005670447299",
+        "original_event_id": "sdrv8ase23dt2luhj9p72u6jls",
+        "organizer": {
+          "name": "NYCResistor",
+          "website": "",
+          "instagram": "",
+          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "NYC Resistor\n87 Third Avenue\nBrooklyn, NY 11217",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": false,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=c2Rydjhhc2UyM2R0Mmx1aGo5cDcydTZqbHMgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
       }
     },
     {
@@ -3075,6 +3022,59 @@
       }
     },
     {
+      "id": "evt_gcal_com_nyc_resistor_53849936",
+      "name": "HOLD: NYCResistor Ham Radio Club",
+      "type": "hackerspace",
+      "locationId": "loc_nyc_resistor",
+      "communityId": "com_nyc_resistor",
+      "description": "RSVP <a href=\"https://www.google.com/url?q=https://www.eventbrite.com/e/nycresistor-ham-radio-club-tickets-1633091463529&amp;sa=D&amp;source=calendar&amp;usd=2&amp;usg=AOvVaw3Ao7TJYPc7NCA6qgohNL9r\" target=\"_blank\">https://www.eventbrite.com/e/nycresistor-ham-radio-club-tickets-1633091463529</a>\n\nMonthly Amateur Radio club meeting of NYCResistorRadio curious? Join the NYC Resistor Ham Radio Club (call sign N2YCR) for our open and regular meetings, the 4th Wednesday of each month from 8:00 \u2013 9:30 pm at NYC Resistor (87 3rd Avenue, 4th Floor).\nThe amateur radio hobby has something for everyone, from Morse code to modern digital modes. Bring projects you&#39;re working on, gear to fix, problems that puzzle you, outings you&#39;d like to organize, or just yourself to meet &amp; greet your friendly local hams. Drop by the #n2ycr channel in Discord any time to say hi.\nYou do not need to be a member of Resistor to be a member of the club, nor do you need to be a licensed amateur radio operator (though of course we hope you&#39;ll become licensed with our help).\nWe aim to create an inclusive, encouraging, and diverse environment to bring together Brooklyn&#39;s radio hackers, antenna experimenters, shortwave listeners, toroid winders, satellite chasers, and balloon launchers.\nCome make some noise in the weird and wonderful medium of radio!This is a masks optional event.\nAs with all NYC Resistor events, this class is 18+ and governed by our Code of Conduct. The Code of Conduct, as well as accessibility information, can be found at <a href=\"https://www.google.com/url?q=http://www.nycresistor.com/participate/&amp;sa=D&amp;source=calendar&amp;usd=2&amp;usg=AOvVaw1KjqvDX0BT9uwK1dxqguEJ\" target=\"_blank\">www.nycresistor.com/participate/</a>.\nPlease note that refunds must be requested 24 hours in advance. If you have any questions, please email <a href=\"mailto:classes@nycresistor.com\" target=\"_blank\">classes@nycresistor.com</a>.\n",
+      "startDate": "2027-01-27T20:00:00-05:00",
+      "endDate": "2027-01-27T22:00:00-05:00",
+      "category": [
+        "hackerspace",
+        "maker",
+        "hardware",
+        "electronics",
+        "laser cutting",
+        "3d printing",
+        "microcontrollers",
+        "robotics"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": true,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://www.eventbrite.com/e/nycresistor-ham-radio-club-tickets-1633091463529",
+        "original_event_id": "31ajol8bfhjjmlkv5l9bh4ih27",
+        "organizer": {
+          "name": "NYCResistor",
+          "website": "",
+          "instagram": "",
+          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "NYC Resistor, 87 3rd Ave, Brooklyn, NY 11217, USA",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": false,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=MzFham9sOGJmaGpqbWxrdjVsOWJoNGloMjcgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
+      }
+    },
+    {
       "id": "evt_gcal_com_nyc_resistor_025e4047",
       "name": "Public Craft Night Mondays and Thursdays!",
       "type": "hackerspace",
@@ -3868,7 +3868,60 @@
         "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=NHZibnA3MmRyczBwanI3djQxMG11aDNkaTRfMjAyNzAyMTFUMjMzMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn"
       }
+    },
+    {
+      "id": "evt_gcal_com_nyc_resistor_65853de4",
+      "name": "Ham radio In-person exam session",
+      "type": "hackerspace",
+      "locationId": "loc_nyc_resistor",
+      "communityId": "com_nyc_resistor",
+      "description": "<a href=\"https://www.google.com/url?q=https://ham.study/sessions/N2YCR/all&amp;sa=D&amp;source=calendar&amp;ust=1776728715410359&amp;usg=AOvVaw229iicLGqHchkN_tl2hZ90\" target=\"_blank\">https://ham.study/sessions/N2YCR/all</a>",
+      "startDate": "2027-02-14T12:00:00-05:00",
+      "endDate": "2027-02-14T13:00:00-05:00",
+      "category": [
+        "hackerspace",
+        "maker",
+        "hardware",
+        "electronics",
+        "laser cutting",
+        "3d printing",
+        "microcontrollers",
+        "robotics"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": null,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://www.google.com/calendar/event?eid=YzVobTZvcjRjOHEzYWI5Zzcwcm00YjlrNmtxMzZiYjI2a3M2MmI5aGNkaDM0ZDFpY2NxajZjMWo2OF8yMDI3MDIxNFQxNzAwMDBaIHAybTJhdjlkaHJoNG4xdWI3amxzYzY4czdvQGc",
+        "original_event_id": "c5hm6or4c8q3ab9g70rm4b9k6kq36bb26ks62b9hcdh34d1iccqj6c1j68_20270214T170000Z",
+        "organizer": {
+          "name": "NYCResistor",
+          "website": "",
+          "instagram": "",
+          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": false,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=YzVobTZvcjRjOHEzYWI5Zzcwcm00YjlrNmtxMzZiYjI2a3M2MmI5aGNkaDM0ZDFpY2NxajZjMWo2OF8yMDI3MDIxNFQxNzAwMDBaIHAybTJhdjlkaHJoNG4xdWI3amxzYzY4czdvQGc"
+      }
     }
   ],
-  "timestamp": "2026-11-30T20:45:35.238436"
+  "timestamp": "2026-12-02T05:16:46.602442"
 }
