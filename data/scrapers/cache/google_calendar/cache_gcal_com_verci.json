@@ -168,7 +168,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Get up-to-date information at: https://luma.com/qjbm5kiz\n\nAddress:\nCheck event page for more details.\n\nHosted by Verci",
+      "description": "Welcome to second ever Verci movie club! We will be watching a movie (TBD) and then heading to a cafe / bar nearby to discuss. Verci will cover price of tickets!",
       "startDate": "2026-12-08T23:00:00Z",
       "endDate": "2026-12-09T01:00:00Z",
       "category": [
@@ -178,15 +178,15 @@
         "community"
       ],
       "price": {
-        "amount": 0,
+        "amount": 0.0,
         "type": "Free",
         "currency": "USD",
-        "details": ""
+        "details": "General Admission"
       },
       "capacity": null,
-      "registrationRequired": null,
+      "registrationRequired": false,
       "tags": [],
-      "image": "",
+      "image": "events/luma-event-ba2196eb.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -194,20 +194,25 @@
         "original_event_id": "_clr78bbqdpak6pr6a9ammu9n8po6it20clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Verci Events",
-          "website": "",
+          "website": "https://luma.com/verci",
           "instagram": "",
           "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
         },
         "venue": {
           "name": "",
-          "address": "https://luma.com/event/evt-znUCgfRUky7Fpit",
+          "address": "New York, NY\nNew York, New York",
           "type": "Offline"
         },
         "speakers": [],
         "social_links": [],
         "featured": false,
         "luma_source": true,
-        "luma_host": null,
+        "luma_host": {
+          "name": "Verci Events",
+          "url": "https://luma.com/verci",
+          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
+          "type": "Organization"
+        },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJxZHBhazZwcjZhOWFtbXU5bjhwbzZpdDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
@@ -217,7 +222,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Get up-to-date information at: https://luma.com/wfeslrgy\n\nAddress:\nCheck event page for more details.\n\nHosted by Verci",
+      "description": "Stripe x ElevenLabs Daytime Caf\u00e9 at Verci is a series for founders and builders to get their best work done around others.\n\u2615\ufe0f More Details:\nEnjoy our open desk, free-flowing workspace with both comfortable couches and high speed internet to get your work done at Verci Flatiron.\nUse our stunning rooftop to meet others or to work, where drinks and city views create the perfect backdrop for conversations.\nDrink a range of (free) specialty coffees, teas, and matchas crafted by expert baristas at the bar.\nWhether you're wrapping up projects, sparking collaborations, or simply seeking a change of scenery, the space adapts to your needs - from quiet concentration corners to communal tables designed for conversation.\nIMPORTANT: Please select a approximate arrival time so that we understand capacity limits for the space throughout the night.\n\ud83c\udf75 The hosts:\n\u27a1\ufe0f Stripe builds programmable financial services. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Headquartered in San Francisco and Dublin, the company aims to increase the GDP of the internet.\n\u27a1\ufe0f About\u00a0ElevenLabs\nElevenLabs\u00a0is transforming how we interact with technology through Voice AI. ElevenLabs is an AI audio research company that empowers developers to integrate lifelike speech into their applications. It offers tools like Text-to-Speech, Voice Cloning, and Dubbing, delivering high-quality speech with natural intonation and inflections. Backed by APIs, SDKs, and voice agents, ElevenLabs makes it simple to give voice to your projects and drive user engagement. Founders can get free credits via the\u00a0ElevenLab Startup Grant Program.\n\u27a1\ufe0f Verci is a workspace and social space in NYC, meticulously curated for founders, artists, and creatives. Learn more at verci.com and read our manifesto at verci.com/manifesto.",
       "startDate": "2026-12-09T15:30:00Z",
       "endDate": "2026-12-09T22:00:00Z",
       "category": [
@@ -227,15 +232,15 @@
         "community"
       ],
       "price": {
-        "amount": 0,
+        "amount": 0.0,
         "type": "Free",
         "currency": "USD",
-        "details": ""
+        "details": "General Admission"
       },
       "capacity": null,
-      "registrationRequired": null,
+      "registrationRequired": false,
       "tags": [],
-      "image": "",
+      "image": "events/luma-event-308dba09.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -243,20 +248,25 @@
         "original_event_id": "_clr78ba8dcp7ejhmb1rkmp9j9ork8ca0clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Verci Events",
-          "website": "",
+          "website": "https://luma.com/verci",
           "instagram": "",
           "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
         },
         "venue": {
           "name": "",
-          "address": "https://luma.com/event/evt-Hk2wN6XwKe3N7D1",
+          "address": "New York, New York",
           "type": "Offline"
         },
         "speakers": [],
         "social_links": [],
         "featured": false,
         "luma_source": true,
-        "luma_host": null,
+        "luma_host": {
+          "name": "Verci Events",
+          "url": "https://luma.com/verci",
+          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
+          "type": "Organization"
+        },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE4ZGNwN2VqaG1iMXJrbXA5ajlvcms4Y2EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
@@ -315,7 +325,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Get up-to-date information at: https://luma.com/au0z3iwd\n\nAddress:\nBathhouse Flatiron\nNew York, NY\nUnited States\n\nHosted by Verci",
+      "description": "Get up-to-date information at: https://luma.com/au0z3iwd\n\nAddress:\nBathhouse Flatiron\nNew York, NY\nUnited States\n\nHosted by Verci & Matt",
       "startDate": "2026-12-11T00:00:00Z",
       "endDate": "2026-12-11T02:00:00Z",
       "category": [
@@ -800,5 +810,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-02T05:16:53.464823"
+  "timestamp": "2026-12-03T09:43:49.307294"
 }

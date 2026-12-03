@@ -1,114 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_b2fa884a",
-      "name": "\u26a1 Fractal Weekly Demo Party #14 \u26a1",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "sunset pizza & drinks, & a showcase of strange and beautiful side projects, hobbies, + creations \ud83e\udeb4\u2728\u26a1\ud83c\udfa8\ndemos will be 3 min long\nsignup here \u2b07\ufe0f\u2b07\ufe0f\u2b07\ufe0f\nhttps://docs.google.com/forms/d/1e0LasZbhF_K0e33uibC7gLtDUhyorBGUFP5yBfqIsGQ/viewform\ndemos of all kinds welcome, come share whatever you're most proud of\n~\n6:30 to 7:00pm - pizza & sunset \ud83c\udf05\ud83c\udf55\n7:00 to 7:30pm - \u26a1 demos \u26a1\n7:30pm onwards - hang out\n~\n+1s welcome",
-      "startDate": "2026-12-02T23:30:00Z",
-      "endDate": "2026-12-03T02:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-e0bfcd4c.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-xrir",
-        "original_event_id": "_clr78baaed9l8t9lcl9m2grfdl0k6kq0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Fractal Campus NYC",
-          "website": "https://luma.com/nyc-tech",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Fractal Campus NYC",
-          "url": "https://luma.com/nyc-tech",
-          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFhZWQ5bDh0OWxjbDltMmdyZmRsMGs2a3EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
-      "id": "evt_gcal_com_fractal_851676ad",
-      "name": "Bible-plus-classics reading group returns(!!!) with Session 2.1: Creation and corruption",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "Welcome back! / Start here!\n\nAt long last, we will resume our discussion group where we pair Bible passages with classic literature and philosophy. No beliefs required!\nWe will be kicking off Season Two at the very beginning with Genesis chapters 1-4, alongside a few other texts about new beginnings.\nOur sessions will run for about 2 hours, with a break in the middle. These events are free of tuition, but you must own a physical Bible, and you will be required to purchase or borrow some more books as we go along.\nExact readings for this session\nPlease prepare by reading the excerpts described in the season doc under \"Session 1: Creation and corruption\". For this first session, the texts are all free online.\nAltogether, these readings may take you about an hour:\nhttps://docs.google.com/document/d/1IBA5ctBYNK-uiWrO3WCykldqZeRhrVXZd5QRaZ12DMU/edit?tab=t.0#heading=h.bs12mvcmdjcg\nMore about \"Season Two: Trials and Suffering\"\nIn this second season, we\u2019ll cover a variety of stories about trials and suffering. On the Bible side, there will be heavy doses of Genesis and Job, along with many other Old and New Testament episodes. From the wider canon, we\u2019ll get perspectives from the likes of Borges, Oscar Wilde, Kierkegaard, Kafka, Simone Weil, Dostoevsky, Boethius, Nietzsche, Flannery O\u2019Connor, and more. As a capstone, we will conclude with multiple sessions on Melville\u2019s Moby-Dick.\nThis theme will last us through May 2027, with sessions roughly every other Wednesday.\nUnlike in Season One, which served mainly as an introduction to the Bible itself, Season Two will lean more heavily on the \u201cclassics\u201d half of our quest. The reading load will be heavier and more modern.",
-      "startDate": "2026-12-03T00:00:00Z",
-      "endDate": "2026-12-03T02:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-6a5dab27.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/k4fp2c2i",
-        "original_event_id": "_clr78bafdh168t2fet6kmlq6e5cnge20clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Stephen W",
-          "website": "https://luma.com/user/usr-1A7fx6TpGwu6xSO",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Stephen W",
-          "url": "https://luma.com/user/usr-1A7fx6TpGwu6xSO",
-          "image": "https://cdn.lu.ma/avatars-default/avatar_36.png",
-          "type": "Person"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFmZGgxNjh0MmZldDZrbWxxNmU1Y25nZTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_9420a3ed",
       "name": "NYC LC Tech Meet",
       "type": "tech",
@@ -3638,5 +3530,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-02T05:16:46.234600"
+  "timestamp": "2026-12-03T09:43:42.826877"
 }
