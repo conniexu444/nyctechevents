@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_south_park_commons_dad6e70e",
-      "name": "Fireside Chat with Richard Socher, Recursive",
-      "type": "technology",
-      "locationId": "",
-      "communityId": "com_south_park_commons",
-      "description": "Join SPC's  Pretraining Forum for a fireside chat with Recursive CEO Richard Socher.\nRichard Socher is the CEO and co-founder of Recursive, a company building self-improving superintelligence to automate knowledge discovery, and the CEO and co-founder of You.com, a web search infrastructure provider for AI. He is also the co-founder and managing partner at AIX Ventures. Richard previously served as chief scientist and EVP at Salesforce, having joined through the 2016 acquisition of his first AI startup MetaMind. He is widely recognized as having brought neural networks into the field of natural language processing, inventing the most widely used word vectors, contextual vectors and prompt engineering. He earned his Ph.D. in computer science from Stanford University, where he also served as an adjunct professor. He has over 250,000 citations. He is the author of the national bestseller, The Eureka Machine: Why AI Is the Key to Unlocking a New Era of Scientific Discoveries.\nAgenda: \n1:30pm\u2014Doors Open\n2:00pm-3:00pm\u2014Fireside Chat\n\nAbout South Park Commons (SPC)\nSPC is a technical community and venture fund dedicated to helping founders, researchers, and technologists figure out what to work on next\u2014what we call the -1 to 0 stage of your career. We believe this is best accomplished in the most talent-dense community possible.\nSPC events are open to members, alumni, and special guests of the community. The best way to join events at SPC is to apply for SPC membership.\n*Please note doors close at event start time and we are unable to accommodate pending, waitlist, or late arrivals.",
-      "startDate": "2026-12-03T21:30:00Z",
-      "endDate": "2026-12-03T23:00:00Z",
-      "category": [
-        "technology",
-        "innovation",
-        "learning",
-        "community"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-6471bd3d.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/recursive-spc",
-        "original_event_id": "_clr78ba2ctnmmd2ldh4j4hqo6t0keq20clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "South Park Commons",
-          "website": "https://luma.com/southparkcommons-events",
-          "instagram": "",
-          "email": "bfptu3ajdae5cc2k16cvs1amenbft762@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "San Francisco, CA\nSan Francisco, California",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "South Park Commons",
-          "url": "https://luma.com/southparkcommons-events",
-          "image": "https://images.lumacdn.com/calendars/zd/801eab25-f945-44b2-8d32-29a455bd485d",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmEyY3RubW1kMmxkaDRqNGhxbzZ0MGtlcTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgYmZwdHUzYWpkYWU1Y2MyazE2Y3ZzMWFtZW5iZnQ3NjJAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_south_park_commons_c7cb1773",
       "name": "Early Biotech Playbook: Fireside Chat with Medicilon",
       "type": "technology",
@@ -217,5 +163,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-03T09:43:45.458997"
+  "timestamp": "2026-12-04T16:36:41.847887"
 }

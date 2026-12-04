@@ -99,6 +99,114 @@
       }
     },
     {
+      "id": "evt_gcal_com_effective_altruism_nyc_342d6ab6",
+      "name": "EA NYC Holiday Party!",
+      "type": "effective altruism",
+      "locationId": "",
+      "communityId": "com_effective_altruism_nyc",
+      "description": "Join EA NYC on Friday, December 11 for our annual holiday gathering to wrap up the year with the community! Connect with fellow effective altruists, reflect on the impact we've made together in 2026, and celebrate the season with free vegan food and great conversation. Whether you've been part of the community for years or are just getting started, come share in the warmth and camaraderie as we head into the new year.",
+      "startDate": "2026-12-11T18:30:00-05:00",
+      "endDate": "2026-12-11T22:00:00-05:00",
+      "category": [
+        "effective altruism",
+        "impact",
+        "philosophy",
+        "community"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-34601aaa.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/9sq1tan7",
+        "original_event_id": "4j1frtn4kjkeoao0pnanmf6fe5",
+        "organizer": {
+          "name": "EA NYC",
+          "website": "https://luma.com/calendar/cal-vnPGs6DwV4F2m8X",
+          "instagram": "",
+          "email": "hbvetqf5h1pd0of0vn6uvphqts@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "26 Broadway\n26 Broadway, New York, New York",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "EA NYC",
+          "url": "https://luma.com/calendar/cal-vnPGs6DwV4F2m8X",
+          "image": "https://cdn.lu.ma/avatars-default/community_avatar_4.png",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=NGoxZnJ0bjRramtlb2FvMHBuYW5tZjZmZTUgaGJ2ZXRxZjVoMXBkMG9mMHZuNnV2cGhxdHNAZw"
+      }
+    },
+    {
+      "id": "evt_gcal_com_effective_altruism_nyc_be6e3e24",
+      "name": "EA NYC Vegan Dim Sum",
+      "type": "effective altruism",
+      "locationId": "",
+      "communityId": "com_effective_altruism_nyc",
+      "description": "Please join EA NYC for our last monthly vegan dim sum of 2026!\n- All are welcome! - Cost per meal: variable, likely $25-$30 - If you\u2019d like to attend but have any concerns, please get in touch with Megan\nJoin for an EA NYC community favorite: tasty and affordable vegan dim sum!",
+      "startDate": "2026-12-19T13:00:00-05:00",
+      "endDate": "2026-12-19T15:00:00-05:00",
+      "category": [
+        "effective altruism",
+        "impact",
+        "philosophy",
+        "community"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-97fb11c5.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/rfyt5hoo",
+        "original_event_id": "1ia91bmlst9a98gvr86b4fgiha",
+        "organizer": {
+          "name": "EA NYC",
+          "website": "https://luma.com/calendar/cal-vnPGs6DwV4F2m8X",
+          "instagram": "",
+          "email": "hbvetqf5h1pd0of0vn6uvphqts@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "Bodhi Kosher Vegetarian Restaurant\nBodhi Kosher Vegetarian Restaurant, New York, New York",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "EA NYC",
+          "url": "https://luma.com/calendar/cal-vnPGs6DwV4F2m8X",
+          "image": "https://cdn.lu.ma/avatars-default/community_avatar_4.png",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=MWlhOTFibWxzdDlhOThndnI4NmI0ZmdpaGEgaGJ2ZXRxZjVoMXBkMG9mMHZuNnV2cGhxdHNAZw"
+      }
+    },
+    {
       "id": "evt_gcal_com_effective_altruism_nyc_6dcf9679",
       "name": "John Snow's Birthday!",
       "type": "effective altruism",
@@ -638,5 +746,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-03T09:43:23.390307"
+  "timestamp": "2026-12-04T16:35:58.707341"
 }

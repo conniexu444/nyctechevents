@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_9420a3ed",
-      "name": "NYC LC Tech Meet",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "NYC LC Tech Group Meet",
-      "startDate": "2026-12-03T23:00:00Z",
-      "endDate": "2026-12-04T00:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-3255cb2f.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/uojw4ht4",
-        "original_event_id": "_clr78bbfeh746iij8dc4gubhb9s30k20clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Cleopatra J",
-          "website": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Cleopatra J",
-          "url": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
-          "image": "https://cdn.lu.ma/avatars-default/avatar_38.png",
-          "type": "Person"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJmZWg3NDZpaWo4ZGM0Z3ViaGI5czMwazIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_58542da7",
       "name": "Private Event",
       "type": "tech",
@@ -261,12 +207,12 @@
       }
     },
     {
-      "id": "evt_gcal_com_fractal_5ea0a748",
-      "name": "\u26a1 Fractal Weekly Demo Party #15 \u26a1",
+      "id": "evt_gcal_com_fractal_67452b9a",
+      "name": "Fractal Town Hall",
       "type": "tech",
-      "locationId": "loc_fractal",
+      "locationId": "",
       "communityId": "com_fractal",
-      "description": "sunset pizza & drinks, & a showcase of strange and beautiful side projects, hobbies, + creations \ud83e\udeb4\u2728\u26a1\ud83c\udfa8\ndemos will be 3 min long\nsignup here \u2b07\ufe0f\u2b07\ufe0f\u2b07\ufe0f\nhttps://docs.google.com/forms/d/1NxEGK7f0ci0Cfpt3rtCEjyvuVTIdh415-eEjbw67d6k/viewform\ndemos of all kinds welcome, come share whatever you're most proud of\n~\n6:30 to 7:00pm - pizza & sunset \ud83c\udf05\ud83c\udf55\n7:00 to 7:30pm - \u26a1 demos \u26a1\n7:30pm onwards - hang out\n~\n+1s welcome",
+      "description": "\ud83d\udce3 new news \u203c\ufe0f hear whats new in fractal?\n\ud83d\udc7d spectacular demos \ud83c\udfa8 what are people working on?\n\ud83d\udde3\ufe0f mind blowing talk \ud83e\udd2f have your mind blown by a mystery speaker.......\n(free for Fractal Campus co-working members)\n\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\nDINNER WILL BE SERVED !!!  VEGETARIAN FRIENDLY !!!",
       "startDate": "2026-12-09T23:30:00Z",
       "endDate": "2026-12-10T02:00:00Z",
       "category": [
@@ -276,20 +222,20 @@
         "education"
       ],
       "price": {
-        "amount": 0.0,
-        "type": "Free",
+        "amount": 20.8,
+        "type": "Paid",
         "currency": "USD",
         "details": "General Admission"
       },
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-e0bfcd4c.jpg",
+      "image": "events/luma-event-6d92d1a4.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-5xqm",
-        "original_event_id": "_clr78bbi8l26sp268hl4uiaka5hmodi0clr6arjkecn6ot9edlgg",
+        "source_url": "https://luma.com/nyc-l8l3",
+        "original_event_id": "_clr78bb661rkcga88p24icq6f596mt20clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Fractal Campus NYC",
           "website": "https://luma.com/nyc-tech",
@@ -297,8 +243,8 @@
           "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
         },
         "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "name": "",
+          "address": "Fractal NYC, 111 Conselyea St, Floor 2, Brooklyn, NY 11211",
           "type": "Offline"
         },
         "speakers": [],
@@ -311,7 +257,7 @@
           "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
           "type": "Organization"
         },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJpOGwyNnNwMjY4aGw0dWlha2E1aG1vZGkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI2NjFya2NnYTg4cDI0aWNxNmY1OTZtdDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -575,7 +521,7 @@
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "MERRY SHIPMAS \ud83c\udf84 The nerdiest Christmas hackathon.\nThis is the New York edition, together with Fractal Accelerator. Monday 14 December, 18:00 to 21:00, at Fractal Campus, Brooklyn.\nSanta's evil twin hung something on your tree. It's a laptop. \ud83c\udf81\n...what will you ship before Christmas? Find your first users in 7 days. Meet other builders, build something with AI, and get real people using it before the year ends.\n\nPRIZES \ud83c\udfc6\n$1,500 in prizes\n\ud83e\udd47 1st place: $1,000 in Nebius Token Factory credits\n\ud83e\udd48 2nd place: $500 in Nebius Token Factory credits\n\u26a1 Every builder who joins gets $100 in OpenAI API credits.\n\ud83c\udf85 More prizes and surprises are still in Santa's sack. Stay tuned. \ud83d\udc40\n\n\n\nHOW IT WORKS\n\ud83c\udf84 Saturday 12 December: the hackathon opens online, from anywhere.\n\ud83e\udd8c In person: San Francisco and Bangalore on Saturday 12, New York on Monday 14, London on Friday 18.\n\ud83d\udef7 Then 7 days online to ship, until Saturday 19 December, 23:59 PT.\n\ud83c\udf81 Judges to be revealed soon. Keep an eye on your inbox.\n\nSPONSORED BY\n\ud83d\udfe3 Fetch.ai. Build AI agents and put them in front of users with ASI:One. fetch.ai\n\ud83d\udfe2 OpenAI. The company behind ChatGPT and the GPT models. openai.com\n\ud83d\udc9c Lovable. Build apps and websites by chatting with AI. lovable.dev\n\ud83d\udd35 Nebius. The AI cloud: GPUs and inference to build and run AI. nebius.com\n\ud83d\udfe1 Linq. One API for every messaging channel, so your agent can text like a human. linqapp.com\n\ud83e\udd80 Shelled AI. Software that builds itself: one prompt in, working software out. shelled.ai\n\ud83d\udfe0 Luxor. Agent cloud: sandboxes for AI agents, fast CI runners and AI code review. luxor.ai\n\nLAST SEASON \u2744\ufe0f\nStranger Builds, our Halloween hackathon: 1,282 builders signed up and 109 projects shipped. This time, it is Christmas.\n\u26c4 Want to judge or sponsor? Write to hey@nerdconf.com\n\nJOIN THE OTHER EDITIONS\nSan Francisco: https://luma.com/5623x3ae\nBangalore: https://luma.com/t1bhjc0d\nLondon: https://luma.com/287lbg3w\nOnline: https://luma.com/26pn0mh3\nNERDCONF runs hackathons in San Francisco and around the world, with a global network of 25K+ builders. merryshipmas.com",
+      "description": "MERRY SHIPMAS \ud83c\udf84 The nerdiest Christmas hackathon.\nThis is the New York edition, together with Fractal Accelerator. Monday 14 December, 18:00 to 21:00, at Fractal Campus, Brooklyn.\nSanta's evil twin hung something on your tree. It's a laptop. \ud83c\udf81\n...what will you ship before Christmas? Find your first users in 7 days. Meet other builders, build something with AI, and get real people using it before the year ends.\n\nPRIZES \ud83c\udfc6\n$1,500 in prizes\n\ud83e\udd47 1st place: $1,000 in Nebius Token Factory credits\n\ud83e\udd48 2nd place: $500 in Nebius Token Factory credits\n\u26a1 Every builder who joins gets $100 in OpenAI API credits.\n\ud83c\udf85 More prizes and surprises are still in Santa's sack. Stay tuned. \ud83d\udc40\n\n\n\n\nHOW IT WORKS\n\ud83c\udf84 Saturday 12 December: the hackathon opens online, from anywhere.\n\ud83e\udd8c In person: San Francisco, Bangalore and London on Saturday 12, New York on Monday 14.\n\ud83d\udef7 Then 7 days online to ship, until Saturday 19 December, 23:59 PT.\n\ud83c\udf81 Judges to be revealed soon. Keep an eye on your inbox.\n\nSPONSORED BY\n\ud83d\udfe3 Fetch.ai. Build AI agents and put them in front of users with ASI:One. fetch.ai\n\ud83d\udfe2 OpenAI. The company behind ChatGPT and the GPT models. openai.com\n\ud83d\udc9c Lovable. Build apps and websites by chatting with AI. lovable.dev\n\ud83d\udd35 Nebius. The AI cloud: GPUs and inference to build and run AI. nebius.com\n\ud83d\udfe1 Linq. One API for every messaging channel, so your agent can text like a human. linqapp.com\n\ud83e\udd80 Shelled AI. Software that builds itself: one prompt in, working software out. shelled.ai\n\ud83d\udfe0 Luxor. Agent cloud: sandboxes for AI agents, fast CI runners and AI code review. luxor.ai\n\nLAST SEASON \u2744\ufe0f\nStranger Builds, our Halloween hackathon: 1,282 builders signed up and 109 projects shipped. This time, it is Christmas.\n\u26c4 Want to judge or sponsor? Write to hey@nerdconf.com\n\n\nJOIN THE OTHER EDITIONS\nSan Francisco: https://luma.com/5623x3ae\nBangalore: https://luma.com/t1bhjc0d\nLondon: https://luma.com/287lbg3w\nOnline: https://luma.com/26pn0mh3\nNERDCONF runs hackathons in San Francisco and around the world, with a global network of 25K+ builders. merryshipmas.com",
       "startDate": "2026-12-14T23:00:00Z",
       "endDate": "2026-12-15T02:00:00Z",
       "category": [
@@ -683,7 +629,7 @@
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "Welcome!\nIn this discussion group, we pair Bible passages with classic literature, essays, and philosophy. No beliefs required! If you\u2019re new to the group, you\u2019re welcome to start right here.\nThis will be our first meaty session of Season Two. We will continue reading Genesis, and we also read a number of short stories by Jorge Louis Borges. In each story, there is a relevance to our other readings, today or later in the season. See if you can find it!\nOur sessions will run for about 2 hours, with a break in the middle. These events are free of tuition, but you must own a physical Bible, and you will be required to purchase or borrow some more books as we go along.\nExact readings for this session\nForthcoming. Please check back here closer to the time.\nSomething like: Genesis Ch. 5-11, and about 5-8 Borges short stories TBD.\n\nYou'll need to yourself a Borges collection. I have the \"Collected Fictions\" transl. Hurley:\nhttps://www.amazon.com/dp/0140286802\nMore about \"Season Two: Trials and Suffering\"\nIn this second season, we\u2019ll cover a variety of stories about trials and suffering. On the Bible side, there will be heavy doses of Genesis and Job, along with many other Old and New Testament episodes. From the wider canon, we\u2019ll get perspectives from the likes of Borges, Oscar Wilde, Kierkegaard, Kafka, Simone Weil, Dostoevsky, Boethius, Nietzsche, Flannery O\u2019Connor, and more. As a capstone, we will conclude with multiple sessions on Melville\u2019s Moby-Dick.\nThis theme will last us through the Spring/Summer 2027, with sessions roughly every other Wednesday.\nUnlike in Season One, which served mainly as an introduction to the Bible itself, Season Two will lean more heavily on the \u201cclassics\u201d half of our quest. The reading load will be heavier and more modern.",
+      "description": "Welcome!\nIn this discussion group, we pair Bible passages with classic literature, essays, and philosophy. No beliefs required! If you\u2019re new to the group, you\u2019re welcome to start right here.\nThis will be our first meaty session of Season Two. We will continue reading Genesis, and we also read a number of short stories by Jorge Louis Borges. In each story, there is a relevance to our other readings, today or later in the season. See if you can find it!\nOur sessions will run for about 2 hours, with a break in the middle. These events are free of tuition, but you must own a physical Bible, and you will be required to purchase or borrow some more books as we go along.\nExact readings for this session\nForthcoming. Please check back here closer to the time.\nSomething like: Genesis Ch. 5-11, and about 12-15 Borges short stories TBD, including:\nThe Library of Babel\nThe Zahir\nThe Approach to Al-Mu'tasim\nThree Version of Judas\nThe Maker\nEverything and Nothing\nvarious super-short ones\nYou'll need to get yourself a Borges collection. I have the \"Collected Fictions\" transl. Hurley:\nhttps://www.amazon.com/dp/0140286802\nMore about \"Season Two: Trials and Suffering\"\nIn this second season, we\u2019ll cover a variety of stories about trials and suffering. On the Bible side, there will be heavy doses of Genesis and Job, along with many other Old and New Testament episodes. From the wider canon, we\u2019ll get perspectives from the likes of Borges, Oscar Wilde, Kierkegaard, Kafka, Simone Weil, Dostoevsky, Boethius, Nietzsche, Flannery O\u2019Connor, and more. As a capstone, we will conclude with multiple sessions on Melville\u2019s Moby-Dick.\nThis theme will last us through the Spring/Summer 2027, with sessions roughly every other Wednesday.\nUnlike in Season One, which served mainly as an introduction to the Bible itself, Season Two will lean more heavily on the \u201cclassics\u201d half of our quest. The reading load will be heavier and more modern.",
       "startDate": "2026-12-17T00:00:00Z",
       "endDate": "2026-12-17T02:00:00Z",
       "category": [
@@ -737,7 +683,7 @@
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "An event series for fostering thought leadership across data disciplines and those who work closely with data practitioners, hosted by Newtown Analytics at Fractal Tech.\nMC'd by Akpanoluo Etteh, Sr. Director of Data Engineering at Arcspan (fmr: Anthropic, Bandcamp) and founder of The Soundshop music salon series, and co-hosted by Michael Bartoli, Founder of Newtown Analytics (fmr: ob\u00e9 Fitness)\nOur featured presenter is Danielle Leong, who will lead us in discussing the new possibilities for collaboration between AI agents and stakeholders, facilitated by stakeholder access to LLMs",
+      "description": "An event series for fostering thought leadership across data disciplines and those who work closely with data practitioners, hosted by Newtown Analytics at Fractal Tech.\nMC'd by Akpanoluo Etteh, Sr. Director of Data Engineering at Arcspan (fmr: Anthropic, Bandcamp) and founder of The Soundshop music salon series, and co-hosted by Michael Bartoli, Founder of Newtown Analytics (fmr: ob\u00e9 Fitness)\nOur featured presenter is Danielle Leong, who will lead us in discussing the new possibilities for collaboration between AI agents and stakeholders, facilitated by stakeholder access to LLMs. In her own words: \"Serving up LLM's to stakeholders? Where are we going and how are comms changing in the age of AI?\"",
       "startDate": "2026-12-17T23:30:00Z",
       "endDate": "2026-12-18T02:00:00Z",
       "category": [
@@ -755,7 +701,7 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-4f099e0c.jpg",
+      "image": "events/luma-event-f2056cb7.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -3530,5 +3476,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-03T09:43:42.826877"
+  "timestamp": "2026-12-04T16:36:38.803457"
 }
