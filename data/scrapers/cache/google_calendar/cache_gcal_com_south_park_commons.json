@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_south_park_commons_c7cb1773",
-      "name": "Early Biotech Playbook: Fireside Chat with Medicilon",
-      "type": "technology",
-      "locationId": "",
-      "communityId": "com_south_park_commons",
-      "description": "Join us for a fireside chat with Dr. Chunlin Chen, the CEO of Medicilon, moderated by Md Kabir, CEO of Valenyx Therapeutics, followed by a networking happy hour hosted by Medicilon, Valenyx Therapeutics, and Nucleate New York at South Park Commons NYC.\n\nWhether you are a scientist curious about the business side of biotech, an aspiring investor, or a founder thinking about fundraising, this conversation will give you some insights on the global preclinical and early-stage biotech landscape.\n\n\ud83d\udcc5 Friday, December 4th\n\u23f0 4:00\u20136:00 PM\nAgenda\n3:30 PM: Doors open\n3:30-4:00 PM: Networking\n4:00-5:00 PM: Fireside chat\n5:00-6:00 PM: Networking + Happy Hour\nA huge thank you to our event sponsor, Medicilon, South Park Commons, and Valenyx Therapeutics, for helping make this event possible.\nWe can\u2019t wait to see you there!\nDr. Chunlin Chen is the Founder, Chairman & CEO of Medicilon USA Corp. and Shanghai Medicilon Inc. ($1.58B market cap), a global preclinical CRO providing chemistry, biology, and ADMET services to pharmaceutical and biotechnology companies. Dr. Chen earned his Master of Science degree in Pharmacy from China Pharmaceutical University in 1986 and his Ph.D. in Pharmacology and Toxicology from Oklahoma State University, USA, in 1994. Following his doctoral studies, Dr. Chen conducted extensive research in pharmacology, toxicology, and biochemistry. Prior to founding Medicilon, he gained substantial professional experience in the United States, serving as a Staff Investigator in the Department of Pharmacokinetics and Metabolism at Vertex Pharmaceuticals and as Director of the Pharmaceutical Department at Parker Hughes Cancer Center. In early 2004, Dr. Chen returned to China and founded Shanghai Medicilon Inc., which has provided drug discovery and development services to 2,000+ biotech and pharmaceutical companies, universities, and research institutions, supporting 700+ IND approvals.\nMedicilon is a one-stop preclinical CRO with 22+ years of experience, providing integrated drug discovery, CMC development, and preclinical research services spanning chemistry, biology, ADME/DMPK, pharmacology, safety assessment, and IND-enabling studies.\nValenyx Therapeutics is pioneering nanobody-conjugates that can reach where antibodies cannot. Valenyx's AI-engine leverage evolution as a generative model and is advancing first-in-class nanobody-drug-conjugate (NDC) for the treatment of pancreatic cancer.\nNucleate is a 501(c)(3) nonprofit organization dedicated to empowering the next generation of biotech leaders. With chapters spanning 41 geographic regions and participation from over 280 academic institutions, Nucleate sparks new intellectual communities and embeds emerging talent within a global biotech community. Through open-access educational programming, Nucleate helps democratize biotech innovation \u2014 removing barriers and helping founders concentrate on building transformational technologies. Visit\u00a0www.nucleate.org\u00a0for more information, and visit https://nucleate.org/privacy-policy/ to read our privacy policy.\nWe want to thank our HQ supporters for championing our open-access mission and empowering the next generation of biotech entrepreneurs!:\nhttps://nucleate.org/sponsors/",
-      "startDate": "2026-12-04T21:00:00Z",
-      "endDate": "2026-12-04T23:00:00Z",
-      "category": [
-        "technology",
-        "innovation",
-        "learning",
-        "community"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-c9557249.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/tfa6t90v",
-        "original_event_id": "_clr78baeadmk8opl8ssk6lb56gr4oci0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Nucleate Global Events Calendar",
-          "website": "https://luma.com/nucleate",
-          "instagram": "",
-          "email": "bfptu3ajdae5cc2k16cvs1amenbft762@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "New York, NY\nNew York, New York",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Nucleate Global Events Calendar",
-          "url": "https://luma.com/nucleate",
-          "image": "https://images.lumacdn.com/calendars/5n/49c27fe5-0c21-4bd9-b396-4ff363eb366f",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFlYWRtazhvcGw4c3NrNmxiNTZncjRvY2kwY2xyNmFyamtlY242b3Q5ZWRsZ2cgYmZwdHUzYWpkYWU1Y2MyazE2Y3ZzMWFtZW5iZnQ3NjJAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_south_park_commons_0946b360",
       "name": "SPC Post Training Forum: Harvey",
       "type": "technology",
@@ -163,5 +109,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-04T16:36:41.847887"
+  "timestamp": "2026-12-05T16:45:43.094949"
 }

@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_58542da7",
-      "name": "Private Event",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "Get up-to-date information at: https://luma.com/nyc-suvs\n\nAddress:\nFractal Tech, 111 Conselyea St Fl 2, Brooklyn, NY 11211, USA\n\nHosted by Liam Duffy",
-      "startDate": "2026-12-05T15:00:00Z",
-      "endDate": "2026-12-05T20:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-e0bfcd4c.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-suvs",
-        "original_event_id": "_clr78ba5b1rj0u2ma9j4cpjpcdhlcl20clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Fractal Campus NYC",
-          "website": "https://luma.com/nyc-tech",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Fractal Campus NYC",
-          "url": "https://luma.com/nyc-tech",
-          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE1YjFyajB1Mm1hOWo0Y3BqcGNkaGxjbDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_0718d3cf",
       "name": "fractal brunch",
       "type": "tech",
@@ -208,11 +154,11 @@
     },
     {
       "id": "evt_gcal_com_fractal_67452b9a",
-      "name": "Fractal Town Hall",
+      "name": "Fractal Town Hall feat. OONA on Art & Surveillance",
       "type": "tech",
       "locationId": "",
       "communityId": "com_fractal",
-      "description": "\ud83d\udce3 new news \u203c\ufe0f hear whats new in fractal?\n\ud83d\udc7d spectacular demos \ud83c\udfa8 what are people working on?\n\ud83d\udde3\ufe0f mind blowing talk \ud83e\udd2f have your mind blown by a mystery speaker.......\n(free for Fractal Campus co-working members)\n\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\nDINNER WILL BE SERVED !!!  VEGETARIAN FRIENDLY !!!",
+      "description": "\ud83d\udce3 new news \u203c\ufe0f hear whats new in fractal?\n\ud83d\udc7d spectacular demos \ud83c\udfa8 what are people working on?\n\ud83d\udde3\ufe0f mind blowing talk \ud83e\udd2f have your mind blown by OONA, who will speak about her project Dear David, in which she performs in front of the CCTV cameras of the London underground, courting a real surveillance officer.\n(free for Fractal Campus co-working members)\n\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\nDINNER WILL BE SERVED !!!  VEGETARIAN FRIENDLY !!!",
       "startDate": "2026-12-09T23:30:00Z",
       "endDate": "2026-12-10T02:00:00Z",
       "category": [
@@ -230,7 +176,7 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-6d92d1a4.jpg",
+      "image": "events/luma-event-8ae25f34.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -258,6 +204,60 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI2NjFya2NnYTg4cDI0aWNxNmY1OTZtdDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_279055e7",
+      "name": "cozy cafe @ fractal",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Join us for cozy cafe hour @ fractal \u2615\ufe0f\nThere will be coffee, ambient music, and cozy vibes. come read, write, and cowork with friends. Chatting is recommended in small groups only, like at a cafe.\nthere is a piano and a guitar! if you want to play some ambient music that would be lovely.\npicnic style- pls bring snacks, fruit, baked goods, cider, wine, hot chocolate, flowers, tarot, etc.\nfeel free to bring friends. you don't have to be a fractal member. see you there! \u2728\nhttps://partiful.com/e/9yJb8hjVtnjiiWWbihkK\n\u2014 some new things \u2014\nsome people have asked to set up stations. You can do that! feel free to set up a station of your own within the cozy cafe.\nthis time we're extending cozy cafe into wine hours so people can come by after work \ud83e\udd0d\ncozy cafe is sponsored by cuties! join cuties.app today :)",
+      "startDate": "2026-12-10T19:00:00Z",
+      "endDate": "2026-12-11T02:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-15f042d6.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/db8qp16m",
+        "original_event_id": "_clr78bbmdlb3iga895c4gmamd56j0rq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "christineist",
+          "website": "https://luma.com/user/usr-cvXaB7zRXlvNrfl",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "christineist",
+          "url": "https://luma.com/user/usr-cvXaB7zRXlvNrfl",
+          "image": "https://images.lumacdn.com/uploads/t4/577199bd-5429-429f-8635-83103bce79ca.jpg",
+          "type": "Person"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJtZGxiM2lnYTg5NWM0Z21hbWQ1NmowcnEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -629,7 +629,7 @@
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "Welcome!\nIn this discussion group, we pair Bible passages with classic literature, essays, and philosophy. No beliefs required! If you\u2019re new to the group, you\u2019re welcome to start right here.\nThis will be our first meaty session of Season Two. We will continue reading Genesis, and we also read a number of short stories by Jorge Louis Borges. In each story, there is a relevance to our other readings, today or later in the season. See if you can find it!\nOur sessions will run for about 2 hours, with a break in the middle. These events are free of tuition, but you must own a physical Bible, and you will be required to purchase or borrow some more books as we go along.\nExact readings for this session\nForthcoming. Please check back here closer to the time.\nSomething like: Genesis Ch. 5-11, and about 12-15 Borges short stories TBD, including:\nThe Library of Babel\nThe Zahir\nThe Approach to Al-Mu'tasim\nThree Version of Judas\nThe Maker\nEverything and Nothing\nvarious super-short ones\nYou'll need to get yourself a Borges collection. I have the \"Collected Fictions\" transl. Hurley:\nhttps://www.amazon.com/dp/0140286802\nMore about \"Season Two: Trials and Suffering\"\nIn this second season, we\u2019ll cover a variety of stories about trials and suffering. On the Bible side, there will be heavy doses of Genesis and Job, along with many other Old and New Testament episodes. From the wider canon, we\u2019ll get perspectives from the likes of Borges, Oscar Wilde, Kierkegaard, Kafka, Simone Weil, Dostoevsky, Boethius, Nietzsche, Flannery O\u2019Connor, and more. As a capstone, we will conclude with multiple sessions on Melville\u2019s Moby-Dick.\nThis theme will last us through the Spring/Summer 2027, with sessions roughly every other Wednesday.\nUnlike in Season One, which served mainly as an introduction to the Bible itself, Season Two will lean more heavily on the \u201cclassics\u201d half of our quest. The reading load will be heavier and more modern.",
+      "description": "Welcome!\nIn this discussion group, we pair Bible passages with classic literature, essays, and philosophy. No beliefs required! If you\u2019re new to the group, you\u2019re welcome to start right here.\nThis will be our first meaty session of Season Two. We will continue reading Genesis, and we also read a number of short stories by Jorge Louis Borges. In each story, there is a relevance to our other readings, today or later in the season. See if you can find it!\nOur sessions will run for about 2 hours, with a break in the middle. These events are free of tuition, but you must own a physical Bible, and you will be required to purchase or borrow some more books as we go along.\nExact readings for this session\nThe readings, context, and prompts to think about are listed in our reading group doc:\nhttps://docs.google.com/document/d/1IBA5ctBYNK-uiWrO3WCykldqZeRhrVXZd5QRaZ12DMU/edit?tab=t.0#heading=h.qpnviy5fsm7y\n(Look under the header \"Session 2: The limits of knowledge...\")\nYou'll need to get yourself a Borges collection. I have the \"Collected Fictions\" transl. Hurley:\nhttps://www.amazon.com/dp/0140286802\nMore about \"Season Two: Trials and Suffering\"\nIn this second season, we\u2019ll cover a variety of stories about trials and suffering. On the Bible side, there will be heavy doses of Genesis and Job, along with many other Old and New Testament episodes. From the wider canon, we\u2019ll get perspectives from the likes of Borges, Oscar Wilde, Kierkegaard, Kafka, Simone Weil, Dostoevsky, Boethius, Nietzsche, Flannery O\u2019Connor, and more. As a capstone, we will conclude with multiple sessions on Melville\u2019s Moby-Dick.\nThis theme will last us through the Spring/Summer 2027, with sessions roughly every other Wednesday.\nUnlike in Season One, which served mainly as an introduction to the Bible itself, Season Two will lean more heavily on the \u201cclassics\u201d half of our quest. The reading load will be heavier and more modern.",
       "startDate": "2026-12-17T00:00:00Z",
       "endDate": "2026-12-17T02:00:00Z",
       "category": [
@@ -3476,5 +3476,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-04T16:36:38.803457"
+  "timestamp": "2026-12-05T16:45:41.598791"
 }
