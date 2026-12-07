@@ -1,14 +1,14 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_verci_1e89c8f8",
-      "name": "Verci World Cup",
+      "id": "evt_gcal_com_verci_332e302b",
+      "name": "Cake x Verci Founder Lunch",
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "We had so much fun last time, we're running it back again. Join Verci for the most epic 2 hours of soccer playing imaginable.\nWe'll have snacks and drinks available and you will a good sweat in (though no judgement if you're just there to hang out and vibe). Bring turf shoes or sneakers.\nAll skill levels welcome!!",
-      "startDate": "2026-12-06T18:00:00Z",
-      "endDate": "2026-12-06T20:00:00Z",
+      "description": "Join us for a casual lunch at Verci for the top consumer and AI founders in NYC! Graciously supported by Cake.\nStop by any time on the 12th Floor, from noon to 2pm\nCake Equity is the equity platform that motivates everyone \u2014 from your first SAFE to your most complex round. Trusted by 10,000+ companies, Cake brings cap tables, stock options, 409A valuations, dilution modeling, and equity templates into one system of action, with automated workflows and intelligent insights that surface what matters before you have to ask. Free to sign up and get started, and built for the whole team: founders, CFOs, legal, and the people doing the building.\nVerci is a workspace and social space in NYC, meticulously curated for founders, artists, and creatives. Learn more at verci.com and read our manifesto at verci.com/manifesto.",
+      "startDate": "2026-12-08T17:00:00Z",
+      "endDate": "2026-12-08T19:00:00Z",
       "category": [
         "technology",
         "innovation",
@@ -24,12 +24,12 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-22d03bae.jpg",
+      "image": "events/luma-event-cc5c6c7b.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
-        "source_url": "https://luma.com/cacu6rt2",
-        "original_event_id": "_clr78ba7elhl0qadddrmumib6tckit20clr6arjkecn6ot9edlgg",
+        "source_url": "https://luma.com/6pq52tot",
+        "original_event_id": "_clr78bbif9akgoj6c9t44pqqcdq5kpi0clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Verci Events",
           "website": "https://luma.com/verci",
@@ -38,7 +38,7 @@
         },
         "venue": {
           "name": "",
-          "address": "the Ground\nthe Ground, New York, New York",
+          "address": "New York, NY\nNew York, New York",
           "type": "Offline"
         },
         "speakers": [],
@@ -51,61 +51,7 @@
           "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
           "type": "Organization"
         },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE3ZWxobDBxYWRkZHJtdW1pYjZ0Y2tpdDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
-      }
-    },
-    {
-      "id": "evt_gcal_com_verci_5fe6821e",
-      "name": "Cookie Cafe",
-      "type": "technology",
-      "locationId": "",
-      "communityId": "com_verci",
-      "description": "12th Floor - Cookie pop up from Rising Rose!",
-      "startDate": "2026-12-07T16:00:00Z",
-      "endDate": "2026-12-07T20:00:00Z",
-      "category": [
-        "technology",
-        "innovation",
-        "society",
-        "community"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-f491096e.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/jdf97zzr",
-        "original_event_id": "_clr78b9j68qnksr695r38p2ed9370t20clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Verci Events",
-          "website": "https://luma.com/verci",
-          "instagram": "",
-          "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "Verci Flatiron\nVerci Flatiron, New York, New York",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Verci Events",
-          "url": "https://luma.com/verci",
-          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjlqNjhxbmtzcjY5NXIzOHAyZWQ5MzcwdDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJpZjlha2dvajZjOXQ0NHBxcWNkcTVrcGkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
     {
@@ -168,7 +114,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Stripe x ElevenLabs Daytime Caf\u00e9 at Verci is a series for founders and builders to get their best work done around others.\n\u2615\ufe0f More Details:\nEnjoy our open desk, free-flowing workspace with both comfortable couches and high speed internet to get your work done at Verci Flatiron.\nUse our stunning rooftop to meet others or to work, where drinks and city views create the perfect backdrop for conversations.\nDrink a range of (free) specialty coffees, teas, and matchas crafted by expert baristas at the bar.\nWhether you're wrapping up projects, sparking collaborations, or simply seeking a change of scenery, the space adapts to your needs - from quiet concentration corners to communal tables designed for conversation.\nIMPORTANT: Please select a approximate arrival time so that we understand capacity limits for the space throughout the night.\n\ud83c\udf75 The hosts:\n\u27a1\ufe0f Stripe builds programmable financial services. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Headquartered in San Francisco and Dublin, the company aims to increase the GDP of the internet.\n\u27a1\ufe0f About\u00a0ElevenLabs\nElevenLabs\u00a0is transforming how we interact with technology through Voice AI. ElevenLabs is an AI audio research company that empowers developers to integrate lifelike speech into their applications. It offers tools like Text-to-Speech, Voice Cloning, and Dubbing, delivering high-quality speech with natural intonation and inflections. Backed by APIs, SDKs, and voice agents, ElevenLabs makes it simple to give voice to your projects and drive user engagement. Founders can get free credits via the\u00a0ElevenLab Startup Grant Program.\n\u27a1\ufe0f Verci is a workspace and social space in NYC, meticulously curated for founders, artists, and creatives. Learn more at verci.com and read our manifesto at verci.com/manifesto.",
+      "description": "You must RSVP on this link to attend this event!!\nStripe x ElevenLabs Daytime Caf\u00e9 at Verci is a series for founders and builders to get their best work done around others.\n\u2615\ufe0f More Details:\nEnjoy our open desk, free-flowing workspace with both comfortable couches and high speed internet to get your work done at Verci Flatiron.\nUse our stunning rooftop to meet others or to work, where drinks and city views create the perfect backdrop for conversations.\nDrink a range of (free) specialty coffees, teas, and matchas crafted by expert baristas at the bar.\nWhether you're wrapping up projects, sparking collaborations, or simply seeking a change of scenery, the space adapts to your needs - from quiet concentration corners to communal tables designed for conversation.\n\u2b50\ufe0fFor the end of year version, we're hosting with mastermind groups beginning at 3pm -4pm to share what we\u2019re building, and turn our ideas into practical plans for 2027. You\u2019ll connect with other community members, exchange asks and offers, and help shape the topics and activities the community takes on next year. \u2b50\ufe0f\nIMPORTANT: Please select a approximate arrival time so that we understand capacity limits for the space throughout the night.\n\ud83c\udf75 The hosts:\n\u27a1\ufe0f Stripe builds programmable financial services. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Headquartered in San Francisco and Dublin, the company aims to increase the GDP of the internet.\n\u27a1\ufe0f About\u00a0ElevenLabs\nElevenLabs\u00a0is transforming how we interact with technology through Voice AI. ElevenLabs is an AI audio research company that empowers developers to integrate lifelike speech into their applications. It offers tools like Text-to-Speech, Voice Cloning, and Dubbing, delivering high-quality speech with natural intonation and inflections. Backed by APIs, SDKs, and voice agents, ElevenLabs makes it simple to give voice to your projects and drive user engagement. Founders can get free credits via the\u00a0ElevenLab Startup Grant Program.\n\u27a1\ufe0f Verci is a workspace and social space in NYC, meticulously curated for founders, artists, and creatives. Learn more at verci.com and read our manifesto at verci.com/manifesto.",
       "startDate": "2026-12-09T15:30:00Z",
       "endDate": "2026-12-09T22:00:00Z",
       "category": [
@@ -276,7 +222,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Join us for an evening at the Bathhouse Flatiron led by  Matt Filbert, founder of Reunion Baths.\nWe'll spend some time moving between the sauna and cold plunge.\nCome unwind, meet some new people, and ease into the rest of your week.\nVerci is subsidizing 50% of ticket cost for members. Non-verci members can book directly on the bathhouse website.",
+      "description": "Join us for an evening at the Bathhouse Flatiron led by  Matt Filbert, founder of Reunion Baths.\nWe'll spend some time moving between the sauna and cold plunge.\nCome unwind, meet some new people, and ease into the rest of your week.\nVerci is subsidizing 50% of ticket cost for members.\nNon-verci members can book directly on the bathhouse website. link here",
       "startDate": "2026-12-11T00:00:00Z",
       "endDate": "2026-12-11T02:00:00Z",
       "category": [
@@ -438,7 +384,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Join TORRAS and artist VEXX for a cozy, holiday-themed afternoon of art, making and connection at Verci. This intimate gathering brings NYC creatives together to celebrate the TORRAS \u00d7 VEXX collaboration and close out the year in good company. The afternoon unfolds in two sessions.\nSession 1: Discover & Connect\nGet a first look at the TORRAS \u00d7 VEXX collection, then add your wishes and ideas to the Christmas Inspiration Tree. VEXX then sits down for a candid talk and Q&A about their creative process and the story behind the collaboration.\nSession 2: Make & Create\nGet hands-on in a polymer clay miniature workshop and make your own piece to take home. While you work, VEXX paints live, creating artwork inspired by guests' inspiration cards. A few lucky attendees will take those pieces home as gifts.\nFree holiday bites and drinks will be served throughout the afternoon, and every guest leaves with a TORRAS phone case. Stay as long as you like and connect with fellow creatives from the Verci community.\n\nABOUT TORRAS\nTORRAS is a human-centered technology brand and the original brand of stand cases, creating thoughtfully engineered products that make everyday life work better.\nBy rethinking what people take for granted, we turn meaningful innovation into simpler, more capable ways to protect, power, move and create.\nCREATE MORE WITH LESS\nLess friction. More freedom.\n\u201cCreate More with Less\u201d is TORRAS\u2019 approach to human-centered innovation: removing the everyday friction between people and what they want to do.\nBy rethinking protection, support, power and portability, TORRAS empowers people to carry less, manage less and compromise less\u2014so they can move, work, capture and create more.\nFrom a steadier shot to a clearer workspace, every TORRAS innovation becomes a point of support for everyday creators, creative expression and new possibilities.\nIG: https://www.instagram.com/torras_global?lqvp=Ym56anA2b2o4c3Fk",
+      "description": "Get up-to-date information at: https://luma.com/verci-atu2\n\nAddress:\nVerci Flatiron\nNew York, NY\nUnited States\n\nHosted by Verci, TORRAS & TORRAS",
       "startDate": "2026-12-12T18:00:00Z",
       "endDate": "2026-12-12T22:00:00Z",
       "category": [
@@ -448,15 +394,15 @@
         "community"
       ],
       "price": {
-        "amount": 0.0,
+        "amount": 0,
         "type": "Free",
         "currency": "USD",
-        "details": "General Admission"
+        "details": ""
       },
       "capacity": null,
-      "registrationRequired": false,
+      "registrationRequired": null,
       "tags": [],
-      "image": "events/luma-event-b11a19a8.jpg",
+      "image": "",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -464,25 +410,20 @@
         "original_event_id": "_clr78bbnatb72eagchn68c27c4ql6ha0clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Verci Events",
-          "website": "https://luma.com/verci",
+          "website": "",
           "instagram": "",
           "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
         },
         "venue": {
           "name": "",
-          "address": "Verci Flatiron\nVerci Flatiron, New York, New York",
+          "address": "Verci Flatiron, 45 E 20th St, New York, NY 10003, USA",
           "type": "Offline"
         },
         "speakers": [],
         "social_links": [],
         "featured": false,
         "luma_source": true,
-        "luma_host": {
-          "name": "Verci Events",
-          "url": "https://luma.com/verci",
-          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
-          "type": "Organization"
-        },
+        "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJuYXRiNzJlYWdjaG42OGMyN2M0cWw2aGEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
@@ -508,7 +449,7 @@
         "details": ""
       },
       "capacity": null,
-      "registrationRequired": false,
+      "registrationRequired": null,
       "tags": [],
       "image": "",
       "status": "upcoming",
@@ -541,7 +482,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Kickoff for the Verci Fellowship!\n\nCome meet the rest of the cohort and the Verci team at the space, and we'll all grab dinner after :)",
+      "description": "Get up-to-date information at: https://luma.com/verci-b73c\n\nAddress:\nVerci Flatiron\nNew York, NY\nUnited States\n\nHosted by Verci",
       "startDate": "2026-12-13T23:30:00Z",
       "endDate": "2026-12-14T00:30:00Z",
       "category": [
@@ -551,15 +492,15 @@
         "community"
       ],
       "price": {
-        "amount": 0.0,
+        "amount": 0,
         "type": "Free",
         "currency": "USD",
-        "details": "General Admission"
+        "details": ""
       },
       "capacity": null,
-      "registrationRequired": false,
+      "registrationRequired": null,
       "tags": [],
-      "image": "events/luma-event-ed2148e8.jpg",
+      "image": "",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -567,25 +508,20 @@
         "original_event_id": "_clr78ba2f1r4oqjl6584skqhe9a6omi0clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Verci Events",
-          "website": "https://luma.com/verci",
+          "website": "",
           "instagram": "",
           "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
         },
         "venue": {
           "name": "",
-          "address": "Verci Flatiron\nVerci Flatiron, New York, New York",
+          "address": "Verci Flatiron, 45 E 20th St, New York, NY 10003, USA",
           "type": "Offline"
         },
         "speakers": [],
         "social_links": [],
         "featured": false,
         "luma_source": true,
-        "luma_host": {
-          "name": "Verci Events",
-          "url": "https://luma.com/verci",
-          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
-          "type": "Organization"
-        },
+        "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmEyZjFyNG9xamw2NTg0c2txaGU5YTZvbWkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
@@ -595,7 +531,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Give your laptop a lil tlc...\nJoin us for a laptop spa, where we'll clean up your device inside and out. Just bring your laptop and it'll get cleaned out top to bottom (crumbs, smudges, and all), perhaps clean off your desktop afterwards....\n\nFirst come first serve!",
+      "description": "Get up-to-date information at: https://luma.com/bq1wgg5j\n\nAddress:\nVerci Flatiron\nNew York, NY\nUnited States\n\nHosted by Verci",
       "startDate": "2026-12-14T16:00:00Z",
       "endDate": "2026-12-14T18:00:00Z",
       "category": [
@@ -605,15 +541,15 @@
         "community"
       ],
       "price": {
-        "amount": 0.0,
+        "amount": 0,
         "type": "Free",
         "currency": "USD",
-        "details": "General Admission"
+        "details": ""
       },
       "capacity": null,
-      "registrationRequired": false,
+      "registrationRequired": null,
       "tags": [],
-      "image": "events/luma-event-15f2cf23.jpg",
+      "image": "",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -621,25 +557,20 @@
         "original_event_id": "_clr78bba8gq6iqb6a9r36k9le0p48c20clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Verci Events",
-          "website": "https://luma.com/verci",
+          "website": "",
           "instagram": "",
           "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
         },
         "venue": {
           "name": "",
-          "address": "Verci Flatiron\nVerci Flatiron, New York, New York",
+          "address": "Verci Flatiron, 45 E 20th St, New York, NY 10003, USA",
           "type": "Offline"
         },
         "speakers": [],
         "social_links": [],
         "featured": false,
         "luma_source": true,
-        "luma_host": {
-          "name": "Verci Events",
-          "url": "https://luma.com/verci",
-          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
-          "type": "Organization"
-        },
+        "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJhOGdxNmlxYjZhOXIzNms5bGUwcDQ4YzIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
@@ -649,7 +580,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Monday, December 14, 7\u20139pm\nWe\u2019re reading The Beauty of the Husband: A Fictional Essay in 29 Tangos by Anne Carson.\nCarson is a Canadian poet and classicist who won the 2026 Nobel Prize in Literature. She writes about love and desire by pulling the ancient Greeks into the present, and this one is her take on a marriage, told as 29 tangos. It\u2019s short, and it\u2019s strange.\nPlease come having read the whole book. We\u2019ll be talking about all of it. Expect close reading and thematic analysis.\n\nWhat is marriage book club? An experimental social club for marriage, in New York City. Think book club, but for all kinds of media: books, film, TV, music, all kinds of media about what marriage is and what it does. Open to married, queer, engaged, long-term committed, or anyone who thinks about marriage. This is Edition 001.",
+      "description": "Get up-to-date information at: https://luma.com/jeexm22a\n\nAddress:\nVerci Flatiron\nNew York, NY\nUnited States\n\nHosted by Hazel & Verci",
       "startDate": "2026-12-15T00:00:00Z",
       "endDate": "2026-12-15T01:30:00Z",
       "category": [
@@ -659,41 +590,36 @@
         "community"
       ],
       "price": {
-        "amount": 0.0,
+        "amount": 0,
         "type": "Free",
         "currency": "USD",
-        "details": "General Admission"
+        "details": ""
       },
       "capacity": null,
-      "registrationRequired": false,
+      "registrationRequired": null,
       "tags": [],
-      "image": "events/luma-event-de836256.jpg",
+      "image": "",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
         "source_url": "https://luma.com/jeexm22a",
         "original_event_id": "_clr78ba58h278u3n6tm48gi895gl2ua0clr6arjkecn6ot9edlgg",
         "organizer": {
-          "name": "Hazel",
-          "website": "https://luma.com/user/hazel",
+          "name": "Verci Events",
+          "website": "",
           "instagram": "",
           "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
         },
         "venue": {
           "name": "",
-          "address": "Verci Flatiron\nVerci Flatiron, New York, New York",
+          "address": "Verci Flatiron, 45 E 20th St, New York, NY 10003, USA",
           "type": "Offline"
         },
         "speakers": [],
         "social_links": [],
         "featured": false,
         "luma_source": true,
-        "luma_host": {
-          "name": "Hazel",
-          "url": "https://luma.com/user/hazel",
-          "image": "https://images.lumacdn.com/avatars/fa/9d30cbf1-66ee-49de-a4d6-7e19e2e12c5d.jpg",
-          "type": "Person"
-        },
+        "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE1OGgyNzh1M242dG00OGdpODk1Z2wydWEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
@@ -719,7 +645,7 @@
         "details": ""
       },
       "capacity": null,
-      "registrationRequired": false,
+      "registrationRequired": null,
       "tags": [],
       "image": "",
       "status": "upcoming",
@@ -752,7 +678,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "APPLY TO THE RETREAT HERE!!\nMore info on this doc.\nThis luma page is only for buying tickets. Your payment will not be processed until your ticket is accepted. You will be notified within 5 days if you are accepted into the experience after applying.\nAPPLY TO THE RETREAT HERE!!\nEmail us at monty@pearltalent.com and club@verci.com for any inquiries!",
+      "description": "Get up-to-date information at: https://luma.com/4enu7mf5\n\nAddress:\nCheck event page for more details.\n\nHosted by Verci & Monty Ngan",
       "startDate": "2027-01-13",
       "endDate": "2027-01-19",
       "category": [
@@ -762,15 +688,15 @@
         "community"
       ],
       "price": {
-        "amount": 2000.0,
-        "type": "Paid",
+        "amount": 0,
+        "type": "Free",
         "currency": "USD",
-        "details": "General Admission"
+        "details": ""
       },
       "capacity": null,
-      "registrationRequired": false,
+      "registrationRequired": null,
       "tags": [],
-      "image": "events/luma-event-79278a48.jpg",
+      "image": "",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -778,25 +704,20 @@
         "original_event_id": "_clr78bbh6dkl6mjqa90k4tj18pm5ge20clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Verci Events",
-          "website": "https://luma.com/verci",
+          "website": "",
           "instagram": "",
           "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
         },
         "venue": {
           "name": "",
-          "address": "Manila, Philippines\nManila, Metro Manila",
+          "address": "https://luma.com/event/evt-q3iSZzRABvaFlX8",
           "type": "Offline"
         },
         "speakers": [],
         "social_links": [],
         "featured": false,
         "luma_source": true,
-        "luma_host": {
-          "name": "Verci Events",
-          "url": "https://luma.com/verci",
-          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
-          "type": "Organization"
-        },
+        "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJoNmRrbDZtanFhOTBrNHRqMThwbTVnZTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
@@ -806,7 +727,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "check out catskills.verci.com for more info\nWe're running our next retreat in the Catskills from february 5h-7th\nEarly sign-ups (cheaper rates!) end on december 12th.\nBreakfast, lunch, and dinner for the whole retreat will be made on-site by the founders and chefs of Heirloom Supper Club (check them out on IG!).\nSign up / commit by grabbing a ticket on this luma page. once approved, you'll be 100% good to go to attend - if you don't get approved for capacity reasons, you will not be charged.",
+      "description": "Get up-to-date information at: https://luma.com/fumi0w20\n\nAddress:\nCatskill Mountains\nUlster County, New York\nUnited States\n\nHosted by Verci",
       "startDate": "2027-02-05",
       "endDate": "2027-02-08",
       "category": [
@@ -816,15 +737,15 @@
         "community"
       ],
       "price": {
-        "amount": 470.0,
-        "type": "Paid",
+        "amount": 0,
+        "type": "Free",
         "currency": "USD",
-        "details": "General Admission"
+        "details": ""
       },
       "capacity": null,
-      "registrationRequired": false,
+      "registrationRequired": null,
       "tags": [],
-      "image": "events/luma-event-4645d9df.jpg",
+      "image": "",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -832,28 +753,23 @@
         "original_event_id": "_clr78bb8clc68iqfd51k6tq8edrkep20clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Verci Events",
-          "website": "https://luma.com/verci",
+          "website": "",
           "instagram": "",
           "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
         },
         "venue": {
           "name": "",
-          "address": "Catskill Mountains\nCatskill Mountains, Ulster County, New York",
+          "address": "Catskill Mountains, Shandaken, NY 12464, USA",
           "type": "Offline"
         },
         "speakers": [],
         "social_links": [],
         "featured": false,
         "luma_source": true,
-        "luma_host": {
-          "name": "Verci Events",
-          "url": "https://luma.com/verci",
-          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
-          "type": "Organization"
-        },
+        "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI4Y2xjNjhpcWZkNTFrNnRxOGVkcmtlcDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     }
   ],
-  "timestamp": "2026-12-06T16:49:22.996415"
+  "timestamp": "2026-12-07T21:18:33.392644"
 }

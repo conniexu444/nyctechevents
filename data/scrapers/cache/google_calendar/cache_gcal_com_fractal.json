@@ -1,109 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_0718d3cf",
-      "name": "fractal brunch",
-      "type": "tech",
-      "locationId": "",
-      "communityId": "com_fractal",
-      "description": "Find more information on https://luma.com/nyc-tech",
-      "startDate": "2026-12-06T16:00:00Z",
-      "endDate": "2026-12-06T19:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-tech",
-        "original_event_id": "_cdgmopbm5lsj4ipld1aj2c3bata64sr2b506atj5dpq76bjcekn6qo8",
-        "organizer": {
-          "name": "Fractal Campus NYC",
-          "website": "",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "https://partiful.com/e/CvaUJed03IyEEoLXgzax?c=SKsLVX3O",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWxzajRpcGxkMWFqMmMzYmF0YTY0c3IyYjUwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
-      "id": "evt_gcal_com_fractal_cda561a7",
-      "name": "SideQuest IRL #51",
-      "type": "tech",
-      "locationId": "",
-      "communityId": "com_fractal",
-      "description": "Join us for an afternoon of pursuing your personal side quest! Whether you\u2019re writing, coding, or doing those taxes you\u2019ve been putting off, this is your space. It\u2019s intentional time for you to focus on what feels meaningful to you\u2014and meet people doing the same thing. We\u2019ll split our time between focused work sessions and breaks to reset and mingle with other creators.\nRough Agenda*\n2:30-3:00pm: Introductions and Intention Sharing\n3:00-4:30pm: Deep Focus Session 1\n4:30-4:50pm: Optional Break\n4:50-5:30pm: Deep Focus Session 2\n5:30-6:00pm: Optional Show and Tell\n*Popular opinion is that SideQuest is best when you\u2019re all in, showing up for the duration instead of splitting sessions. Try it\u2014we think you\u2019ll agree.\n___________________\n\nAbout SideQuest:\nWe host coworking sessions every other Sunday. Subscribe to our events calendar if you can\u2019t make this one :)\nIf you've got ideas for how to help build the community, or you'd like to host a future SideQuest (it's easier than you might think!), we'd love to hear from you.\nThank you to Fractal Campus for hosting us, our friends at PurdueHackers, CozySundays and Socratica for seeding the idea, and Chandiran for building the SideQuest community.",
-      "startDate": "2026-12-06T19:30:00Z",
-      "endDate": "2026-12-06T23:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-474c7a7c.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/j9qfr43w",
-        "original_event_id": "_clr78bb8alnl6hj2c4rksqbf6p3k4pi0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "SideQuest",
-          "website": "https://luma.com/sidequest",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "Kings County, New York",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "SideQuest",
-          "url": "https://luma.com/sidequest",
-          "image": "https://images.lumacdn.com/calendars/7l/768c5bdb-8fbb-4530-a326-f69af660c934",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI4YWxubDZoajJjNHJrc3FiZjZwM2s0cGkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_12176a36",
       "name": "Video & Film Creators IRL (S2E9)",
       "type": "tech",
@@ -153,14 +50,14 @@
       }
     },
     {
-      "id": "evt_gcal_com_fractal_67452b9a",
-      "name": "Fractal Town Hall feat. OONA on Art & Surveillance",
+      "id": "evt_gcal_com_fractal_5a023ff1",
+      "name": "Reading Hour",
       "type": "tech",
       "locationId": "",
       "communityId": "com_fractal",
-      "description": "\ud83d\udce3 new news \u203c\ufe0f hear whats new in fractal?\n\ud83d\udc7d spectacular demos \ud83c\udfa8 what are people working on?\n\ud83d\udde3\ufe0f mind blowing talk \ud83e\udd2f have your mind blown by OONA, who will speak about her project Dear David, in which she performs in front of the CCTV cameras of the London underground, courting a real surveillance officer.\n(free for Fractal Campus co-working members)\n\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\nDINNER WILL BE SERVED !!!  VEGETARIAN FRIENDLY !!!",
-      "startDate": "2026-12-09T23:30:00Z",
-      "endDate": "2026-12-10T02:00:00Z",
+      "description": "Bring a book, or borrow one from the Fractal Library. We will read quietly for an hour :)",
+      "startDate": "2026-12-09T19:00:00Z",
+      "endDate": "2026-12-09T20:00:00Z",
       "category": [
         "tech",
         "startup",
@@ -168,20 +65,20 @@
         "education"
       ],
       "price": {
-        "amount": 20.8,
-        "type": "Paid",
+        "amount": 0.0,
+        "type": "Free",
         "currency": "USD",
         "details": "General Admission"
       },
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-8ae25f34.jpg",
+      "image": "events/luma-event-8cbde80c.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-l8l3",
-        "original_event_id": "_clr78bb661rkcga88p24icq6f596mt20clr6arjkecn6ot9edlgg",
+        "source_url": "https://luma.com/nyc-j83t",
+        "original_event_id": "_clr78bah8pmj4ohnacrjcpq2dkskocq0clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Fractal Campus NYC",
           "website": "https://luma.com/nyc-tech",
@@ -190,7 +87,7 @@
         },
         "venue": {
           "name": "",
-          "address": "Fractal NYC, 111 Conselyea St, Floor 2, Brooklyn, NY 11211",
+          "address": "111 Conselyea St\n111 Conselyea St, Brooklyn, New York",
           "type": "Offline"
         },
         "speakers": [],
@@ -203,7 +100,7 @@
           "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
           "type": "Organization"
         },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI2NjFya2NnYTg4cDI0aWNxNmY1OTZtdDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFoOHBtajRvaG5hY3JqY3BxMmRrc2tvY3EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -570,12 +467,12 @@
       }
     },
     {
-      "id": "evt_gcal_com_fractal_1ac992f5",
-      "name": "\u26a1 Fractal Weekly Demo Party #16 \u26a1",
+      "id": "evt_gcal_com_fractal_67452b9a",
+      "name": "Fractal Town Hall feat. OONA on Art & Surveillance",
       "type": "tech",
-      "locationId": "loc_fractal",
+      "locationId": "",
       "communityId": "com_fractal",
-      "description": "sunset pizza & drinks, & a showcase of strange and beautiful side projects, hobbies, + creations \ud83e\udeb4\u2728\u26a1\ud83c\udfa8\ndemos will be 3 min long\nsignup here \u2b07\ufe0f\u2b07\ufe0f\u2b07\ufe0f\nhttps://docs.google.com/forms/d/1G-5IlrpsGcgFV-brKet1X-US6QPl_383LWo-Hl583ic/viewform\ndemos of all kinds welcome, come share whatever you're most proud of\n~\n6:30 to 7:00pm - pizza & sunset \ud83c\udf05\ud83c\udf55\n7:00 to 7:30pm - \u26a1 demos \u26a1\n7:30pm onwards - hang out\n~\n+1s welcome",
+      "description": "\ud83d\udce3 new news \u203c\ufe0f hear whats new in fractal?\n\ud83d\udc7d spectacular demos \ud83c\udfa8 what are people working on?\n\ud83d\udde3\ufe0f mind blowing talk \ud83e\udd2f have your mind blown by OONA, who will speak about her project Dear David, in which she performs in front of the CCTV cameras of the London underground, courting a real surveillance officer.\n(free for Fractal Campus co-working members)\n\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\nDINNER WILL BE SERVED !!!  VEGETARIAN FRIENDLY !!!",
       "startDate": "2026-12-16T23:30:00Z",
       "endDate": "2026-12-17T02:00:00Z",
       "category": [
@@ -585,20 +482,20 @@
         "education"
       ],
       "price": {
-        "amount": 0.0,
-        "type": "Free",
+        "amount": 10.4,
+        "type": "Paid",
         "currency": "USD",
         "details": "General Admission"
       },
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-e0bfcd4c.jpg",
+      "image": "events/luma-event-8ae25f34.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-mde6",
-        "original_event_id": "_clr78ba7dt0misrq91mjei1j9oo7iea0clr6arjkecn6ot9edlgg",
+        "source_url": "https://luma.com/nyc-l8l3",
+        "original_event_id": "_clr78bb661rkcga88p24icq6f596mt20clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Fractal Campus NYC",
           "website": "https://luma.com/nyc-tech",
@@ -606,8 +503,8 @@
           "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
         },
         "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "name": "",
+          "address": "Fractal NYC, 111 Conselyea St, Floor 2, Brooklyn, NY 11211",
           "type": "Offline"
         },
         "speakers": [],
@@ -620,7 +517,7 @@
           "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
           "type": "Organization"
         },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE3ZHQwbWlzcnE5MW1qZWkxajlvbzdpZWEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI2NjFya2NnYTg4cDI0aWNxNmY1OTZtdDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -783,6 +680,60 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE4Y2Qwamd0YjhlbGlsYW9paTZ0MG5rc3EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_e2089448",
+      "name": "Escaping Flatland NYC IRL v5",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Get up-to-date information at: https://luma.com/gxkkdv4k\n\nAddress:\nCheck event page for more details.\n\nHosted by Mark Cinotti & Fractal NYC",
+      "startDate": "2026-12-19T22:00:00Z",
+      "endDate": "2026-12-20T00:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-0470b5b3.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/gxkkdv4k",
+        "original_event_id": "_clr78bbbf51mqhr29hr4ge1n99jmcgi0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Mark Cinotti",
+          "website": "https://luma.com/user/usr-QGeGfyCeAHpRwFB",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://luma.com/event/evt-kyCmGbLvH87JgfB",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Mark Cinotti",
+          "url": "https://luma.com/user/usr-QGeGfyCeAHpRwFB",
+          "image": "https://images.lumacdn.com/uploads/ea/866881ce-4edc-419c-8d31-c6888fb3a202.jpg",
+          "type": "Person"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJiZjUxbXFocjI5aHI0Z2Uxbjk5am1jZ2kwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -3476,5 +3427,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-06T16:49:13.643403"
+  "timestamp": "2026-12-07T21:18:28.664010"
 }

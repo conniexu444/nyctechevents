@@ -1,56 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_cozy_sundays_3b4dce48",
-      "name": "Cozy Sundays \u2022 no electronics",
-      "type": "co-working",
-      "locationId": "",
-      "communityId": "com_cozy_sundays",
-      "description": "Get up-to-date information at: https://luma.com/a7wodggj\n\nAddress:\nCheck event page for more details.\n\nHosted by Alana Wu & Lauren W",
-      "startDate": "2026-12-06T15:00:00Z",
-      "endDate": "2026-12-06T18:30:00Z",
-      "category": [
-        "co-working",
-        "passion projects",
-        "community",
-        "biweekly",
-        "creative"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": null,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/a7wodggj",
-        "original_event_id": "_clr78b9g9p9mslr3b193cjppd5a6gpa0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Cozy Sundays",
-          "website": "",
-          "instagram": "",
-          "email": "nbqghatsg76q5hvuncn0eidonebg6pmj@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "https://luma.com/event/evt-0NSnWcXR6O9iThe",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjlnOXA5bXNscjNiMTkzY2pwcGQ1YTZncGEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgbmJxZ2hhdHNnNzZxNWh2dW5jbjBlaWRvbmViZzZwbWpAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_cozy_sundays_a86df876",
       "name": "Cozy Sundays \u2014 Fall '26 Session VI",
       "type": "co-working",
@@ -101,5 +51,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-06T16:49:25.935057"
+  "timestamp": "2026-12-07T21:18:35.159990"
 }
