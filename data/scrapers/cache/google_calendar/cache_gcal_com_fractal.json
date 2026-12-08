@@ -1,55 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_12176a36",
-      "name": "Video & Film Creators IRL (S2E9)",
-      "type": "tech",
-      "locationId": "",
-      "communityId": "com_fractal",
-      "description": "Find more information on https://luma.com/nyc-tech",
-      "startDate": "2026-12-07T23:00:00Z",
-      "endDate": "2026-12-08T01:30:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-tech",
-        "original_event_id": "_cdgmopbm5lgkghq48536ghifcdh7aiam6h06atj5dpq76bjcekn6qo8",
-        "organizer": {
-          "name": "Fractal Campus NYC",
-          "website": "",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "https://partiful.com/e/pp6p8b4iZkqFHScuA7kg?c=NP0meghr",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWxna2docTQ4NTM2Z2hpZmNkaDdhaWFtNmgwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_5a023ff1",
       "name": "Reading Hour",
       "type": "tech",
@@ -109,7 +60,7 @@
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "Join us for cozy cafe hour @ fractal \u2615\ufe0f\nThere will be coffee, ambient music, and cozy vibes. come read, write, and cowork with friends. Chatting is recommended in small groups only, like at a cafe.\nthere is a piano and a guitar! if you want to play some ambient music that would be lovely.\npicnic style- pls bring snacks, fruit, baked goods, cider, wine, hot chocolate, flowers, tarot, etc.\nfeel free to bring friends. you don't have to be a fractal member. see you there! \u2728\nhttps://partiful.com/e/9yJb8hjVtnjiiWWbihkK\n\u2014 some new things \u2014\nsome people have asked to set up stations. You can do that! feel free to set up a station of your own within the cozy cafe.\nthis time we're extending cozy cafe into wine hours so people can come by after work \ud83e\udd0d\ncozy cafe is sponsored by cuties! join cuties.app today :)",
+      "description": "Join us for cozy cafe hour @ fractal \u2615\ufe0f\nThere will be coffee, ambient music, and cozy vibes. come read, write, and cowork with friends. Chatting is recommended in small groups only, like at a cafe.\nthere is a piano and a guitar! if you want to play some ambient music that would be lovely.\npicnic style- pls bring snacks, fruit, baked goods, cider, wine, hot chocolate, flowers, tarot, etc.\nfeel free to bring friends. you don't have to be a fractal member. see you there! \u2728\nhttps://partiful.com/e/9yJb8hjVtnjiiWWbihkK\n\u2014 some new things \u2014\nsome people have asked to set up stations. You can do that! feel free to set up a station of your own within the cozy cafe.\nthis time we're extending cozy cafe into wine hours so people can come by after work \ud83e\udd0d\ncozy cafe is sponsored by cuties.app",
       "startDate": "2026-12-10T19:00:00Z",
       "endDate": "2026-12-11T02:00:00Z",
       "category": [
@@ -263,6 +214,60 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI4OWQwajhsMmM2OTNqOHRibThscWtpaWEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_c1454502",
+      "name": "Maximum Republican Club Onboarding Meetup",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Welcome to the Maximum Republican Club!\nIf you're interested in joining the club, or are just an ally of the enterprise of Maximum Republicanism, come hang out. There will be food and good company.\nIf you want to join, you can also complete these items at this event:\nRegister as a Republican in New York\nTake the club knowledge exam (it is simple, and you will be prepped at the event)\nReview and agree to the club etiquette and standards\nThe order of events:\n5:00-5:20pm: arrival, snacks, socializing\n5:20-5:50pm: presentation of the preliminary club policy platform, Q&A\n5:50-7:00pm and beyond: test prep, test taking, socializing!\nRead more about Maximum Republicanism:\nThe launch post from October\nDaniel's post-election op-ed in the New York Post\nA Post profile of Maximum Republicanism from November\nDaniel's post-election appearance on the Max Politics Podcast (no relation)\nRead Priya's post about why she's a Maximum Republican\nRead Tasshin's post about why he's a Maximum Republican",
+      "startDate": "2026-12-12T22:00:00Z",
+      "endDate": "2026-12-13T00:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-3a897029.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/maximum-f52s",
+        "original_event_id": "_clr78bbo9sq48ljj6hh4im1if9r6aq20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Maximum New York",
+          "website": "https://luma.com/maximumnewyork",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Maximum New York",
+          "url": "https://luma.com/maximumnewyork",
+          "image": "https://images.lumacdn.com/calendars/o5/066f5816-f982-46c3-ba46-7ab6b849a05e",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJvOXNxNDhsamo2aGg0aW0xaWY5cjZhcTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -686,9 +691,9 @@
       "id": "evt_gcal_com_fractal_e2089448",
       "name": "Escaping Flatland NYC IRL v5",
       "type": "tech",
-      "locationId": "",
+      "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "Get up-to-date information at: https://luma.com/gxkkdv4k\n\nAddress:\nCheck event page for more details.\n\nHosted by Mark Cinotti & Fractal NYC",
+      "description": "Welcome to the fifth iteration of Escaping Flatland IRL NYC\u2014a meetup group that shares an interest in Henrik Karlsson's Substack blog on attention, beauty, and living intentionally.\nAt this event, we'll have a mixture of open-ended mingling and more structured discussion around two of his essays.\n\nThe selected essays for the event are \"Everything that turned out well in my life followed the same design process\" and \"Relationships are coevolutionary loops\".\n\nFeel free to bring snacks, drinks, or whatever else you'd like!\nSpecial thanks to Fractal Tech for lending us the space for the event. I strongly encourage you all to check out their other events; they truly are a wonderful community!",
       "startDate": "2026-12-19T22:00:00Z",
       "endDate": "2026-12-20T00:00:00Z",
       "category": [
@@ -719,8 +724,8 @@
           "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
         },
         "venue": {
-          "name": "",
-          "address": "https://luma.com/event/evt-kyCmGbLvH87JgfB",
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
           "type": "Offline"
         },
         "speakers": [],
@@ -3427,5 +3432,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-07T21:18:28.664010"
+  "timestamp": "2026-12-08T19:58:35.744056"
 }
