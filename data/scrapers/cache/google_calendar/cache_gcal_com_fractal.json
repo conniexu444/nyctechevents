@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_5a023ff1",
-      "name": "Reading Hour",
-      "type": "tech",
-      "locationId": "",
-      "communityId": "com_fractal",
-      "description": "Bring a book, or borrow one from the Fractal Library. We will read quietly for an hour :)",
-      "startDate": "2026-12-09T19:00:00Z",
-      "endDate": "2026-12-09T20:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-8cbde80c.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-j83t",
-        "original_event_id": "_clr78bah8pmj4ohnacrjcpq2dkskocq0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Fractal Campus NYC",
-          "website": "https://luma.com/nyc-tech",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "111 Conselyea St\n111 Conselyea St, Brooklyn, New York",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Fractal Campus NYC",
-          "url": "https://luma.com/nyc-tech",
-          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFoOHBtajRvaG5hY3JqY3BxMmRrc2tvY3EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_279055e7",
       "name": "cozy cafe @ fractal",
       "type": "tech",
@@ -423,7 +369,7 @@
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "MERRY SHIPMAS \ud83c\udf84 The nerdiest Christmas hackathon.\nThis is the New York edition, together with Fractal Accelerator. Monday 14 December, 18:00 to 21:00, at Fractal Campus, Brooklyn.\nSanta's evil twin hung something on your tree. It's a laptop. \ud83c\udf81\n...what will you ship before Christmas? Find your first users in 7 days. Meet other builders, build something with AI, and get real people using it before the year ends.\n\nPRIZES \ud83c\udfc6\n$1,500 in prizes\n\ud83e\udd47 1st place: $1,000 in Nebius Token Factory credits\n\ud83e\udd48 2nd place: $500 in Nebius Token Factory credits\n\u26a1 Every builder who joins gets $100 in OpenAI API credits.\n\ud83c\udf85 More prizes and surprises are still in Santa's sack. Stay tuned. \ud83d\udc40\n\n\n\n\nHOW IT WORKS\n\ud83c\udf84 Saturday 12 December: the hackathon opens online, from anywhere.\n\ud83e\udd8c In person: San Francisco, Bangalore and London on Saturday 12, New York on Monday 14.\n\ud83d\udef7 Then 7 days online to ship, until Saturday 19 December, 23:59 PT.\n\ud83c\udf81 Judges to be revealed soon. Keep an eye on your inbox.\n\nSPONSORED BY\n\ud83d\udfe3 Fetch.ai. Build AI agents and put them in front of users with ASI:One. fetch.ai\n\ud83d\udfe2 OpenAI. The company behind ChatGPT and the GPT models. openai.com\n\ud83d\udc9c Lovable. Build apps and websites by chatting with AI. lovable.dev\n\ud83d\udd35 Nebius. The AI cloud: GPUs and inference to build and run AI. nebius.com\n\ud83d\udfe1 Linq. One API for every messaging channel, so your agent can text like a human. linqapp.com\n\ud83e\udd80 Shelled AI. Software that builds itself: one prompt in, working software out. shelled.ai\n\ud83d\udfe0 Luxor. Agent cloud: sandboxes for AI agents, fast CI runners and AI code review. luxor.ai\n\nLAST SEASON \u2744\ufe0f\nStranger Builds, our Halloween hackathon: 1,282 builders signed up and 109 projects shipped. This time, it is Christmas.\n\u26c4 Want to judge or sponsor? Write to hey@nerdconf.com\n\n\nJOIN THE OTHER EDITIONS\nSan Francisco: https://luma.com/5623x3ae\nBangalore: https://luma.com/t1bhjc0d\nLondon: https://luma.com/287lbg3w\nOnline: https://luma.com/26pn0mh3\nNERDCONF runs hackathons in San Francisco and around the world, with a global network of 25K+ builders. merryshipmas.com",
+      "description": "MERRY SHIPMAS \ud83c\udf84 The nerdiest Christmas hackathon.\nThis is the New York edition, together with Fractal Accelerator. Monday 14 December, 18:00 to 21:00, at Fractal Campus, Brooklyn.\nSanta's evil twin hung something on your tree. It's a laptop. \ud83c\udf81\n...what will you ship before Christmas? Find your first users in 7 days. Meet other builders, build something with AI, and get real people using it before the year ends.\n\nPRIZES \ud83c\udfc6\n$1,500 in prizes\n\ud83e\udd47 1st place: $1,000 in Nebius Token Factory credits\n\ud83e\udd48 2nd place: $500 in Nebius Token Factory credits\n\u26a1 Partner builder perks and starter credits (including limited-pool OpenAI API credits) unlock inside app.merryshipmas.com once you complete onboarding and pick a challenge.\n\ud83c\udf85 More prizes and surprises are still in Santa's sack. Stay tuned. \ud83d\udc40\n\n\n\n\nHOW IT WORKS\n\ud83c\udf84 Saturday 12 December**:** the hackathon opens online, from anywhere.\n\ud83e\udd8c In person: San Francisco, Bangalore and London on Saturday 12, New York on Monday 14.\n\ud83d\udef7 Then 7 days online to ship, until Saturday 19 December, 23:59 PT.\n\ud83c\udf81 Judges to be revealed soon. Keep an eye on your inbox.\n\nSPONSORED BY\n\ud83d\udfe3 Fetch.ai****. Build AI agents and put them in front of users with ASI:One. fetch.ai\n\ud83d\udfe2 OpenAI. The company behind ChatGPT and the GPT models. openai.com\n\ud83d\udc9c Lovable. Build apps and websites by chatting with AI. lovable.dev\n\ud83d\udd35 Nebius. The AI cloud: GPUs and inference to build and run AI. nebius.com\n\ud83d\udfe1 Linq****. One API for every messaging channel, so your agent can text like a human. linqapp.com\n\ud83e\udd80 Shelled AI****. Software that builds itself: one prompt in, working software out. shelled.ai\n\nLAST SEASON \u2744\ufe0f\nStranger Builds, our Halloween hackathon: 1,282 builders signed up and 109 projects shipped. This time, it is Christmas.\n\u26c4 Want to judge or sponsor? Write to hey@nerdconf.com\n\n\nJOIN THE OTHER EDITIONS\nSan Francisco: https://luma.com/5623x3ae\nBangalore: https://luma.com/t1bhjc0d\nLondon: https://luma.com/287lbg3w\nOnline: https://luma.com/26pn0mh3\nNERDCONF runs hackathons in San Francisco and around the world, with a global network of 25K+ builders. merryshipmas.com",
       "startDate": "2026-12-14T23:00:00Z",
       "endDate": "2026-12-15T02:00:00Z",
       "category": [
@@ -449,7 +395,7 @@
         "original_event_id": "_clr78b9jctt7aiq69p1kgc2bcd7n4li0clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "MERRY SHIPMAS \ud83c\udf84",
-          "website": "https://luma.com/stranger-builds",
+          "website": "https://luma.com/merryshipmas",
           "instagram": "",
           "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
         },
@@ -464,11 +410,65 @@
         "luma_source": true,
         "luma_host": {
           "name": "MERRY SHIPMAS \ud83c\udf84",
-          "url": "https://luma.com/stranger-builds",
+          "url": "https://luma.com/merryshipmas",
           "image": "https://images.lumacdn.com/uploads/am/873acc7f-8811-46cf-93b9-9ea981ac7c5e.jpg",
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjlqY3R0N2FpcTY5cDFrZ2MyYmNkN240bGkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_3a6e82cb",
+      "name": "Is Software Dead? (Group Discussion)",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Where are you finding yourself on the \u201csoftware is dead/in the future cheap AIs will just do whatever people want on the fly\" vs. \u201cthe software industry is changing/different kinds of software businesses will rise and create more wealth than ever\u201d continuum, friend?\nCome join a cozy moderated group discussion and find out.\nWe'll discuss...\nThe present and near future:\nUsing current AI tools, one can spin up a clone of most consumer software in minutes. In the near future, this will become more streamlined - you won't need a clone of Photoshop if your LLM precisely edits the photo for you from just your prompting. Open source models might even make this free or cheap.\nThis is super cool for consumers but scary for people who've staked their careers in software. Software has historically made many very rich, but that might be changing. (See Andrew Wilkinson's comparison to aluminum, below.)\nLooking into the next few years, what characteristics might keep a software company safe or put it out of business?\n10 years from now:\nAssuming we avoid irreversible catastrophe, what kind of tech and business models might power this future?\nIf software-as-we-now-know-it no longer generates the $1B valuations of the past, what industries, if any, have taken its place?\n-\nSome background ahead of the discussion:\nPieter Levels, a well-known software entrepreneur, declared \"software is dead\" on Twitter.\nAndrew Wilkinson, who made most of his wealth investing in software companies, recently sent an email similarly declaring that \"software is dead.\" He elaborates in this podcast episode, comparing the devaluation of software today to the devaluation of aluminum when it became cheap to produce.\nNot everyone agrees though. Steven Sinofsky, on behalf of the Andreessen Horowitz fund, wrote this piece called \"Death of Software. Nah.\" in which he says the future is hard to predict, change often happens slower than people expect, and that the software business is likely to expand rather than die.\nRelated, Scott Alexander's recent essay \"The 'Project of Software' Has Always Been Complete,\" argues that, in terms of what we think of as software today - like cooking and education apps and social networks, \"the social project of creating exciting, billion dollar software is done\" but there will always be business opportunity at the edge of what's possible with new technology.\nWhat do YOU think? Come share.\n-\n\nLooking forward to seeing you there!",
+      "startDate": "2026-12-15T23:30:00Z",
+      "endDate": "2026-12-16T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-c7113cfa.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/0dn0bs6t",
+        "original_event_id": "_clr78bbjd9k44pr6cl3kitpnap2l8dq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Ann Pierce",
+          "website": "https://luma.com/user/usr-x5OXj3LwEoF10D1",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Ann Pierce",
+          "url": "https://luma.com/user/usr-x5OXj3LwEoF10D1",
+          "image": "https://images.lumacdn.com/avatars/s6/2d5d252a-1500-4d7f-b0ff-00993e27b97a",
+          "type": "Person"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJqZDlrNDRwcjZjbDNraXRwbmFwMmw4ZHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -3432,5 +3432,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-08T19:58:35.744056"
+  "timestamp": "2026-12-09T23:01:59.694803"
 }
