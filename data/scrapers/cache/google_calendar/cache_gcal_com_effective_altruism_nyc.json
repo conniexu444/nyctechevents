@@ -1,55 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_effective_altruism_nyc_25c8a97c",
-      "name": "Smallpox Eradication Day",
-      "type": "effective altruism",
-      "locationId": "",
-      "communityId": "com_effective_altruism_nyc",
-      "description": "<a href=\"https://www.google.com/url?q=http://effective-altruism.com/ea/1t5/500_million_but_not_a_single_one_more/&amp;sa=D&amp;source=calendar&amp;ust=1671557547900138&amp;usg=AOvVaw2Lr9IfXaUGtgAoeyHQwk46\" target=\"_blank\">http://effective-altruism.com/ea/1t5/500_million_but_not_a_single_one_more/</a><br><br><br>500 million people died, but we turned &quot;Smallpox is&quot; into <a href=\"https://www.google.com/url?q=https://en.wikipedia.org/wiki/Smallpox&amp;sa=D&amp;source=calendar&amp;ust=1671557547900138&amp;usg=AOvVaw2M2sM7e03Vz44TJnDh7fEb\" target=\"_blank\">&quot;Smallpox was&quot;</a>. This is one of our species&#39; greatest victories over suffering; it&#39;s a good time to celebrate and to remember.<br>.",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-10",
-      "category": [
-        "effective altruism",
-        "impact",
-        "philosophy",
-        "community"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": null,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://www.google.com/calendar/event?eid=MThuc3NpcTJkNXRvbW8yNGxtbGg1YzhhNDBfMjAyNjEyMDkgaGJ2ZXRxZjVoMXBkMG9mMHZuNnV2cGhxdHNAZw",
-        "original_event_id": "18nssiq2d5tomo24lmlh5c8a40_20261209",
-        "organizer": {
-          "name": "Effective Altruism NYC Events",
-          "website": "",
-          "instagram": "",
-          "email": "hbvetqf5h1pd0of0vn6uvphqts@group.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": false,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=MThuc3NpcTJkNXRvbW8yNGxtbGg1YzhhNDBfMjAyNjEyMDkgaGJ2ZXRxZjVoMXBkMG9mMHZuNnV2cGhxdHNAZw"
-      }
-    },
-    {
       "id": "evt_gcal_com_effective_altruism_nyc_2bee10f0",
       "name": "Derek Parfit's Birthday!",
       "type": "effective altruism",
@@ -744,7 +695,56 @@
         "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=Nm0ycmVzNjVrdHI2ZGZmNzdlNm9scGFuYzVfMjAyNzExMTQgaGJ2ZXRxZjVoMXBkMG9mMHZuNnV2cGhxdHNAZw"
       }
+    },
+    {
+      "id": "evt_gcal_com_effective_altruism_nyc_980e20a6",
+      "name": "Smallpox Eradication Day",
+      "type": "effective altruism",
+      "locationId": "",
+      "communityId": "com_effective_altruism_nyc",
+      "description": "<a href=\"https://www.google.com/url?q=http://effective-altruism.com/ea/1t5/500_million_but_not_a_single_one_more/&amp;sa=D&amp;source=calendar&amp;ust=1671557547900138&amp;usg=AOvVaw2Lr9IfXaUGtgAoeyHQwk46\" target=\"_blank\">http://effective-altruism.com/ea/1t5/500_million_but_not_a_single_one_more/</a><br><br><br>500 million people died, but we turned &quot;Smallpox is&quot; into <a href=\"https://www.google.com/url?q=https://en.wikipedia.org/wiki/Smallpox&amp;sa=D&amp;source=calendar&amp;ust=1671557547900138&amp;usg=AOvVaw2M2sM7e03Vz44TJnDh7fEb\" target=\"_blank\">&quot;Smallpox was&quot;</a>. This is one of our species&#39; greatest victories over suffering; it&#39;s a good time to celebrate and to remember.<br>.",
+      "startDate": "2027-12-09",
+      "endDate": "2027-12-10",
+      "category": [
+        "effective altruism",
+        "impact",
+        "philosophy",
+        "community"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": null,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://www.google.com/calendar/event?eid=MThuc3NpcTJkNXRvbW8yNGxtbGg1YzhhNDBfMjAyNzEyMDkgaGJ2ZXRxZjVoMXBkMG9mMHZuNnV2cGhxdHNAZw",
+        "original_event_id": "18nssiq2d5tomo24lmlh5c8a40_20271209",
+        "organizer": {
+          "name": "Effective Altruism NYC Events",
+          "website": "",
+          "instagram": "",
+          "email": "hbvetqf5h1pd0of0vn6uvphqts@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": false,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=MThuc3NpcTJkNXRvbW8yNGxtbGg1YzhhNDBfMjAyNzEyMDkgaGJ2ZXRxZjVoMXBkMG9mMHZuNnV2cGhxdHNAZw"
+      }
     }
   ],
-  "timestamp": "2026-12-09T23:01:32.009496"
+  "timestamp": "2026-12-11T00:58:30.893349"
 }

@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_south_park_commons_a35807a8",
-      "name": "Design Chat with John Bai, SpaceXSI",
-      "type": "technology",
-      "locationId": "",
-      "communityId": "com_south_park_commons",
-      "description": "South Park Commons is delighted to host John Bai for our Design Chat series with Soleio.\nEvent Details\n4:30pm: Doors Open\n5pm-6pm: Design Chat\nJohn Bai is a product designer at SpaceXSI, working on AI-native product experiences across Grok Bot, X, and Cursor. Over the past decade, he has designed products at Plaid, Lyft, and Dropbox. A RISD graduate based in New York, he explores how emerging tools are reshaping the role, process, and craft of product design.\nWebsite:\u00a0johnb.ai\u00a0\u00b7\u00a0X:\u00a0@johnbai \u00b7\u00a0Instagram:\u00a0@bohnjai\nAbout South Park Commons (SPC)\nSPC is a technical community and venture fund dedicated to helping founders, researchers, and technologists figure out what to work on next\u2014what we call the -1 to 0 stage of your career. We believe this is best accomplished in the most talent-dense community possible.\nSPC events are open to members, alumni, and special guests of the community. The best way to join events at SPC is to apply for SPC membership.\n*Please note doors close at event start time and we are unable to accommodate pending, waitlist, or late arrivals.",
-      "startDate": "2026-12-10T00:30:00Z",
-      "endDate": "2026-12-10T02:00:00Z",
-      "category": [
-        "technology",
-        "innovation",
-        "learning",
-        "community"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-577a87b7.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/john-bai-spc",
-        "original_event_id": "_clr78bajeh7n2qb5ala58sj8apl74rq0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "South Park Commons",
-          "website": "https://luma.com/southparkcommons-events",
-          "instagram": "",
-          "email": "bfptu3ajdae5cc2k16cvs1amenbft762@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "San Francisco, CA\nSan Francisco, California",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "South Park Commons",
-          "url": "https://luma.com/southparkcommons-events",
-          "image": "https://images.lumacdn.com/calendars/zd/801eab25-f945-44b2-8d32-29a455bd485d",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFqZWg3bjJxYjVhbGE1OHNqOGFwbDc0cnEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgYmZwdHUzYWpkYWU1Y2MyazE2Y3ZzMWFtZW5iZnQ3NjJAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_south_park_commons_36788046",
       "name": "Compute Stack Forum: Conversation with Mike Davies, Intel",
       "type": "technology",
@@ -109,5 +55,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-09T23:02:01.274004"
+  "timestamp": "2026-12-11T00:58:57.282439"
 }

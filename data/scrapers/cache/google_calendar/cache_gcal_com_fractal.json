@@ -1,14 +1,14 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_279055e7",
-      "name": "cozy cafe @ fractal",
+      "id": "evt_gcal_com_fractal_14b54c46",
+      "name": "NYC Tech Meet",
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "Join us for cozy cafe hour @ fractal \u2615\ufe0f\nThere will be coffee, ambient music, and cozy vibes. come read, write, and cowork with friends. Chatting is recommended in small groups only, like at a cafe.\nthere is a piano and a guitar! if you want to play some ambient music that would be lovely.\npicnic style- pls bring snacks, fruit, baked goods, cider, wine, hot chocolate, flowers, tarot, etc.\nfeel free to bring friends. you don't have to be a fractal member. see you there! \u2728\nhttps://partiful.com/e/9yJb8hjVtnjiiWWbihkK\n\u2014 some new things \u2014\nsome people have asked to set up stations. You can do that! feel free to set up a station of your own within the cozy cafe.\nthis time we're extending cozy cafe into wine hours so people can come by after work \ud83e\udd0d\ncozy cafe is sponsored by cuties.app",
-      "startDate": "2026-12-10T19:00:00Z",
-      "endDate": "2026-12-11T02:00:00Z",
+      "description": "Session for anyone currently working on Leetcode problems or actively interviewing for tech roles to solve, discuss, etc\nCurrently focused on Neetcode 250 & System Design problems",
+      "startDate": "2026-12-11T23:00:00Z",
+      "endDate": "2026-12-12T02:00:00Z",
       "category": [
         "tech",
         "startup",
@@ -24,15 +24,15 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-15f042d6.jpg",
+      "image": "events/luma-event-3255cb2f.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
-        "source_url": "https://luma.com/db8qp16m",
-        "original_event_id": "_clr78bbmdlb3iga895c4gmamd56j0rq0clr6arjkecn6ot9edlgg",
+        "source_url": "https://luma.com/9oyp4t5s",
+        "original_event_id": "_clr78bb8c5rkam27elln2gqn8d246da0clr6arjkecn6ot9edlgg",
         "organizer": {
-          "name": "christineist",
-          "website": "https://luma.com/user/usr-cvXaB7zRXlvNrfl",
+          "name": "Cleopatra J",
+          "website": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
           "instagram": "",
           "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
         },
@@ -46,66 +46,12 @@
         "featured": false,
         "luma_source": true,
         "luma_host": {
-          "name": "christineist",
-          "url": "https://luma.com/user/usr-cvXaB7zRXlvNrfl",
-          "image": "https://images.lumacdn.com/uploads/t4/577199bd-5429-429f-8635-83103bce79ca.jpg",
+          "name": "Cleopatra J",
+          "url": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
+          "image": "https://cdn.lu.ma/avatars-default/avatar_38.png",
           "type": "Person"
         },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJtZGxiM2lnYTg5NWM0Z21hbWQ1NmowcnEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
-      "id": "evt_gcal_com_fractal_02aebc3f",
-      "name": "Zed's Party Machine",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "I'm Zed, and I run this party.\nHave you ever attended a party hosted by a sophisticated and elegant cardboard robot like myself? Of course you haven't.\nAll you need is your phone to participate in my one of a kind room-scale party game experience.\nPrepare yourself to laugh, to cry, to win, to lose, to make a new friend, and to be roasted by none other than yours truly.\nIf you want to see more of me, follow me on Instagram. Or don't. It's not like I care.\n\nhttps://www.instagram.com/partytechhq",
-      "startDate": "2026-12-10T23:00:00Z",
-      "endDate": "2026-12-11T00:30:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-a3ffba0b.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/jg049g48",
-        "original_event_id": "_clr78bag8gr6au9pc5j3cc9lc95ngjq0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Cole",
-          "website": "https://luma.com/user/usr-muUukvldrHDE5Dw",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Cole",
-          "url": "https://luma.com/user/usr-muUukvldrHDE5Dw",
-          "image": "https://cdn.lu.ma/avatars-default/avatar_1.png",
-          "type": "Person"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFnOGdyNmF1OXBjNWozY2M5bGM5NW5nanEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI4YzVya2FtMjdlbGxuMmdxbjhkMjQ2ZGEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -365,11 +311,11 @@
     },
     {
       "id": "evt_gcal_com_fractal_e49ca936",
-      "name": "Merry Shipmas \u00b7 New York",
+      "name": "Merry Shipmas | +U$10,000 in prizes | New York",
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "MERRY SHIPMAS \ud83c\udf84 The nerdiest Christmas hackathon.\nThis is the New York edition, together with Fractal Accelerator. Monday 14 December, 18:00 to 21:00, at Fractal Campus, Brooklyn.\nSanta's evil twin hung something on your tree. It's a laptop. \ud83c\udf81\n...what will you ship before Christmas? Find your first users in 7 days. Meet other builders, build something with AI, and get real people using it before the year ends.\n\nPRIZES \ud83c\udfc6\n$1,500 in prizes\n\ud83e\udd47 1st place: $1,000 in Nebius Token Factory credits\n\ud83e\udd48 2nd place: $500 in Nebius Token Factory credits\n\u26a1 Partner builder perks and starter credits (including limited-pool OpenAI API credits) unlock inside app.merryshipmas.com once you complete onboarding and pick a challenge.\n\ud83c\udf85 More prizes and surprises are still in Santa's sack. Stay tuned. \ud83d\udc40\n\n\n\n\nHOW IT WORKS\n\ud83c\udf84 Saturday 12 December**:** the hackathon opens online, from anywhere.\n\ud83e\udd8c In person: San Francisco, Bangalore and London on Saturday 12, New York on Monday 14.\n\ud83d\udef7 Then 7 days online to ship, until Saturday 19 December, 23:59 PT.\n\ud83c\udf81 Judges to be revealed soon. Keep an eye on your inbox.\n\nSPONSORED BY\n\ud83d\udfe3 Fetch.ai****. Build AI agents and put them in front of users with ASI:One. fetch.ai\n\ud83d\udfe2 OpenAI. The company behind ChatGPT and the GPT models. openai.com\n\ud83d\udc9c Lovable. Build apps and websites by chatting with AI. lovable.dev\n\ud83d\udd35 Nebius. The AI cloud: GPUs and inference to build and run AI. nebius.com\n\ud83d\udfe1 Linq****. One API for every messaging channel, so your agent can text like a human. linqapp.com\n\ud83e\udd80 Shelled AI****. Software that builds itself: one prompt in, working software out. shelled.ai\n\nLAST SEASON \u2744\ufe0f\nStranger Builds, our Halloween hackathon: 1,282 builders signed up and 109 projects shipped. This time, it is Christmas.\n\u26c4 Want to judge or sponsor? Write to hey@nerdconf.com\n\n\nJOIN THE OTHER EDITIONS\nSan Francisco: https://luma.com/5623x3ae\nBangalore: https://luma.com/t1bhjc0d\nLondon: https://luma.com/287lbg3w\nOnline: https://luma.com/26pn0mh3\nNERDCONF runs hackathons in San Francisco and around the world, with a global network of 25K+ builders. merryshipmas.com",
+      "description": "MERRY SHIPMAS \ud83c\udf84 The nerdiest Christmas hackathon.\nThis is the New York edition, together with Fractal Accelerator. Monday 14 December, 18:00 to 21:00, at Fractal Campus, Brooklyn.\nSanta's evil twin hung something on your tree. It's a laptop. \ud83c\udf81\n...what will you ship before Christmas? Find your first users in 7 days. Meet other builders, build something with AI, and get real people using it before the year ends.\n\nPRIZES \ud83c\udfc6\n+U$10,000 in prizes\n\ud83d\udfe3 Fetch.ai challenge: 1st U$1,000 \u00b7 2nd U$500\n\ud83d\uddf3\ufe0f People's Choice, presented by Fetch.ai: U$500\n\ud83d\udfe1 Linq challenge: 1st U$1,500 \u00b7 2nd U$500\n\ud83e\udd80 Shelled AI challenge: U$700\n\ud83c\udfc6 Community Cup: 1st U$400 \u00b7 2nd U$300 \u00b7 3rd U$100\n\ud83c\udfd9\ufe0f Best of the city: U$200 each in San Francisco, New York, London, Bengaluru and Mar del Plata\n\ud83d\udd13 Open build: U$5\n\u2696\ufe0f Judge's prize: U$500\n\ud83d\udd35 Nebius challenge: 1st U$1,000 \u00b7 2nd U$500 in credits\n\ud83d\ude80 Founder Institute: a spot in a 2027 AI Agentic Accelerator cohort, about U$1,500 in value\n\u26a1 Partner perks and starter credits unlock inside app.merryshipmas.com once you pick a challenge.\n\n\n\n\nHOW IT WORKS\n\ud83c\udf84 Saturday 12 December**:** the hackathon opens online, from anywhere.\n\ud83e\udd8c In person: San Francisco, Bangalore and London on Saturday 12, New York on Monday 14.\n\ud83d\udef7 Then 7 days online to ship, until Saturday 19 December, 23:59 PT.\n\ud83c\udf81 Judges to be revealed soon. Keep an eye on your inbox.\n\nSPONSORED BY\n\ud83d\udfe3 Fetch.ai****. Build AI agents and put them in front of users with ASI:One. fetch.ai\n\ud83d\udfe2 OpenAI. The company behind ChatGPT and the GPT models. openai.com\n\ud83d\udc9c Lovable. Build apps and websites by chatting with AI. lovable.dev\n\ud83d\udd35 Nebius. The AI cloud: GPUs and inference to build and run AI. nebius.com\n\ud83d\udfe1 Linq****. One API for every messaging channel, so your agent can text like a human. linqapp.com\n\ud83e\udd80 Shelled AI****. Software that builds itself: one prompt in, working software out. shelled.ai\n\nLAST SEASON \u2744\ufe0f\nStranger Builds, our Halloween hackathon: 1,282 builders signed up and 109 projects shipped. This time, it is Christmas.\n\u26c4 Want to judge or sponsor? Write to hey@nerdconf.com\n\n\nJOIN THE OTHER EDITIONS\nSan Francisco: https://luma.com/5623x3ae\nBangalore: https://luma.com/t1bhjc0d\nLondon: https://luma.com/287lbg3w\nOnline: https://luma.com/26pn0mh3\nNERDCONF runs hackathons in San Francisco and around the world, with a global network of 25K+ builders. merryshipmas.com",
       "startDate": "2026-12-14T23:00:00Z",
       "endDate": "2026-12-15T02:00:00Z",
       "category": [
@@ -387,7 +333,7 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-2cf0fc05.jpg",
+      "image": "events/luma-event-9adfd0a1.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -487,8 +433,8 @@
         "education"
       ],
       "price": {
-        "amount": 10.4,
-        "type": "Paid",
+        "amount": 0.0,
+        "type": "Free",
         "currency": "USD",
         "details": "General Admission"
       },
@@ -3432,5 +3378,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-09T23:01:59.694803"
+  "timestamp": "2026-12-11T00:58:55.770695"
 }
