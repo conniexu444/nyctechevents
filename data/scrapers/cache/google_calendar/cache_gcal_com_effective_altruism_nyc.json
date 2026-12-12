@@ -744,7 +744,56 @@
         "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=MThuc3NpcTJkNXRvbW8yNGxtbGg1YzhhNDBfMjAyNzEyMDkgaGJ2ZXRxZjVoMXBkMG9mMHZuNnV2cGhxdHNAZw"
       }
+    },
+    {
+      "id": "evt_gcal_com_effective_altruism_nyc_f451b593",
+      "name": "Derek Parfit's Birthday!",
+      "type": "effective altruism",
+      "locationId": "",
+      "communityId": "com_effective_altruism_nyc",
+      "description": "<a href=\"https://www.google.com/url?q=https://en.wikipedia.org/wiki/Derek_Parfit&amp;sa=D&amp;source=calendar&amp;ust=1671557547909792&amp;usg=AOvVaw2BFY-ERvvYRIfECWD_0Jvj\" target=\"_blank\">Derek Parfit</a>\u00a0was perhaps the greatest moral philosopher of the 20th century, in how he shaped the discipline and raised important new questions.\u00a0<br><br>He gave us the Repugnant Conclusion and the Hitchhiker&#39;s Dilemma, and put a plug for giving 10% into <i>On What Matters</i>, his masterpiece. Had he lived long enough to finish another volume, he had <a href=\"https://www.google.com/url?q=http://dailynous.com/2017/01/02/derek-parfit-1942-2017/%23comment-96731&amp;sa=D&amp;source=calendar&amp;ust=1671557547909792&amp;usg=AOvVaw2Y8vbk28wweupN5IRHEzYy\" target=\"_blank\">plans</a>\u00a0to discuss existential risk and dive deeper into questions of how we ought to act.<br><br>How to celebrate Parfit&#39;s life and work? You could discuss population ethics, philosophize about something else, or consider, as a group, ways to make your lives slightly more rational. (Or just eat cake and sing Happy Birthday and engage in idle, friendly conversation; Parfit surely wouldn&#39;t object.)",
+      "startDate": "2027-12-11",
+      "endDate": "2027-12-12",
+      "category": [
+        "effective altruism",
+        "impact",
+        "philosophy",
+        "community"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": null,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://www.google.com/calendar/event?eid=MmhwOGxycXA2Nm1ya2tvMGJwN2ZoNW52ZzRfMjAyNzEyMTEgaGJ2ZXRxZjVoMXBkMG9mMHZuNnV2cGhxdHNAZw",
+        "original_event_id": "2hp8lrqp66mrkko0bp7fh5nvg4_20271211",
+        "organizer": {
+          "name": "Effective Altruism NYC Events",
+          "website": "",
+          "instagram": "",
+          "email": "hbvetqf5h1pd0of0vn6uvphqts@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": false,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=MmhwOGxycXA2Nm1ya2tvMGJwN2ZoNW52ZzRfMjAyNzEyMTEgaGJ2ZXRxZjVoMXBkMG9mMHZuNnV2cGhxdHNAZw"
+      }
     }
   ],
-  "timestamp": "2026-12-11T00:58:30.893349"
+  "timestamp": "2026-12-12T01:03:36.873033"
 }

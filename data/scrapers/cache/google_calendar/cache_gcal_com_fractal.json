@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_14b54c46",
-      "name": "NYC Tech Meet",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "Session for anyone currently working on Leetcode problems or actively interviewing for tech roles to solve, discuss, etc\nCurrently focused on Neetcode 250 & System Design problems",
-      "startDate": "2026-12-11T23:00:00Z",
-      "endDate": "2026-12-12T02:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-3255cb2f.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/9oyp4t5s",
-        "original_event_id": "_clr78bb8c5rkam27elln2gqn8d246da0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Cleopatra J",
-          "website": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Cleopatra J",
-          "url": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
-          "image": "https://cdn.lu.ma/avatars-default/avatar_38.png",
-          "type": "Person"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI4YzVya2FtMjdlbGxuMmdxbjhkMjQ2ZGEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_e106eee2",
       "name": "Private Event",
       "type": "tech",
@@ -315,7 +261,7 @@
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "MERRY SHIPMAS \ud83c\udf84 The nerdiest Christmas hackathon.\nThis is the New York edition, together with Fractal Accelerator. Monday 14 December, 18:00 to 21:00, at Fractal Campus, Brooklyn.\nSanta's evil twin hung something on your tree. It's a laptop. \ud83c\udf81\n...what will you ship before Christmas? Find your first users in 7 days. Meet other builders, build something with AI, and get real people using it before the year ends.\n\nPRIZES \ud83c\udfc6\n+U$10,000 in prizes\n\ud83d\udfe3 Fetch.ai challenge: 1st U$1,000 \u00b7 2nd U$500\n\ud83d\uddf3\ufe0f People's Choice, presented by Fetch.ai: U$500\n\ud83d\udfe1 Linq challenge: 1st U$1,500 \u00b7 2nd U$500\n\ud83e\udd80 Shelled AI challenge: U$700\n\ud83c\udfc6 Community Cup: 1st U$400 \u00b7 2nd U$300 \u00b7 3rd U$100\n\ud83c\udfd9\ufe0f Best of the city: U$200 each in San Francisco, New York, London, Bengaluru and Mar del Plata\n\ud83d\udd13 Open build: U$5\n\u2696\ufe0f Judge's prize: U$500\n\ud83d\udd35 Nebius challenge: 1st U$1,000 \u00b7 2nd U$500 in credits\n\ud83d\ude80 Founder Institute: a spot in a 2027 AI Agentic Accelerator cohort, about U$1,500 in value\n\u26a1 Partner perks and starter credits unlock inside app.merryshipmas.com once you pick a challenge.\n\n\n\n\nHOW IT WORKS\n\ud83c\udf84 Saturday 12 December**:** the hackathon opens online, from anywhere.\n\ud83e\udd8c In person: San Francisco, Bangalore and London on Saturday 12, New York on Monday 14.\n\ud83d\udef7 Then 7 days online to ship, until Saturday 19 December, 23:59 PT.\n\ud83c\udf81 Judges to be revealed soon. Keep an eye on your inbox.\n\nSPONSORED BY\n\ud83d\udfe3 Fetch.ai****. Build AI agents and put them in front of users with ASI:One. fetch.ai\n\ud83d\udfe2 OpenAI. The company behind ChatGPT and the GPT models. openai.com\n\ud83d\udc9c Lovable. Build apps and websites by chatting with AI. lovable.dev\n\ud83d\udd35 Nebius. The AI cloud: GPUs and inference to build and run AI. nebius.com\n\ud83d\udfe1 Linq****. One API for every messaging channel, so your agent can text like a human. linqapp.com\n\ud83e\udd80 Shelled AI****. Software that builds itself: one prompt in, working software out. shelled.ai\n\nLAST SEASON \u2744\ufe0f\nStranger Builds, our Halloween hackathon: 1,282 builders signed up and 109 projects shipped. This time, it is Christmas.\n\u26c4 Want to judge or sponsor? Write to hey@nerdconf.com\n\n\nJOIN THE OTHER EDITIONS\nSan Francisco: https://luma.com/5623x3ae\nBangalore: https://luma.com/t1bhjc0d\nLondon: https://luma.com/287lbg3w\nOnline: https://luma.com/26pn0mh3\nNERDCONF runs hackathons in San Francisco and around the world, with a global network of 25K+ builders. merryshipmas.com",
+      "description": "MERRY SHIPMAS \ud83c\udf84 The nerdiest Christmas hackathon.\nThis is the New York edition, together with Fractal Accelerator. Monday 14 December, 18:00 to 21:00, at Fractal Campus, Brooklyn.\nSanta's evil twin hung something on your tree. It's a laptop. \ud83c\udf81\n...what will you ship before Christmas? Find your first users in 7 days. Meet other builders, build something with AI, and get real people using it before the year ends.\n\nPRIZES \ud83c\udfc6\n+U$10,000 in prizes\n\ud83d\udfe3 Fetch.ai challenge: 1st U$1,000 \u00b7 2nd U$500\n\ud83d\uddf3\ufe0f People's Choice, presented by Fetch.ai: U$500\n\ud83d\udfe1 Linq challenge: 1st U$1,500 \u00b7 2nd U$500\n\ud83e\udd80 Shelled AI challenge: U$700\n\ud83c\udfc6 Community Cup: 1st U$400 \u00b7 2nd U$300 \u00b7 3rd U$100\n\ud83c\udfd9\ufe0f Best of the city: U$200 each in San Francisco, New York, London, Bengaluru and Mar del Plata\n\ud83d\udd13 Open build: U$5\n\u2696\ufe0f Judge's prize: U$500\n\ud83d\udd35 Nebius challenge: 1st U$1,000 \u00b7 2nd U$500 in credits\n\ud83d\ude80 Founder Institute: a spot in a 2027 AI Agentic Accelerator cohort, about U$1,500 in value\n\u26a1 Partner perks and starter credits unlock inside app.merryshipmas.com once you pick a challenge.\n\n\n\n\nHOW IT WORKS\n\ud83c\udf84 Saturday 12 December**:** the hackathon opens online, from anywhere.\n\ud83e\udd8c In person: San Francisco, Bangalore and London on Saturday 12, New York on Monday 14.\n\ud83d\udef7 Then 7 days online to ship, until Saturday 19 December, 23:59 PT.\n\ud83c\udf81 Judges to be revealed soon. Keep an eye on your inbox.\n\nSPONSORED BY\n\ud83d\udfe3 Fetch.ai****. Build AI agents and put them in front of users with ASI:One. fetch.ai\n\ud83d\udfe2 OpenAI. The company behind ChatGPT and the GPT models. openai.com\n\ud83d\udc9c Lovable. Build apps and websites by chatting with AI. lovable.dev\n\ud83d\udd35 Nebius. The AI cloud: GPUs and inference to build and run AI. nebius.com\n\ud83d\udfe1 Linq****. One API for every messaging channel, so your agent can text like a human. linqapp.com\n\ud83e\udd80 Shelled AI****. Software that builds itself: one prompt in, working software out. shelled.ai\n\ud83e\udde1 Alook. The official builder chat of Merry Shipmas: your team and your coding agents in one shared server. alook.ai\n\nLAST SEASON \u2744\ufe0f\nStranger Builds, our Halloween hackathon: 1,282 builders signed up and 109 projects shipped. This time, it is Christmas.\n\u26c4 Want to judge or sponsor? Write to hey@nerdconf.com\n\n\nJOIN THE OTHER EDITIONS\nSan Francisco: https://luma.com/5623x3ae\nBangalore: https://luma.com/t1bhjc0d\nLondon: https://luma.com/287lbg3w\nOnline: https://luma.com/26pn0mh3\nNERDCONF runs hackathons in San Francisco and around the world, with a global network of 25K+ builders. merryshipmas.com",
       "startDate": "2026-12-14T23:00:00Z",
       "endDate": "2026-12-15T02:00:00Z",
       "category": [
@@ -333,7 +279,7 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-9adfd0a1.jpg",
+      "image": "events/luma-event-3572ba92.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -369,7 +315,7 @@
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "Where are you finding yourself on the \u201csoftware is dead/in the future cheap AIs will just do whatever people want on the fly\" vs. \u201cthe software industry is changing/different kinds of software businesses will rise and create more wealth than ever\u201d continuum, friend?\nCome join a cozy moderated group discussion and find out.\nWe'll discuss...\nThe present and near future:\nUsing current AI tools, one can spin up a clone of most consumer software in minutes. In the near future, this will become more streamlined - you won't need a clone of Photoshop if your LLM precisely edits the photo for you from just your prompting. Open source models might even make this free or cheap.\nThis is super cool for consumers but scary for people who've staked their careers in software. Software has historically made many very rich, but that might be changing. (See Andrew Wilkinson's comparison to aluminum, below.)\nLooking into the next few years, what characteristics might keep a software company safe or put it out of business?\n10 years from now:\nAssuming we avoid irreversible catastrophe, what kind of tech and business models might power this future?\nIf software-as-we-now-know-it no longer generates the $1B valuations of the past, what industries, if any, have taken its place?\n-\nSome background ahead of the discussion:\nPieter Levels, a well-known software entrepreneur, declared \"software is dead\" on Twitter.\nAndrew Wilkinson, who made most of his wealth investing in software companies, recently sent an email similarly declaring that \"software is dead.\" He elaborates in this podcast episode, comparing the devaluation of software today to the devaluation of aluminum when it became cheap to produce.\nNot everyone agrees though. Steven Sinofsky, on behalf of the Andreessen Horowitz fund, wrote this piece called \"Death of Software. Nah.\" in which he says the future is hard to predict, change often happens slower than people expect, and that the software business is likely to expand rather than die.\nRelated, Scott Alexander's recent essay \"The 'Project of Software' Has Always Been Complete,\" argues that, in terms of what we think of as software today - like cooking and education apps and social networks, \"the social project of creating exciting, billion dollar software is done\" but there will always be business opportunity at the edge of what's possible with new technology.\nWhat do YOU think? Come share.\n-\n\nLooking forward to seeing you there!",
+      "description": "Has software lost its value? Or is the software business simply changing, not dying?\nCome join a cozy moderated group discussion and find out.\nWe'll discuss...\nThe present and near future:\nUsing current AI tools, one can spin up a clone of most consumer software in minutes. In the near future, this will become more streamlined - you won't need a clone of Photoshop if your LLM precisely edits the photo for you from just your prompting. Open source models might even make this free or cheap.\nThis is super cool for consumers but scary for people who've staked their careers in software. Software has historically made many very rich, but that might be changing. (See Andrew Wilkinson's comparison to aluminum, below.)\nLooking into the next few years, what characteristics might keep a software company safe or put it out of business?\n10 years from now:\nAssuming we avoid irreversible catastrophe, what kind of tech and business models might power the future?\nIf software-as-we-now-know-it no longer generates the $1B valuations of the past, what industries, if any, have taken its place?\n-\nSome background ahead of the discussion:\nPieter Levels, a well-known software entrepreneur, declared \"software is dead\" on Twitter.\nAndrew Wilkinson, who made most of his wealth investing in software companies, recently sent an email similarly declaring that \"software is dead.\" He elaborates in this podcast episode, comparing the devaluation of software today to the devaluation of aluminum when it became cheap to produce.\nNot everyone agrees though. Steven Sinofsky, on behalf of the Andreessen Horowitz fund, wrote this piece called \"Death of Software. Nah.\" in which he says the future is hard to predict, change often happens slower than people expect, and that the software business is likely to expand rather than die.\nRelated, Scott Alexander's recent essay \"The 'Project of Software' Has Always Been Complete,\" argues that, in terms of what we think of as software today - like cooking and education apps and social networks, \"the social project of creating exciting, billion dollar software is done\" but there will always be business opportunity at the edge of what's possible with new technology.\nWhat do YOU think? Come share.\n-\n\nLooking forward to seeing you there!",
       "startDate": "2026-12-15T23:30:00Z",
       "endDate": "2026-12-16T01:30:00Z",
       "category": [
@@ -415,60 +361,6 @@
           "type": "Person"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJqZDlrNDRwcjZjbDNraXRwbmFwMmw4ZHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
-      "id": "evt_gcal_com_fractal_67452b9a",
-      "name": "Fractal Town Hall feat. OONA on Art & Surveillance",
-      "type": "tech",
-      "locationId": "",
-      "communityId": "com_fractal",
-      "description": "\ud83d\udce3 new news \u203c\ufe0f hear whats new in fractal?\n\ud83d\udc7d spectacular demos \ud83c\udfa8 what are people working on?\n\ud83d\udde3\ufe0f mind blowing talk \ud83e\udd2f have your mind blown by OONA, who will speak about her project Dear David, in which she performs in front of the CCTV cameras of the London underground, courting a real surveillance officer.\n(free for Fractal Campus co-working members)\n\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\u3030\ufe0f\nDINNER WILL BE SERVED !!!  VEGETARIAN FRIENDLY !!!",
-      "startDate": "2026-12-16T23:30:00Z",
-      "endDate": "2026-12-17T02:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-8ae25f34.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-l8l3",
-        "original_event_id": "_clr78bb661rkcga88p24icq6f596mt20clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Fractal Campus NYC",
-          "website": "https://luma.com/nyc-tech",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "Fractal NYC, 111 Conselyea St, Floor 2, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Fractal Campus NYC",
-          "url": "https://luma.com/nyc-tech",
-          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI2NjFya2NnYTg4cDI0aWNxNmY1OTZtdDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -523,6 +415,60 @@
           "type": "Person"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE3ZWgxNWFxYTk4OXQ2bW9xM2UxbG5jdDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_3dec078f",
+      "name": "Brain performance protocol pop-up (advanced sign-up is required)",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Pharia Health is organizing a special pop-up day for the Fractal Community to access Pharia's brain performance protocols at Fractal Tech. This is our 4th pop-up at Fractal! \n\nPharia uses an advanced, FDA-cleared neurotech (TMS) to help your brain more easily access states of presence, drive, and emotional steadiness. TMS rapidly re-trains the brain networks behind how we think and feel using non-invasive, magnetic stimulation, and is FDA-cleared.\nThe protocol involves getting multiple rounds of stimulation to a brain region that is specifically selected for your goals, whether that is quieting overthinking and thought loops, increasing drive to get stuff done more easily, accessing more presence and flow. All protocols are personalized and overseen by a physician, who you'll consult with virtually beforehand, and check-in with after to monitor progress over the following months.\nThe full protocol is experienced in one day at Fractal: 3 minutes of stimulation, every 30 minutes, spread out throughout a work-day length. You're fully functional and can easily co-work or relax between rounds. \n\nAdvanced sign-up is required to onboard + consult with the physician before doing the protocol. Fractal Members get a large discount on the protocol (see Discord!).\nIf you sign up here, we'll email you how to onboard. You can also email anna@phariahealth.com directly to sign up or ask any questions. Read more info at phariahealth.com.\nNOTE: We'll be in the back office room.",
+      "startDate": "2026-12-17T13:00:00Z",
+      "endDate": "2026-12-17T21:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-869831cd.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/trwag5mu",
+        "original_event_id": "_clr78bafb9ij8diob9nk6mij9go52li0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Pharia Health",
+          "website": "https://luma.com/calendar/cal-KKVJ1RVXNBPJxr5",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Pharia Health",
+          "url": "https://luma.com/calendar/cal-KKVJ1RVXNBPJxr5",
+          "image": "https://images.lumacdn.com/calendars/mg/d2da359e-b3a7-4196-82bd-86d378637864.png",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFmYjlpajhkaW9iOW5rNm1pajlnbzUybGkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -1812,6 +1758,60 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_f8d98eba",
+      "name": "Applied AI: Give Your AI Agent Real Tools (Harnesses + MCP)",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Build real tools with AI and ship something people can use.\nThis is the Applied AI class in the free AI Architects Winter cohort from 3percentclub, hosted at Fractal NYC. It is for people who code or want to: agents and tool calling, search over your own data, picking the right model and API, and shipping a project.\nEvery Thursday night we build together with hands-on practice and a real project you keep working on all season. You leave each class with something working.\nJoin in person at Fractal NYC in Williamsburg, or on Zoom. Jump in anytime, every class starts with a recap. At the end of the cohort, show what you built at our public Demo weekend in NYC, March 5 to 7.\nFree. To join the cohort, apply at 3percentclub.org/winter.\nWant to sponsor or support this event? We welcome food and drinks, venue space, tool credits, and sponsored workshops. See ways to partner with 3percentclub or email hello@3percentclub.org.",
+      "startDate": "2027-01-28T23:00:00Z",
+      "endDate": "2027-01-29T01:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-347fac21.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/3perce-ccn8",
+        "original_event_id": "_clr78ba19oo5kjhhepbkcpboa9ok6ui0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "3percentclub",
+          "website": "https://luma.com/3percentclub",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "Fractal NYC, 111 Conselyea St, Floor 2, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "3percentclub",
+          "url": "https://luma.com/3percentclub",
+          "image": "https://images.lumacdn.com/uploads/8o/3f56e470-04a2-4855-bb3e-53f7d4a9d5f5.png",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmExOW9vNWtqaGhlcGJrY3Bib2E5b2s2dWkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_13323cc3",
       "name": "Foundations of Political Parties",
       "type": "tech",
@@ -1863,6 +1863,60 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFmY3BtbWVqMWs2dGxtZW1qNDlsOTU2a2EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_86de64b8",
+      "name": "Mapping 2027: LEGO\u00ae SERIOUS PLAY\u00ae",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Design your roadmap, make smarter decisions, achieve measurable outcomes.\nShape your 2027 with clarity, creativity, and action. In this hands-on workshop, you\u2019ll design your personal or team blueprint for the year ahead\u2014turning ideas, intentions, and priorities into a concrete, actionable plan.\nWe\u2019ll use a 3D planner canvas together with the LEGO\u00ae SERIOUS PLAY\u00ae (LSP) method to think, build, and strategize in real time. In this 4-hour workshop, you\u2019ll visualize your goals, place them on the roadmap canvas, and literally see how your year takes shape.\nAbout LEGO\u00ae SERIOUS PLAY\u00ae\nLEGO\u00ae SERIOUS PLAY\u00ae is a facilitated thinking, communication, and problem-solving method developed by and for the LEGO\u00ae Group to spark creativity and innovation. Today, it\u2019s used by organizations worldwide to unlock ideas, align teams, and build strategies that stick. We will build lego models, create meanings and use these 3D diagrams to ideate.\nAfter this workshop, you\u2019ll walk away with:\nA clear, visual roadmap for Q1/Q2/Q3/Q4 2027 tailored to your goals\nFresh perspectives and renewed energy\nA concrete plan for immediate action\u0003\nWHOM is this for?\nEveryone ready to intentionally design purposeful 2027. Whether you are an executive realigning cross-functional priorities, an entrepreneur mapping your next growth phase, or a creative professional seeking strategic clarity, this session cuts through the noise. No prior building experience is required\u2014just a willingness to think with your hands.\n\nSpaces are strictly limited to ensure optimal 3D building space and 100% active facilitation. Secure your seat and engineer a purposeful year ahead.\n\nAbout the FACILITATOR:\nLyla Sulaiman is an international brand strategist, workshop designer, and certified LEGO\u00ae SERIOUS PLAY\u00ae facilitator trained in Billund, Denmark under methodology architect Robert Rasmussen. Over a 20-year global career spanning Shanghai, Singapore, Middle East, Jakarta, and the U.S., she has guided leadership teams across tech, energy, healthcare, and global retail (lululemon, Hyundai Innovation, VOITH, Singapore Airlines, Mercedes Benz \u2014 to name a few).\nThrough her facilitation practice, BricksMATTER, Lyla integrates Socratic inquiry with hands-on LEGO models to surface hidden assumptions, align cross-functional teams, and turn abstract strategy into concrete, actionable roadmaps and better decision making.\n\nWorkshop language: English",
+      "startDate": "2027-01-31T18:00:00Z",
+      "endDate": "2027-01-31T21:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 90.0,
+        "type": "Paid",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-90c1992e.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/zyrsqod5",
+        "original_event_id": "_clr78ba7b1t4qti79ta5gqa48dpj8e20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "lyla",
+          "website": "https://luma.com/user/usr-aa4wQwed2wXPeQL",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "lyla",
+          "url": "https://luma.com/user/usr-aa4wQwed2wXPeQL",
+          "image": "https://images.lumacdn.com/uploads/m7/70199735-1332-4784-a528-e2b1a5a2d909.jpg",
+          "type": "Person"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE3YjF0NHF0aTc5dGE1Z3FhNDhkcGo4ZTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -2025,6 +2079,60 @@
           "type": "Person"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFnYWdwM2djcm84NWtsNGxhNjhkZDZndHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_9dd31bea",
+      "name": "Applied AI: Run Open Models on Your Own Terms",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Build real tools with AI and ship something people can use.\nThis is the Applied AI class in the free AI Architects Winter cohort from 3percentclub, hosted at Fractal NYC. It is for people who code or want to: agents and tool calling, search over your own data, picking the right model and API, and shipping a project.\nEvery Thursday night we build together with hands-on practice and a real project you keep working on all season. You leave each class with something working.\nJoin in person at Fractal NYC in Williamsburg, or on Zoom. Jump in anytime, every class starts with a recap. At the end of the cohort, show what you built at our public Demo weekend in NYC, March 5 to 7.\nFree. To join the cohort, apply at 3percentclub.org/winter.\nWant to sponsor or support this event? We welcome food and drinks, venue space, tool credits, and sponsored workshops. See ways to partner with 3percentclub or email hello@3percentclub.org.",
+      "startDate": "2027-02-04T23:00:00Z",
+      "endDate": "2027-02-05T01:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-2a1f8b81.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/3perce-8ahd",
+        "original_event_id": "_clr78bbjf54leuilb9b6soiodlt74c20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "3percentclub",
+          "website": "https://luma.com/3percentclub",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "Fractal NYC, 111 Conselyea St, Floor 2, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "3percentclub",
+          "url": "https://luma.com/3percentclub",
+          "image": "https://images.lumacdn.com/uploads/8o/3f56e470-04a2-4855-bb3e-53f7d4a9d5f5.png",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJqZjU0bGV1aWxiOWI2c29pb2RsdDc0YzIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -2244,6 +2352,60 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_1c3b87d3",
+      "name": "Applied AI: Teach AI Your Own Documents (RAG + Vector Search)",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Build real tools with AI and ship something people can use.\nThis is the Applied AI class in the free AI Architects Winter cohort from 3percentclub, hosted at Fractal NYC. It is for people who code or want to: agents and tool calling, search over your own data, picking the right model and API, and shipping a project.\nEvery Thursday night we build together with hands-on practice and a real project you keep working on all season. You leave each class with something working.\nJoin in person at Fractal NYC in Williamsburg, or on Zoom. Jump in anytime, every class starts with a recap. At the end of the cohort, show what you built at our public Demo weekend in NYC, March 5 to 7.\nFree. To join the cohort, apply at 3percentclub.org/winter.\nWant to sponsor or support this event? We welcome food and drinks, venue space, tool credits, and sponsored workshops. See ways to partner with 3percentclub or email hello@3percentclub.org.",
+      "startDate": "2027-02-11T23:00:00Z",
+      "endDate": "2027-02-12T01:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-9e5b7358.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/3perce-234b",
+        "original_event_id": "_clr78ba86pb66khi85t3elihch4jchq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "3percentclub",
+          "website": "https://luma.com/3percentclub",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "Fractal NYC, 111 Conselyea St, Floor 2, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "3percentclub",
+          "url": "https://luma.com/3percentclub",
+          "image": "https://images.lumacdn.com/uploads/8o/3f56e470-04a2-4855-bb3e-53f7d4a9d5f5.png",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE4NnBiNjZraGk4NXQzZWxpaGNoNGpjaHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_a8c3dbbd",
       "name": "Foundations of New York",
       "type": "tech",
@@ -2403,6 +2565,60 @@
           "type": "Person"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJuZHNzNjJpcjhlcGw2MmhobDYxN200aTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_e1f0934b",
+      "name": "Applied AI: Keep Your Data Private When You Build with AI",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Build real tools with AI and ship something people can use.\nThis is the Applied AI class in the free AI Architects Winter cohort from 3percentclub, hosted at Fractal NYC. It is for people who code or want to: agents and tool calling, search over your own data, picking the right model and API, and shipping a project.\nEvery Thursday night we build together with hands-on practice and a real project you keep working on all season. You leave each class with something working.\nJoin in person at Fractal NYC in Williamsburg, or on Zoom. Jump in anytime, every class starts with a recap. At the end of the cohort, show what you built at our public Demo weekend in NYC, March 5 to 7.\nFree. To join the cohort, apply at 3percentclub.org/winter.\nWant to sponsor or support this event? We welcome food and drinks, venue space, tool credits, and sponsored workshops. See ways to partner with 3percentclub or email hello@3percentclub.org.",
+      "startDate": "2027-02-18T23:00:00Z",
+      "endDate": "2027-02-19T01:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-2afbfc30.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/3perce-pa3z",
+        "original_event_id": "_clr78bacd9o7kqbq8gr74kbc75akgla0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "3percentclub",
+          "website": "https://luma.com/3percentclub",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "Fractal NYC, 111 Conselyea St, Floor 2, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "3percentclub",
+          "url": "https://luma.com/3percentclub",
+          "image": "https://images.lumacdn.com/uploads/8o/3f56e470-04a2-4855-bb3e-53f7d4a9d5f5.png",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFjZDlvN2txYnE4Z3I3NGtiYzc1YWtnbGEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -2568,6 +2784,60 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_bf3ddb2a",
+      "name": "Applied AI: Test Your AI Before Your Users Do (Evals + Guardrails)",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Build real tools with AI and ship something people can use.\nThis is the Applied AI class in the free AI Architects Winter cohort from 3percentclub, hosted at Fractal NYC. It is for people who code or want to: agents and tool calling, search over your own data, picking the right model and API, and shipping a project.\nThis week's instructor: Fard Johnmar, founder of Enspektos. Fard taught AI evals in our fall cohort and is back to show how to test what your AI says before real users see it, and how to add safety guardrails so it stays on track.\nEvery Thursday night we build together with hands-on practice and a real project you keep working on all season. You leave each class with something working.\nJoin in person at Fractal NYC in Williamsburg, or on Zoom. Jump in anytime, every class starts with a recap. At the end of the cohort, show what you built at our public Demo weekend in NYC, March 5 to 7.\nFree. To join the cohort, apply at 3percentclub.org/winter.\nWant to sponsor or support this event? We welcome food and drinks, venue space, tool credits, and sponsored workshops. See ways to partner with 3percentclub or email hello@3percentclub.org.",
+      "startDate": "2027-02-25T23:00:00Z",
+      "endDate": "2027-02-26T01:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-b477833c.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/3perce-2ode",
+        "original_event_id": "_clr78ba69913aj3i61b5kki6d8sk4hq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "3percentclub",
+          "website": "https://luma.com/3percentclub",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "Fractal NYC, 111 Conselyea St, Floor 2, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "3percentclub",
+          "url": "https://luma.com/3percentclub",
+          "image": "https://images.lumacdn.com/uploads/8o/3f56e470-04a2-4855-bb3e-53f7d4a9d5f5.png",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE2OTkxM2FqM2k2MWI1a2tpNmQ4c2s0aHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_cf393522",
       "name": "Foundations of New York",
       "type": "tech",
@@ -2727,6 +2997,60 @@
           "type": "Person"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJxODljNTZzaWJjaDFtYXMzamVwdDQ2c2kwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_7358c880",
+      "name": "Applied AI: Physical AI, Build Software That Moves Real Things",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Build real tools with AI and ship something people can use.\nThis is the Applied AI class in the free AI Architects Winter cohort from 3percentclub, hosted at Fractal NYC. It is for people who code or want to: agents and tool calling, search over your own data, picking the right model and API, and shipping a project.\nEvery Thursday night we build together with hands-on practice and a real project you keep working on all season. You leave each class with something working.\nJoin in person at Fractal NYC in Williamsburg, or on Zoom. Jump in anytime, every class starts with a recap. At the end of the cohort, show what you built at our public Demo weekend in NYC, March 5 to 7.\nFree. To join the cohort, apply at 3percentclub.org/winter.\nWant to sponsor or support this event? We welcome food and drinks, venue space, tool credits, and sponsored workshops. See ways to partner with 3percentclub or email hello@3percentclub.org.",
+      "startDate": "2027-03-04T23:00:00Z",
+      "endDate": "2027-03-05T01:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-d2489c8d.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/3perce-ajeq",
+        "original_event_id": "_clr78b9p6la3gki49oql4pq16cpj0ki0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "3percentclub",
+          "website": "https://luma.com/3percentclub",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "Fractal NYC, 111 Conselyea St, Floor 2, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "3percentclub",
+          "url": "https://luma.com/3percentclub",
+          "image": "https://images.lumacdn.com/uploads/8o/3f56e470-04a2-4855-bb3e-53f7d4a9d5f5.png",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjlwNmxhM2draTQ5b3FsNHBxMTZjcGowa2kwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -3378,5 +3702,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-11T00:58:55.770695"
+  "timestamp": "2026-12-12T01:04:05.927191"
 }
