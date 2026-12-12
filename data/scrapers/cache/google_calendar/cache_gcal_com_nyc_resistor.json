@@ -1,59 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_nyc_resistor_9f53153e",
-      "name": "Jewelry Making: Intro to Wire-Wrapping",
-      "type": "hackerspace",
-      "locationId": "loc_nyc_resistor",
-      "communityId": "com_nyc_resistor",
-      "description": "RSVP https://www.eventbrite.com/e/jewelry-making-intro-to-wire-wrapping-tickets-2005705660623\n\nLearn wrapped loops with metal wire to connect beaded components by making  earrings, and these same skills can be applied to other jewelry.In this class you'll learn how to make wrapped loops with metal wire to connect beaded components. While we'll learn by making a pair of earrings, these same skills can be applied to make pendants, necklaces, and bracelets.You'll leave with a pair of earrings, ready to wear! A wonderful gift for a loved one (or yourself \u2728).No prior experience necessary. All materials and tools will be provided.\n\nYour instructor:\nJewelry Maker, Teacher &amp; EnthusiastHi! I\u2019m Jewel (yes, the name worked out haha) and I love handmade jewelry. I\u2019ve been making jewelry since I was little, and teaching since 2017.I teach 1-on-1 lessons and group classes to adults and children independently as well as through Beads of Paradise in Union Square, and Lunessa, a fine jewelry boutique formerly located in SoHo, now offering jewelry making parties throughout the city.\nAs with all NYC Resistor events, this class is 18+ and governed by our Code of Conduct. The Code of Conduct, as well as accessibility information, can be found at www.nycresistor.com/participate/. Please note that refunds must be requested 24 hours in advance. If you have any questions, please email classes@nycresistor.com.\n",
-      "startDate": "2026-12-12T15:00:00-05:00",
-      "endDate": "2026-12-12T17:30:00-05:00",
-      "category": [
-        "hackerspace",
-        "maker",
-        "hardware",
-        "electronics",
-        "laser cutting",
-        "3d printing",
-        "microcontrollers",
-        "robotics"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": true,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://www.eventbrite.com/e/jewelry-making-intro-to-wire-wrapping-tickets-2005705660623",
-        "original_event_id": "b9sqvcb179hd9j8eife0es9toc",
-        "organizer": {
-          "name": "NYCResistor",
-          "website": "",
-          "instagram": "",
-          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "NYC Resistor\n87 Third Avenue\nBrooklyn, NY 11217",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": false,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=YjlzcXZjYjE3OWhkOWo4ZWlmZTBlczl0b2MgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
-      }
-    },
-    {
       "id": "evt_gcal_com_nyc_resistor_4b8037f4",
       "name": "Ham radio In-person exam session",
       "type": "hackerspace",
@@ -3868,7 +3815,60 @@
         "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=MGF1Mmxha2NsMnZiNzc0NGhqNHZrcTUyYXBfMjAyNzAyMjJUMjMzMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn"
       }
+    },
+    {
+      "id": "evt_gcal_com_nyc_resistor_e398638e",
+      "name": "Resistor Tuesday Members Meeting",
+      "type": "hackerspace",
+      "locationId": "loc_nyc_resistor",
+      "communityId": "com_nyc_resistor",
+      "description": "See the #members voice channel on discord.",
+      "startDate": "2027-02-23T20:00:00-05:00",
+      "endDate": "2027-02-23T21:00:00-05:00",
+      "category": [
+        "hackerspace",
+        "maker",
+        "hardware",
+        "electronics",
+        "laser cutting",
+        "3d printing",
+        "microcontrollers",
+        "robotics"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": null,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://www.google.com/calendar/event?eid=cDRmMTAwMWFucDFnaWlqazBpajJtNjM2djFfMjAyNzAyMjRUMDEwMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn",
+        "original_event_id": "p4f1001anp1giijk0ij2m636v1_20270224T010000Z",
+        "organizer": {
+          "name": "NYCResistor",
+          "website": "",
+          "instagram": "",
+          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "87 3rd Ave",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": false,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=cDRmMTAwMWFucDFnaWlqazBpajJtNjM2djFfMjAyNzAyMjRUMDEwMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn"
+      }
     }
   ],
-  "timestamp": "2026-12-12T01:04:06.369893"
+  "timestamp": "2026-12-12T23:37:44.357418"
 }
