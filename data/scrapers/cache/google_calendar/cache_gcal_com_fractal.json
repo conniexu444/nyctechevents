@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_3a6e82cb",
-      "name": "Is Software Dead? (Group Discussion)",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "Has software lost its value? Or is the software business simply changing, not dying?\nCome join a cozy moderated group discussion and find out.\nWe'll discuss...\nThe present and near future:\nUsing current AI tools, one can spin up a clone of most consumer software in minutes. In the near future, this will become more streamlined - you won't need a clone of Photoshop if your LLM precisely edits the photo for you from just your prompting. Open source models might even make this free or cheap.\nThis is super cool for consumers but scary for people who've staked their careers in software. Software has historically made many very rich, but that might be changing. (See Andrew Wilkinson's comparison to aluminum, below.)\nLooking into the next few years, what characteristics might keep a software company safe or put it out of business?\n10 years from now:\nAssuming we avoid irreversible catastrophe, what kind of tech and business models might power the future?\nIf software-as-we-now-know-it no longer generates the $1B valuations of the past, what industries, if any, have taken its place?\n-\nSome background ahead of the discussion:\nPieter Levels, a well-known software entrepreneur, declared \"software is dead\" on Twitter.\nAndrew Wilkinson, who made most of his wealth investing in software companies, recently sent an email similarly declaring that \"software is dead.\" He elaborates in this podcast episode, comparing the devaluation of software today to the devaluation of aluminum when it became cheap to produce.\nNot everyone agrees though. Steven Sinofsky, on behalf of the Andreessen Horowitz fund, wrote this piece called \"Death of Software. Nah.\" in which he says the future is hard to predict, change often happens slower than people expect, and that the software business is likely to expand rather than die.\nRelated, Scott Alexander's recent essay \"The 'Project of Software' Has Always Been Complete,\" argues that, in terms of what we think of as software today - like cooking and education apps and social networks, \"the social project of creating exciting, billion dollar software is done\" but there will always be business opportunity at the edge of what's possible with new technology.\nWhat do YOU think? Come share.\n-\n\nLooking forward to seeing you there!",
-      "startDate": "2026-12-15T23:30:00Z",
-      "endDate": "2026-12-16T01:30:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-c7113cfa.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/0dn0bs6t",
-        "original_event_id": "_clr78bbjd9k44pr6cl3kitpnap2l8dq0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Ann Pierce",
-          "website": "https://luma.com/user/usr-x5OXj3LwEoF10D1",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Ann Pierce",
-          "url": "https://luma.com/user/usr-x5OXj3LwEoF10D1",
-          "image": "https://images.lumacdn.com/avatars/s6/2d5d252a-1500-4d7f-b0ff-00993e27b97a",
-          "type": "Person"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJqZDlrNDRwcjZjbDNraXRwbmFwMmw4ZHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_49b71533",
       "name": "Bible-plus-classics reading group, Session 2.2 - Borges: The limits of knowledge, the joy of strangeness",
       "type": "tech",
@@ -114,7 +60,7 @@
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "Pharia Health is organizing a special pop-up day for the Fractal Community to access Pharia's brain performance protocols at Fractal Tech. This is our 4th pop-up at Fractal! \n\nPharia uses an advanced, FDA-cleared neurotech (TMS) to help your brain more easily access states of presence, drive, and emotional steadiness. TMS rapidly re-trains the brain networks behind how we think and feel using non-invasive, magnetic stimulation, and is FDA-cleared.\nThe protocol involves getting multiple rounds of stimulation to a brain region that is specifically selected for your goals, whether that is quieting overthinking and thought loops, increasing drive to get stuff done more easily, accessing more presence and flow. All protocols are personalized and overseen by a physician, who you'll consult with virtually beforehand, and check-in with after to monitor progress over the following months.\nThe full protocol is experienced in one day at Fractal: 3 minutes of stimulation, every 30 minutes, spread out throughout a work-day length. You're fully functional and can easily co-work or relax between rounds. \n\nAdvanced sign-up is required to onboard + consult with the physician before doing the protocol. Fractal Members get a large discount on the protocol (see Discord!).\nIf you sign up here, we'll email you how to onboard. You can also email anna@phariahealth.com directly to sign up or ask any questions. Read more info at phariahealth.com.\nNOTE: We'll be in the back office room.",
+      "description": "Pharia Health is organizing a special pop-up day for the Fractal Community to access Pharia's brain performance protocols at Fractal Tech. This is our 4th pop-up at Fractal! \n\nPharia uses an advanced, FDA-cleared neurotech (TMS) to help your brain more easily access states of presence, drive, and emotional steadiness. TMS rapidly re-trains the brain networks behind how we think and feel using non-invasive, magnetic stimulation, and is FDA-cleared.\nThe protocol involves getting multiple rounds of stimulation to a brain region that is specifically selected for your goals, whether that is quieting overthinking and thought loops, increasing drive to get stuff done more easily, accessing more presence and flow. All protocols are personalized and overseen by a physician, who you'll consult with virtually beforehand, and check-in with after to monitor progress over the following months.\nThe full protocol is experienced in one day at Fractal: 3 minutes of stimulation, every 30 minutes, spread out throughout a work-day length (~9:30-4:30pm). You're fully functional and can easily co-work or relax between rounds. \n\nAdvanced sign-up is required to onboard + consult with the physician before doing the protocol, to ensure it is appropriate for you. Fractal Members get a large discount on the protocol, which is typically $995 (see Discord!).\nIf you sign up here, we'll email you how to onboard. You can also email anna@phariahealth.com directly to sign up or ask any questions. Read more info at phariahealth.com.\nNOTE: We'll be in the back office room.",
       "startDate": "2026-12-17T13:00:00Z",
       "endDate": "2026-12-17T21:30:00Z",
       "category": [
@@ -160,6 +106,60 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFmYjlpajhkaW9iOW5rNm1pajlnbzUybGkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_11945e8d",
+      "name": "cozy cafe @ fractal",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Join us for cozy cafe hour @ fractal \u2615\ufe0f\nThere will be coffee, ambient music, and cozy vibes. come read, write, and cowork with friends. Chatting is recommended in small groups only, like at a cafe.\npicnic style- pls bring drinks & snacks: wine, fruit, baked goods, cider, hot chocolate, flowers, tarot, chess, etc.\nthere is a piano and a guitar! if you want to play some ambient music that would be lovely.\nfeel free to bring friends. you don't have to be a fractal member. see you there! \u2728\nhttps://partiful.com/e/omaYgt8igxc8duzcDU3Q\ncozy cafe is sponsored by cuties.app",
+      "startDate": "2026-12-17T19:00:00Z",
+      "endDate": "2026-12-17T22:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-44ab4d7c.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/qp9vxt84",
+        "original_event_id": "_clr78b9h8hc5ij3p9oql4sqmf5b7gca0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "christineist",
+          "website": "https://luma.com/user/usr-cvXaB7zRXlvNrfl",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "christineist",
+          "url": "https://luma.com/user/usr-cvXaB7zRXlvNrfl",
+          "image": "https://images.lumacdn.com/uploads/t4/577199bd-5429-429f-8635-83103bce79ca.jpg",
+          "type": "Person"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjloOGhjNWlqM3A5b3FsNHNxbWY1YjdnY2EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -325,6 +325,55 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_980ab297",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2026-12-20T16:00:00Z",
+      "endDate": "2026-12-20T17:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5l2mkhb865hlcp1m85qkaj3jet06atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/fxzZ4GhMb9O3EJLkUT9v",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWwybWtoYjg2NWhsY3AxbTg1cWthajNqZXQwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_6a94f56c",
       "name": "Jhana NYC Meditation",
       "type": "tech",
@@ -479,6 +528,60 @@
         "luma_source": true,
         "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWwxbGdsM2VkNWo0NmRqYjY5MzUyaWljODkwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_40247bc5",
+      "name": "NYC Tech Meet",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "NYC Tech Meet",
+      "startDate": "2026-12-23T23:00:00Z",
+      "endDate": "2026-12-24T00:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-3255cb2f.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/1n7y88pe",
+        "original_event_id": "_clr78b9md4s7ccbicsqker1nb95jglq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Cleopatra J",
+          "website": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Cleopatra J",
+          "url": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
+          "image": "https://cdn.lu.ma/avatars-default/avatar_38.png",
+          "type": "Person"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjltZDRzN2NjYmljc3FrZXIxbmI5NWpnbHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -906,6 +1009,60 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJoZDVvbDZycWc2bG9uYWdibWQ1cW0yaWEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_1802f2b7",
+      "name": "Builders NYC: Dine & Demo",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Builders NYC: Dine & Demo \u2014 New Year Community Potluck\nWhat better way to kick off 2027 than with good food, great people, and some cool projects?\nJoin Builders NYC for an evening of food, demos, and community as we celebrate the start of a new year together!\nDine & Demo is a community potluck where developers, designers, founders, students, and curious minds can come together over a shared meal and showcase what they've been working on.\nHave a side project you've been building over winter break? A startup you're excited about? A ridiculous app you built at 2 AM because you thought it'd be funny? We'd love to see it!\n\ud83c\udf7d\ufe0f The Dine\nBring a homemade dish, your favorite takeout, some snacks, or something sweet to share with the community. Contributions are encouraged but completely optional.\n\ud83d\udcbb The Demo\nWe'll open the floor for short, informal demos throughout the evening. Whether you've built a fully functioning product or barely have a working prototype, you're welcome to take the stage. No judges, no competition, and no pressure to present.\n\ud83e\udd1d The Community\nMeet fellow NYC builders, exchange ideas, find potential collaborators, and maybe even make a few friends along the way.\nWhether you're bringing a dish, a demo, both, or just yourself, there's a seat at the table for you.\nLet's eat, build, and kick off 2027 together!",
+      "startDate": "2027-01-14T23:00:00Z",
+      "endDate": "2027-01-15T02:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-ec1737d1.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/qdgk354f",
+        "original_event_id": "_clr78bb1c566gh1idpnm4srfcllkcl20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Builders NYC",
+          "website": "https://luma.com/builders-nyc",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Builders NYC",
+          "url": "https://luma.com/builders-nyc",
+          "image": "https://images.lumacdn.com/uploads/u5/f9f898b6-f70c-418c-99be-739654bcda7d.png",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmIxYzU2NmdoMWlkcG5tNHNyZmNsbGtjbDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -3393,5 +3550,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-15T04:19:20.720930"
+  "timestamp": "2026-12-16T03:25:20.104593"
 }
