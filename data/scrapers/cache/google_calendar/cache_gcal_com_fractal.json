@@ -1,120 +1,12 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_49b71533",
-      "name": "Bible-plus-classics reading group, Session 2.2 - Borges: The limits of knowledge, the joy of strangeness",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "Welcome!\nIn this discussion group, we pair Bible passages with classic literature, essays, and philosophy. No beliefs required! If you\u2019re new to the group, you\u2019re welcome to start right here.\nThis will be our first meaty session of Season Two. We will continue reading Genesis, and we also read a number of short stories by Jorge Louis Borges. In each story, there is a relevance to our other readings, today or later in the season. See if you can find it!\nOur sessions will run for about 2 hours, with a break in the middle. These events are free of tuition, but you must own a physical Bible, and you will be required to purchase or borrow some more books as we go along.\nExact readings for this session\nThe readings, context, and prompts to think about are listed in our reading group doc:\nhttps://docs.google.com/document/d/1IBA5ctBYNK-uiWrO3WCykldqZeRhrVXZd5QRaZ12DMU/edit?tab=t.0#heading=h.qpnviy5fsm7y\n(Look under the header \"Session 2: The limits of knowledge...\")\nYou'll need to get yourself a Borges collection. I have the \"Collected Fictions\" transl. Hurley:\nhttps://www.amazon.com/dp/0140286802\nMore about \"Season Two: Trials and Suffering\"\nIn this second season, we\u2019ll cover a variety of stories about trials and suffering. On the Bible side, there will be heavy doses of Genesis and Job, along with many other Old and New Testament episodes. From the wider canon, we\u2019ll get perspectives from the likes of Borges, Oscar Wilde, Kierkegaard, Kafka, Simone Weil, Dostoevsky, Boethius, Nietzsche, Flannery O\u2019Connor, and more. As a capstone, we will conclude with multiple sessions on Melville\u2019s Moby-Dick.\nThis theme will last us through the Spring/Summer 2027, with sessions roughly every other Wednesday.\nUnlike in Season One, which served mainly as an introduction to the Bible itself, Season Two will lean more heavily on the \u201cclassics\u201d half of our quest. The reading load will be heavier and more modern.",
-      "startDate": "2026-12-17T00:00:00Z",
-      "endDate": "2026-12-17T02:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-9ea4a507.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/uixma227",
-        "original_event_id": "_clr78ba7eh15aqa989t6moq3e1lnct20clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Stephen W",
-          "website": "https://luma.com/user/usr-1A7fx6TpGwu6xSO",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Stephen W",
-          "url": "https://luma.com/user/usr-1A7fx6TpGwu6xSO",
-          "image": "https://cdn.lu.ma/avatars-default/avatar_36.png",
-          "type": "Person"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE3ZWgxNWFxYTk4OXQ2bW9xM2UxbG5jdDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
-      "id": "evt_gcal_com_fractal_3dec078f",
-      "name": "Brain performance protocol pop-up (advanced sign-up is required)",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "Pharia Health is organizing a special pop-up day for the Fractal Community to access Pharia's brain performance protocols at Fractal Tech. This is our 4th pop-up at Fractal! \n\nPharia uses an advanced, FDA-cleared neurotech (TMS) to help your brain more easily access states of presence, drive, and emotional steadiness. TMS rapidly re-trains the brain networks behind how we think and feel using non-invasive, magnetic stimulation, and is FDA-cleared.\nThe protocol involves getting multiple rounds of stimulation to a brain region that is specifically selected for your goals, whether that is quieting overthinking and thought loops, increasing drive to get stuff done more easily, accessing more presence and flow. All protocols are personalized and overseen by a physician, who you'll consult with virtually beforehand, and check-in with after to monitor progress over the following months.\nThe full protocol is experienced in one day at Fractal: 3 minutes of stimulation, every 30 minutes, spread out throughout a work-day length (~9:30-4:30pm). You're fully functional and can easily co-work or relax between rounds. \n\nAdvanced sign-up is required to onboard + consult with the physician before doing the protocol, to ensure it is appropriate for you. Fractal Members get a large discount on the protocol, which is typically $995 (see Discord!).\nIf you sign up here, we'll email you how to onboard. You can also email anna@phariahealth.com directly to sign up or ask any questions. Read more info at phariahealth.com.\nNOTE: We'll be in the back office room.",
-      "startDate": "2026-12-17T13:00:00Z",
-      "endDate": "2026-12-17T21:30:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-869831cd.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/trwag5mu",
-        "original_event_id": "_clr78bafb9ij8diob9nk6mij9go52li0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Pharia Health",
-          "website": "https://luma.com/calendar/cal-KKVJ1RVXNBPJxr5",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Pharia Health",
-          "url": "https://luma.com/calendar/cal-KKVJ1RVXNBPJxr5",
-          "image": "https://images.lumacdn.com/calendars/mg/d2da359e-b3a7-4196-82bd-86d378637864.png",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFmYjlpajhkaW9iOW5rNm1pajlnbzUybGkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_11945e8d",
       "name": "cozy cafe @ fractal",
       "type": "tech",
       "locationId": "loc_fractal",
       "communityId": "com_fractal",
-      "description": "Join us for cozy cafe hour @ fractal \u2615\ufe0f\nThere will be coffee, ambient music, and cozy vibes. come read, write, and cowork with friends. Chatting is recommended in small groups only, like at a cafe.\npicnic style- pls bring drinks & snacks: wine, fruit, baked goods, cider, hot chocolate, flowers, tarot, chess, etc.\nthere is a piano and a guitar! if you want to play some ambient music that would be lovely.\nfeel free to bring friends. you don't have to be a fractal member. see you there! \u2728\nhttps://partiful.com/e/omaYgt8igxc8duzcDU3Q\ncozy cafe is sponsored by cuties.app",
+      "description": "Join us for cozy cafe hour @ fractal \u2615\ufe0f this time hosted by gabby, alex, and eliana!\nThere will be coffee, ambient music, and cozy vibes. come read, write, and cowork with friends. Chatting is recommended in small groups only, like at a cafe.\npicnic style- pls bring drinks & snacks: wine, fruit, baked goods, cider, hot chocolate, flowers, tarot, chess, etc.\nthere is a piano and a guitar! if you want to play some ambient music that would be lovely.\nfeel free to bring friends. you don't have to be a fractal member. see you there! \u2728\nhttps://partiful.com/e/omaYgt8igxc8duzcDU3Q\ncozy cafe is sponsored by cuties.app\nalso check out fractalaccelerator.com",
       "startDate": "2026-12-17T19:00:00Z",
       "endDate": "2026-12-17T22:00:00Z",
       "category": [
@@ -160,6 +52,60 @@
           "type": "Person"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjloOGhjNWlqM3A5b3FsNHNxbWY1YjdnY2EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_3dec078f",
+      "name": "Brain performance protocol pop-up (advanced sign-up is required)",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Pharia Health is organizing a special pop-up day for the Fractal Community to access Pharia's brain performance protocols at Fractal Tech. This is our 4th pop-up at Fractal! \n\nPharia uses an advanced, FDA-cleared neurotech (TMS) to help your brain more easily access states of presence, drive, and emotional steadiness. TMS rapidly re-trains the brain networks behind how we think and feel using non-invasive, magnetic stimulation, and is FDA-cleared.\nThe protocol involves getting multiple rounds of stimulation to a brain region that is specifically selected for your goals, whether that is quieting overthinking and thought loops, increasing drive to get stuff done more easily, accessing more presence and flow. \n\nAll protocols are personalized and overseen by a performance psychiatrist, who you'll consult with virtually beforehand, and check-in with after to monitor progress over the following months.\nThe full protocol is involves about a dozen rounds of stimulation, experienced in one day at Fractal: 3 minutes of stimulation, every 30 minutes, spread out throughout a work-day length (~9:30-4:30pm). You're fully functional and can easily co-work or relax between rounds. \n\nAdvanced sign-up is required to onboard + consult with the physician before doing the protocol, to ensure it is appropriate for you. Fractal Members get a $250 discount on the protocol, which is typically $995.\nIf you sign up here, we'll email you how to onboard. You can also email anna@phariahealth.com directly to sign up or ask any questions. Read more info at phariahealth.com.\nNOTE: We'll be in the back office room.",
+      "startDate": "2026-12-17T20:30:00Z",
+      "endDate": "2026-12-17T22:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-869831cd.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/trwag5mu",
+        "original_event_id": "_clr78bafb9ij8diob9nk6mij9go52li0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Pharia Health",
+          "website": "https://luma.com/calendar/cal-KKVJ1RVXNBPJxr5",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Pharia Health",
+          "url": "https://luma.com/calendar/cal-KKVJ1RVXNBPJxr5",
+          "image": "https://images.lumacdn.com/calendars/mg/d2da359e-b3a7-4196-82bd-86d378637864.png",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFmYjlpajhkaW9iOW5rNm1pajlnbzUybGkwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -325,14 +271,14 @@
       }
     },
     {
-      "id": "evt_gcal_com_fractal_980ab297",
+      "id": "evt_gcal_com_fractal_95286fc9",
       "name": "fractal brunch",
       "type": "tech",
       "locationId": "",
       "communityId": "com_fractal",
       "description": "Find more information on https://luma.com/nyc-tech",
       "startDate": "2026-12-20T16:00:00Z",
-      "endDate": "2026-12-20T17:00:00Z",
+      "endDate": "2026-12-20T19:00:00Z",
       "category": [
         "tech",
         "startup",
@@ -353,7 +299,7 @@
       "metadata": {
         "source": "Google Calendar",
         "source_url": "https://luma.com/nyc-tech",
-        "original_event_id": "_cdgmopbm5l2mkhb865hlcp1m85qkaj3jet06atj5dpq76bjcekn6qo8",
+        "original_event_id": "_cdgmopbm5l8n0ibbat4kclia75i62piedt06atj5dpq76bjcekn6qo8",
         "organizer": {
           "name": "Fractal Campus NYC",
           "website": "",
@@ -370,7 +316,7 @@
         "featured": false,
         "luma_source": true,
         "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWwybWtoYjg2NWhsY3AxbTg1cWthajNqZXQwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWw4bjBpYmJhdDRrY2xpYTc1aTYycGllZHQwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -585,6 +531,55 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_05ef92c6",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2026-12-27T16:00:00Z",
+      "endDate": "2026-12-27T19:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5ks54eao8hi30lphepa7gpi49h06atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/w2rvMuoXo8VQLfXGqib8",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWtzNTRlYW84aGkzMGxwaGVwYTdncGk0OWgwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_3bdd35fc",
       "name": "Video & Film Creators IRL (S2E12)",
       "type": "tech",
@@ -631,6 +626,55 @@
         "luma_source": true,
         "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWwxa3FvaTY2NWlrc3MzaGN0b204ZTJxNnAwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_3ff62bf9",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2027-01-03T16:00:00Z",
+      "endDate": "2027-01-03T19:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5lrkstiba1qlcoaga175igbkdh06atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/zraHyJr8pg67WRmFDvw5",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWxya3N0aWJhMXFsY29hZ2ExNzVpZ2JrZGgwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -847,6 +891,55 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjluYXBta2NkaG04bGo0bXBiMmNkajNndHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_8a3ac8dc",
+      "name": "FractalU Winter Kickoff \u2744\ufe0f",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2027-01-10T16:00:00Z",
+      "endDate": "2027-01-10T19:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5krnisq2dd46qobq892j8i1p6p06atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/fJaccVQidLiccM9tORMJ",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWtybmlzcTJkZDQ2cW9icTg5Mmo4aTFwNnAwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -1117,6 +1210,55 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFtYXRsa29oYjVlOXI2c2ozYWRzcGoydWEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_a14e5f75",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2027-01-17T16:00:00Z",
+      "endDate": "2027-01-17T19:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5lim6krb716k2h9p8h1kmoph7106atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/YUs7goAJ7dRp8bpIisfz",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWxpbTZrcmI3MTZrMmg5cDhoMWttb3BoNzEwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -1444,6 +1586,55 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_2286b0e4",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2027-01-24T16:00:00Z",
+      "endDate": "2027-01-24T19:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5l3m6m2mccp68rbe6tckcqac7106atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/M9AQ6N7q7GhqmniqRM02",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWwzbTZtMm1jY3A2OHJiZTZ0Y2tjcWFjNzEwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_968cf761",
       "name": "SideQuest IRL #54",
       "type": "tech",
@@ -1711,6 +1902,55 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFmY3BtbWVqMWs2dGxtZW1qNDlsOTU2a2EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_c67cc0d9",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2027-01-31T16:00:00Z",
+      "endDate": "2027-01-31T19:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5l6mur256p86mkjqetnm2gq4b506atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/LiRBwBTGFDMMJyYjisql",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWw2bXVyMjU2cDg2bWtqcWV0bm0yZ3E0YjUwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -1984,6 +2224,55 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_0c420c68",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2027-02-07T16:00:00Z",
+      "endDate": "2027-02-07T19:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5ksl0gb28h83iua68tpnkp258p06atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/XOzNKZ9ivVhy8dIvCNuG",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWtzbDBnYjI4aDgzaXVhNjh0cG5rcDI1OHAwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_6e3cb490",
       "name": "SideQuest IRL #55",
       "type": "tech",
@@ -2254,6 +2543,55 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_6dcc72e2",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2027-02-14T16:00:00Z",
+      "endDate": "2027-02-14T19:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5lsm2oia8tpmakqjelt68cj7e106atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/gswcjqNjPiy0R6fQDWIc",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWxzbTJvaWE4dHBtYWtxamVsdDY4Y2o3ZTEwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_a8c3dbbd",
       "name": "Foundations of New York",
       "type": "tech",
@@ -2467,6 +2805,55 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmFjZDlvN2txYnE4Z3I3NGtiYzc1YWtnbGEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_ac2fdc9b",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2027-02-21T16:00:00Z",
+      "endDate": "2027-02-21T19:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5kqkqlqgd4q6ec2q6cr3agi8e106atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/TXxvmAEMyQlmlm07g4VG",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWtxa3FscWdkNHE2ZWMycTZjcjNhZ2k4ZTEwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -2686,6 +3073,55 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_26308cd9",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2027-02-28T16:00:00Z",
+      "endDate": "2027-02-28T19:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5ks6uua1epl3irredd9jckre8506atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/XgDzZQIfuqFYtkjl0NZw",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWtzNnV1YTFlcGwzaXJyZWRkOWpja3JlODUwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_cf393522",
       "name": "Foundations of New York",
       "type": "tech",
@@ -2902,6 +3338,55 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_c2ee59fb",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2027-03-07T16:00:00Z",
+      "endDate": "2027-03-07T19:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5lr42tig71o42sqodsq74drceh06atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/8EUIui6ObEURS9DWxm3X",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWxyNDJ0aWc3MW80MnNxb2RzcTc0ZHJjZWgwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_4ab1b2e5",
       "name": "SideQuest IRL #57",
       "type": "tech",
@@ -3007,6 +3492,55 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJpOGQ1a2FrcjY5cDNqNGpqMTZ0MG1jbDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_7e5a107e",
+      "name": "fractal brunch",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "Find more information on https://luma.com/nyc-tech",
+      "startDate": "2027-03-14T15:00:00Z",
+      "endDate": "2027-03-14T18:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/nyc-tech",
+        "original_event_id": "_cdgmopbm5kr42s2g8dnmgcjbd5l7etiial06atj5dpq76bjcekn6qo8",
+        "organizer": {
+          "name": "Fractal Campus NYC",
+          "website": "",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "https://partiful.com/e/MbolDBp9cgc7VpBetzVp",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWtyNDJzMmc4ZG5tZ2NqYmQ1bDdldGlpYWwwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -3550,5 +4084,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-16T18:35:48.133422"
+  "timestamp": "2026-12-17T14:53:21.409064"
 }
