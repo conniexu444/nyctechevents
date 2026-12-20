@@ -1,114 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_4a8e8247",
-      "name": "Private Event",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "Get up-to-date information at: https://luma.com/nyc-b1h7\n\nAddress:\nFractal Tech, 111 Conselyea St Fl 2, Brooklyn, NY 11211, USA\n\nHosted by Liam Duffy",
-      "startDate": "2026-12-19T15:00:00Z",
-      "endDate": "2026-12-19T20:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-e0bfcd4c.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-b1h7",
-        "original_event_id": "_clr78ba8cd0jgtb8elilaoii6t0nksq0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Fractal Campus NYC",
-          "website": "https://luma.com/nyc-tech",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Fractal Campus NYC",
-          "url": "https://luma.com/nyc-tech",
-          "image": "https://images.lumacdn.com/calendars/pz/00560a39-25b0-42ee-8e67-a995419ca6e6",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE4Y2Qwamd0YjhlbGlsYW9paTZ0MG5rc3EwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
-      "id": "evt_gcal_com_fractal_e2089448",
-      "name": "Escaping Flatland NYC IRL v5",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "Welcome to the fifth iteration of Escaping Flatland IRL NYC\u2014a meetup group that shares an interest in Henrik Karlsson's Substack blog on attention, beauty, and living intentionally.\nAt this event, we'll have a mixture of open-ended mingling and more structured discussion around two of his essays.\n\nThe selected essays for the event are \"Everything that turned out well in my life followed the same design process\" and \"Relationships are coevolutionary loops\".\n\nFeel free to bring snacks, drinks, or whatever else you'd like!\nSpecial thanks to Fractal Tech for lending us the space for the event. I strongly encourage you all to check out their other events; they truly are a wonderful community!",
-      "startDate": "2026-12-19T22:00:00Z",
-      "endDate": "2026-12-20T00:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-0470b5b3.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/gxkkdv4k",
-        "original_event_id": "_clr78bbbf51mqhr29hr4ge1n99jmcgi0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Mark Cinotti",
-          "website": "https://luma.com/user/usr-QGeGfyCeAHpRwFB",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Mark Cinotti",
-          "url": "https://luma.com/user/usr-QGeGfyCeAHpRwFB",
-          "image": "https://images.lumacdn.com/uploads/ea/866881ce-4edc-419c-8d31-c6888fb3a202.jpg",
-          "type": "Person"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJiZjUxbXFocjI5aHI0Z2Uxbjk5am1jZ2kwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_95286fc9",
       "name": "fractal brunch",
       "type": "tech",
@@ -3922,5 +3814,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-19T13:48:41.474708"
+  "timestamp": "2026-12-20T14:02:32.549844"
 }

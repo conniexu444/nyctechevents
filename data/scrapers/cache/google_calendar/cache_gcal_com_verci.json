@@ -6,7 +6,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Get up-to-date information at: https://luma.com/jeexm22a\n\nAddress:\nVerci Flatiron\nNew York, NY\nUnited States\n\nHosted by Hazel & Verci",
+      "description": "Monday, December 14, 7\u20139pm\nWe\u2019re reading The Beauty of the Husband: A Fictional Essay in 29 Tangos by Anne Carson.\nCarson is a Canadian poet and classicist who won the 2026 Nobel Prize in Literature. She writes about love and desire by pulling the ancient Greeks into the present, and this one is her take on a marriage, told as 29 tangos. It\u2019s short, and it\u2019s strange.\nPlease come having read the whole book. We\u2019ll be talking about all of it. Expect close reading and thematic analysis.\n\nWhat is marriage book club? An experimental social club for marriage, in New York City. Think book club, but for all kinds of media: books, film, TV, music, all kinds of media about what marriage is and what it does. Open to married, queer, engaged, long-term committed, or anyone who thinks about marriage. This is Edition 001.",
       "startDate": "2027-01-12T00:00:00Z",
       "endDate": "2027-01-12T01:30:00Z",
       "category": [
@@ -16,36 +16,41 @@
         "community"
       ],
       "price": {
-        "amount": 0,
+        "amount": 0.0,
         "type": "Free",
         "currency": "USD",
-        "details": ""
+        "details": "General Admission"
       },
       "capacity": null,
-      "registrationRequired": null,
+      "registrationRequired": false,
       "tags": [],
-      "image": "",
+      "image": "events/luma-event-de836256.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
         "source_url": "https://luma.com/jeexm22a",
         "original_event_id": "_clr78ba58h278u3n6tm48gi895gl2ua0clr6arjkecn6ot9edlgg",
         "organizer": {
-          "name": "Verci Events",
-          "website": "",
+          "name": "Hazel",
+          "website": "https://luma.com/user/hazel",
           "instagram": "",
           "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
         },
         "venue": {
           "name": "",
-          "address": "Verci Flatiron, 45 E 20th St, New York, NY 10003, USA",
+          "address": "Verci Flatiron\nVerci Flatiron, New York, New York",
           "type": "Offline"
         },
         "speakers": [],
         "social_links": [],
         "featured": false,
         "luma_source": true,
-        "luma_host": null,
+        "luma_host": {
+          "name": "Hazel",
+          "url": "https://luma.com/user/hazel",
+          "image": "https://images.lumacdn.com/avatars/fa/9d30cbf1-66ee-49de-a4d6-7e19e2e12c5d.jpg",
+          "type": "Person"
+        },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE1OGgyNzh1M242dG00OGdpODk1Z2wydWEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
@@ -55,7 +60,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Get up-to-date information at: https://luma.com/4enu7mf5\n\nAddress:\nCheck event page for more details.\n\nHosted by Verci & Monty Ngan",
+      "description": "APPLY TO THE RETREAT HERE!!\nMore info on this doc.\nThis luma page is only for buying tickets. Your payment will not be processed until your ticket is accepted. You will be notified within 5 days if you are accepted into the experience after applying.\nAPPLY TO THE RETREAT HERE!!\nEmail us at monty@pearltalent.com and club@verci.com for any inquiries!",
       "startDate": "2027-01-13",
       "endDate": "2027-01-19",
       "category": [
@@ -65,15 +70,15 @@
         "community"
       ],
       "price": {
-        "amount": 0,
-        "type": "Free",
+        "amount": 2000.0,
+        "type": "Paid",
         "currency": "USD",
-        "details": ""
+        "details": "General Admission"
       },
       "capacity": null,
-      "registrationRequired": null,
+      "registrationRequired": false,
       "tags": [],
-      "image": "",
+      "image": "events/luma-event-79278a48.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -81,20 +86,25 @@
         "original_event_id": "_clr78bbh6dkl6mjqa90k4tj18pm5ge20clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Verci Events",
-          "website": "",
+          "website": "https://luma.com/verci",
           "instagram": "",
           "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
         },
         "venue": {
           "name": "",
-          "address": "https://luma.com/event/evt-q3iSZzRABvaFlX8",
+          "address": "Manila, Philippines\nManila, Metro Manila",
           "type": "Offline"
         },
         "speakers": [],
         "social_links": [],
         "featured": false,
         "luma_source": true,
-        "luma_host": null,
+        "luma_host": {
+          "name": "Verci Events",
+          "url": "https://luma.com/verci",
+          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
+          "type": "Organization"
+        },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJoNmRrbDZtanFhOTBrNHRqMThwbTVnZTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     },
@@ -104,7 +114,7 @@
       "type": "technology",
       "locationId": "",
       "communityId": "com_verci",
-      "description": "Get up-to-date information at: https://luma.com/fumi0w20\n\nAddress:\nCatskill Mountains\nUlster County, New York\nUnited States\n\nHosted by Verci",
+      "description": "check out catskills.verci.com for more info\nWe're running our next retreat in the Catskills from february 5h-7th\nEarly sign-ups (cheaper rates!) end on december 12th.\nBreakfast, lunch, and dinner for the whole retreat will be made on-site by the founders and chefs of Heirloom Supper Club (check them out on IG!).\nSign up / commit by grabbing a ticket on this luma page. once approved, you'll be 100% good to go to attend - if you don't get approved for capacity reasons, you will not be charged.",
       "startDate": "2027-02-05",
       "endDate": "2027-02-08",
       "category": [
@@ -114,15 +124,15 @@
         "community"
       ],
       "price": {
-        "amount": 0,
-        "type": "Free",
+        "amount": 470.0,
+        "type": "Paid",
         "currency": "USD",
-        "details": ""
+        "details": "General Admission"
       },
       "capacity": null,
-      "registrationRequired": null,
+      "registrationRequired": false,
       "tags": [],
-      "image": "",
+      "image": "events/luma-event-4645d9df.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -130,23 +140,28 @@
         "original_event_id": "_clr78bb8clc68iqfd51k6tq8edrkep20clr6arjkecn6ot9edlgg",
         "organizer": {
           "name": "Verci Events",
-          "website": "",
+          "website": "https://luma.com/verci",
           "instagram": "",
           "email": "pf6o7drlfrbhmpqlmlt7p215e70i9cjn@import.calendar.google.com"
         },
         "venue": {
           "name": "",
-          "address": "Catskill Mountains, Shandaken, NY 12464, USA",
+          "address": "Catskill Mountains\nCatskill Mountains, Ulster County, New York",
           "type": "Offline"
         },
         "speakers": [],
         "social_links": [],
         "featured": false,
         "luma_source": true,
-        "luma_host": null,
+        "luma_host": {
+          "name": "Verci Events",
+          "url": "https://luma.com/verci",
+          "image": "https://images.lumacdn.com/calendars/kw/d2a68898-7b2c-40c0-b2b7-27a313e1f6d2",
+          "type": "Organization"
+        },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI4Y2xjNjhpcWZkNTFrNnRxOGVkcmtlcDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgcGY2bzdkcmxmcmJobXBxbG1sdDdwMjE1ZTcwaTljam5AaQ"
       }
     }
   ],
-  "timestamp": "2026-12-19T13:48:42.691091"
+  "timestamp": "2026-12-20T14:02:34.693455"
 }
