@@ -1,59 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_nyc_resistor_cdf63df4",
-      "name": "Learn to Use a Laser Cutter to Cut and Etch Your Own Designs",
-      "type": "hackerspace",
-      "locationId": "loc_nyc_resistor",
-      "communityId": "com_nyc_resistor",
-      "description": "RSVP https://www.eventbrite.com/e/learn-to-use-a-laser-cutter-to-cut-and-etch-your-own-designs-tickets-2005237541466\n\nHarness the power of an Epilog 60 Watt Laser! In this class you&#x27;ll learn everything you need.Harness the power of an Epilog 60 Watt Laser! In this class you'll learn everything you need to know to make the ideas in your head become a reality with a laser.\nIn this three hour class, you will learn:\nHow to set up a file for cutting on the laser cutter in Inkscape or Adobe Illustrator.Laser cutter safety including materials testing.Laser cutter operation including configuration, cuts and raster etching in common materials like wood, acrylic, cardboard and others.At the end of class, you will go home with:\nOne laser cut project, either the class default or a simple one of your own design (see below for details)Resistor Laser Certification, enabling you to use our laser on Craft Nights.Please bring the following to class:\nA laptop with either Inkscape (free: download here: https://inkscape.org/release/inkscape-1.2.1/) or Adobe Illustrator installed.\nA USB jump drive\nThe following items are optional if you'd like to try cutting a simple custom design. If your file ends up being too complicated, we may have you do the class default project first, just to learn the laser in the time allotted - but we'll definitely help you with your more complex cut at a free Craft Night in future!\nAn SVG vector file of a simple shape you'd like to cut for your first cut.A piece of 1/8 inch or thinner wood, acrylic or cardboard you'd like to cut. If you can't bring your own material, small pieces will be made available, or larger pieces for purchase on site.Please be on time for the start of class! If you're late you will miss your slot.\nThis class will be taught by NYC Resistor member Woody. As with all NYC Resistor events, this class is 18+ and governed by our Code of Conduct. The Code of Conduct, as well as accessibility information, can be found at www.nycresistor.com/participate/.\nPlease note that refunds must be requested 72 hours in advance. If you have any questions, please email classes@nycresistor.com.\nThis program is supported, in part, by public funds from the New York City Department of Cultural Affairs in partnership with the City Council.\n",
-      "startDate": "2026-12-20T13:00:00-05:00",
-      "endDate": "2026-12-20T16:00:00-05:00",
-      "category": [
-        "hackerspace",
-        "maker",
-        "hardware",
-        "electronics",
-        "laser cutting",
-        "3d printing",
-        "microcontrollers",
-        "robotics"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": true,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://www.eventbrite.com/e/learn-to-use-a-laser-cutter-to-cut-and-etch-your-own-designs-tickets-2005237541466",
-        "original_event_id": "felbfdh84se55sbvb7te2apn98",
-        "organizer": {
-          "name": "NYCResistor",
-          "website": "",
-          "instagram": "",
-          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "NYC Resistor\n87 Third Avenue\nBrooklyn, NY 11217",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": false,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=ZmVsYmZkaDg0c2U1NXNidmI3dGUyYXBuOTggcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
-      }
-    },
-    {
       "id": "evt_gcal_com_nyc_resistor_f1612432",
       "name": "Public Craft Night Mondays and Thursdays!",
       "type": "hackerspace",
@@ -849,6 +796,59 @@
       }
     },
     {
+      "id": "evt_gcal_com_nyc_resistor_a59e0494",
+      "name": "Intro to TouchDesigner",
+      "type": "hackerspace",
+      "locationId": "loc_nyc_resistor",
+      "communityId": "com_nyc_resistor",
+      "description": "RSVP https://www.eventbrite.com/e/intro-to-touchdesigner-tickets-2007574698967\n\nStart creating beautiful interactive, and immersive generative media by learning the underlying logic and workflows of the program.TouchDesigner is a real time generative graphics application that can be used for anything from generating graphics using dynamic noise data in real-time to audio-responsive 3D geometry. We\u2019ll go through multiple examples of how to start creating beautiful generative content in TouchDesigner. Interactive, immersive, generative media is the reason you\u2019re investing in learning TouchDesigner, and this class helps you get started creating it right away!\nIn the class we will discuss the fundamentals of the TouchDesigner. If you have never used a node-based programming environment before, this class is for you. I walk you through the basics of TouchDesigner logic and workflows, explaining exactly what nodes and wires are and how they work. This includes a walk through of the basic settings and preferences you can leverage in TouchDesigner that set you up for success and make your life easier.\nWe will learn about all six of the operator families used by TouchDesigner, and how they integrate with the TouchDesigner workflow. I\u2019ll walk you through an example project for each of them.\nInstructor :Bio\nWoody Poulard (aka GRNCH) is a Brooklyn-based artist/musician whose work focuses on generative audio-reactive visual installations and performances. He uses creative coding applications like TouchDesigner to generate real-time visuals, Blender for 3D design, and Ableton for music production. Trained in both audio and mechanical engineering, Woody also makes physical sculptures using digital fabrication techniques like 3D printing, laser cutting, and CNC routing. GRNCH\u2019s visuals use elements of abstract, futuristic, and hypnotic scenery, often paired with his signature sound: dark, cinematic, suspenseful techno and broken beat.\nNo masks required\nWe are a proactively inclusive space, and prioritize creating opportunities for the whole community to engage with our events, across all identities of race, creed, ethnicity, age, religion, gender, gender identity, sexual orientation, physical appearance, and ability; please read our Code of Conduct to familiarize yourself with our community's values before attending. We are also an 18+ space, and accessibility information can be found here.\nPlease note that refunds must be requested 24 hours in advance. If you have any questions, please email classes@nycresistor.com.\n",
+      "startDate": "2027-01-08T19:00:00-05:00",
+      "endDate": "2027-01-08T22:30:00-05:00",
+      "category": [
+        "hackerspace",
+        "maker",
+        "hardware",
+        "electronics",
+        "laser cutting",
+        "3d printing",
+        "microcontrollers",
+        "robotics"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": true,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://www.eventbrite.com/e/intro-to-touchdesigner-tickets-2007574698967",
+        "original_event_id": "ugd79cugf4ahvp1iivr37cctek",
+        "organizer": {
+          "name": "NYCResistor",
+          "website": "",
+          "instagram": "",
+          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "NYC Resistor\n87 Third Avenue\nBrooklyn, NY 11217",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": false,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=dWdkNzljdWdmNGFodnAxaWl2cjM3Y2N0ZWsgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
+      }
+    },
+    {
       "id": "evt_gcal_com_nyc_resistor_d8bc5a42",
       "name": "HOLD: Intro to Pneumatics with Programmable Air",
       "type": "hackerspace",
@@ -902,12 +902,12 @@
       }
     },
     {
-      "id": "evt_gcal_com_nyc_resistor_8d161e6f",
-      "name": "HOLD: Getting Setup with Linux",
+      "id": "evt_gcal_com_nyc_resistor_cddaf6c9",
+      "name": "Switching to Linux",
       "type": "hackerspace",
       "locationId": "loc_nyc_resistor",
       "communityId": "com_nyc_resistor",
-      "description": "",
+      "description": "RSVP https://www.eventbrite.com/e/switching-to-linux-tickets-2007569786273\n\nThis event offers hands-on and personalized knowledge for beginners who are interested in switching to Linux.Have an old laptop lying around? Interested in switching to an operating system that doesn't keep track of how you spend every second using it each day? Do you yearn for true freedom?\nIn this class we will cover:\nThe state of the Linux desktop in 2026Alternatives to popular applications such as Photoshop and Microsoft OfficeWhy you should care about Linux and open source in generalHardware you can run it on (almost anything!)Top 10 Linux distributions in 2026 and which are best for beginnersKey terms and concepts for your successful understandingAfter the presentation, we will be loading some USB sticks with live versions of Linux which you can play around with on an old laptop that will be available for use. If you have your own laptop and USB you'd like to try things out with, you are more than welcome to bring them!!\nThis class is pay-what-you-can with a suggested donation of $10.\nThis is a masks optional event.\nWe are a proactively inclusive space, and prioritize creating opportunities for the whole community to engage with our events, across all identities of race, creed, ethnicity, age, religion, gender, gender identity, sexual orientation, physical appearance, and ability; please read our Code of Conduct to familiarize yourself with our community's values before attending. We are also an 18+ space, and accessibility information can be found here.\n",
       "startDate": "2027-01-10T12:00:00-05:00",
       "endDate": "2027-01-10T14:00:00-05:00",
       "category": [
@@ -921,20 +921,20 @@
         "robotics"
       ],
       "price": {
-        "amount": 0,
-        "type": "Free",
+        "amount": 10.0,
+        "type": "Paid",
         "currency": "USD",
-        "details": ""
+        "details": "See event description for pricing details"
       },
       "capacity": null,
-      "registrationRequired": null,
+      "registrationRequired": true,
       "tags": [],
       "image": "",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
-        "source_url": "https://www.google.com/calendar/event?eid=N2R0YnA0OW01c2dnZTVxbzNrNG5tYXMxbDcgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw",
-        "original_event_id": "7dtbp49m5sgge5qo3k4nmas1l7",
+        "source_url": "https://www.eventbrite.com/e/switching-to-linux-tickets-2007569786273",
+        "original_event_id": "jmrmjp3sb5es1a23df4l18s4nc",
         "organizer": {
           "name": "NYCResistor",
           "website": "",
@@ -943,7 +943,7 @@
         },
         "venue": {
           "name": "",
-          "address": "",
+          "address": "NYC Resistor\n87 Third Avenue\nBrooklyn, NY 11217",
           "type": "Offline"
         },
         "speakers": [],
@@ -951,7 +951,7 @@
         "featured": false,
         "luma_source": false,
         "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=N2R0YnA0OW01c2dnZTVxbzNrNG5tYXMxbDcgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=am1ybWpwM3NiNWVzMWEyM2RmNGwxOHM0bmMgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
       }
     },
     {
@@ -3870,5 +3870,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-20T14:02:33.190990"
+  "timestamp": "2026-12-21T17:29:54.027656"
 }
