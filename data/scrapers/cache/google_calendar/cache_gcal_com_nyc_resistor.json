@@ -1,59 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_nyc_resistor_55bbc731",
-      "name": "Resistor Tuesday Members Meeting",
-      "type": "hackerspace",
-      "locationId": "loc_nyc_resistor",
-      "communityId": "com_nyc_resistor",
-      "description": "See the #members voice channel on discord.",
-      "startDate": "2026-12-22T20:00:00-05:00",
-      "endDate": "2026-12-22T21:00:00-05:00",
-      "category": [
-        "hackerspace",
-        "maker",
-        "hardware",
-        "electronics",
-        "laser cutting",
-        "3d printing",
-        "microcontrollers",
-        "robotics"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": null,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://www.google.com/calendar/event?eid=cDRmMTAwMWFucDFnaWlqazBpajJtNjM2djFfMjAyNjEyMjNUMDEwMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn",
-        "original_event_id": "p4f1001anp1giijk0ij2m636v1_20261223T010000Z",
-        "organizer": {
-          "name": "NYCResistor",
-          "website": "",
-          "instagram": "",
-          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "87 3rd Ave",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": false,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=cDRmMTAwMWFucDFnaWlqazBpajJtNjM2djFfMjAyNjEyMjNUMDEwMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn"
-      }
-    },
-    {
       "id": "evt_gcal_com_nyc_resistor_16d53fd3",
       "name": "Public Craft Night Mondays and Thursdays!",
       "type": "hackerspace",
@@ -422,6 +369,59 @@
         "luma_source": false,
         "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=N2tmMGN0YWRtYzc4YmYyNWNoMGNtdjc2cXNfMjAyNzAxMDJUMTkwMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn"
+      }
+    },
+    {
+      "id": "evt_gcal_com_nyc_resistor_cc4c5e06",
+      "name": "REPAIR CAFE | NYC RESISTOR",
+      "type": "hackerspace",
+      "locationId": "loc_nyc_resistor",
+      "communityId": "com_nyc_resistor",
+      "description": "RSVP https://www.eventbrite.com/e/repair-cafe-nyc-resistor-tickets-2007700749989\n\nRepair can be intimidating if you haven\u2019t done it before, and the hardest part often is getting started. It\u2019s easier with support!REPAIR CAFE | NYC RESISTOR\nSaturday, Jan 2nd, 2\u20135 p.m. Doors close at 2:30 p.m.\nNYC Resistor, 87 3rd Ave, Brooklyn, NY 11217\n\nDo you hate throwing things away when they break?\nIs there a repair skill you\u2019d like to learn or teach?\nIs there a tradition of repair or reuse in your family or community that is special to you?\n\nJoin us to share repairing experiences, knowledge, and skills. Together, we\u2019ll diagnose and repair broken objects, and grow more confident about fixing the things we own.\n\nBring a small, portable item that\u2019s broken, damaged, or already repaired. Past participants have brought lamps, chairs, mugs, plates, and clothing. Please leave large appliances, bicycles, and couches at home.\n\nAfter a brief introduction, we\u2019ll work with the objects attendees bring. Share your item\u2019s story and the repair skills or experience you already have, then discuss possible fixes with the group. We\u2019ll offer guidance and feedback, try to diagnose the problem, and\u2014when possible\u2014make the repair together. We\u2019ll also document repair steps and stories so others can learn from them.\n\nQuestions? Email us at repurposefulancestrylab@gmail.com\nThis is a masks optional event.\nAs with all NYC Resistor events, this class is 18+ and governed by our Code of Conduct. The Code of Conduct, as well as accessibility information, can be found at www.nycresistor.com/code-of-conduct/\n",
+      "startDate": "2027-01-02T14:00:00-05:00",
+      "endDate": "2027-01-02T17:00:00-05:00",
+      "category": [
+        "hackerspace",
+        "maker",
+        "hardware",
+        "electronics",
+        "laser cutting",
+        "3d printing",
+        "microcontrollers",
+        "robotics"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": true,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://www.eventbrite.com/e/repair-cafe-nyc-resistor-tickets-2007700749989",
+        "original_event_id": "vevtsfltgeo0k0101cn8guo6k8",
+        "organizer": {
+          "name": "NYCResistor",
+          "website": "",
+          "instagram": "",
+          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "NYCResistor\n87 3rd Ave\nBrooklyn, NY 11217",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": false,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=dmV2dHNmbHRnZW8wazAxMDFjbjhndW82azggcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
       }
     },
     {
@@ -3923,5 +3923,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-22T15:31:22.084521"
+  "timestamp": "2026-12-23T15:27:05.767566"
 }

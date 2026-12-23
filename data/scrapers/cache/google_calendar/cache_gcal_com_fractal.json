@@ -207,6 +207,60 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_45d55e1c",
+      "name": "Movie Screening: \"Secret Knowledge,\" by David Hockney",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Start the New Year with a chill introduction to art history's wildest theory: that the realistic paintings of the Renaissance emerged thanks to shocking and inventive use of mirrors.\nWe'll watch David Hockney's hourlong documentary Secret Knowledge, detailing his research into how painters like Vermeer, Caravaggio, and Velasquez could have used optical tricks to develop a new frontier in art.\nWe'll end the evening with some optical drawing experiments of our own.\nPotluck style! We'll provide food and drink, but please bring something to share and snack on during the movie.",
+      "startDate": "2027-01-04T00:00:00Z",
+      "endDate": "2027-01-04T01:30:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-51e3d076.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/ajmqyy09",
+        "original_event_id": "_clr78bblf5r5eora6hn30oa385k4ajq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Luke",
+          "website": "https://luma.com/user/usr-hWKhMSN7xHF0fKX",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Luke",
+          "url": "https://luma.com/user/usr-hWKhMSN7xHF0fKX",
+          "image": "https://cdn.lu.ma/avatars-default/avatar_28.png",
+          "type": "Person"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJsZjVyNWVvcmE2aG4zMG9hMzg1azRhanEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_916505ef",
       "name": "Bible-plus-classics reading group, Session 2.3 - Wilde: A cry from the depths, a fire from the sky",
       "type": "tech",
@@ -3559,5 +3613,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-22T15:31:21.375233"
+  "timestamp": "2026-12-23T15:27:05.148009"
 }
