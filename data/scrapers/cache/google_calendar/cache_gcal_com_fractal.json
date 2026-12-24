@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_40247bc5",
-      "name": "NYC Tech Meet",
-      "type": "tech",
-      "locationId": "loc_fractal",
-      "communityId": "com_fractal",
-      "description": "NYC Tech Meet",
-      "startDate": "2026-12-23T23:00:00Z",
-      "endDate": "2026-12-24T00:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-3255cb2f.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/1n7y88pe",
-        "original_event_id": "_clr78b9md4s7ccbicsqker1nb95jglq0clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Cleopatra J",
-          "website": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "Fractal Tech",
-          "address": "111 Conselyea St, Brooklyn, NY 11211",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Cleopatra J",
-          "url": "https://luma.com/user/usr-jvOjpEHAeZZFz74",
-          "image": "https://cdn.lu.ma/avatars-default/avatar_38.png",
-          "type": "Person"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjltZDRzN2NjYmljc3FrZXIxbmI5NWpnbHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_3bdd35fc",
       "name": "Video & Film Creators IRL (S2E12)",
       "type": "tech",
@@ -3613,5 +3559,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-23T15:27:05.148009"
+  "timestamp": "2026-12-24T15:22:28.309980"
 }

@@ -319,59 +319,6 @@
       }
     },
     {
-      "id": "evt_gcal_com_nyc_resistor_2a4d6afb",
-      "name": "HOLD: Repair Event (Maurice)",
-      "type": "hackerspace",
-      "locationId": "loc_nyc_resistor",
-      "communityId": "com_nyc_resistor",
-      "description": "",
-      "startDate": "2027-01-02T14:00:00-05:00",
-      "endDate": "2027-01-02T17:00:00-05:00",
-      "category": [
-        "hackerspace",
-        "maker",
-        "hardware",
-        "electronics",
-        "laser cutting",
-        "3d printing",
-        "microcontrollers",
-        "robotics"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": null,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://www.google.com/calendar/event?eid=N2tmMGN0YWRtYzc4YmYyNWNoMGNtdjc2cXNfMjAyNzAxMDJUMTkwMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn",
-        "original_event_id": "7kf0ctadmc78bf25ch0cmv76qs_20270102T190000Z",
-        "organizer": {
-          "name": "NYCResistor",
-          "website": "",
-          "instagram": "",
-          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": false,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=N2tmMGN0YWRtYzc4YmYyNWNoMGNtdjc2cXNfMjAyNzAxMDJUMTkwMDAwWiBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn"
-      }
-    },
-    {
       "id": "evt_gcal_com_nyc_resistor_cc4c5e06",
       "name": "REPAIR CAFE | NYC RESISTOR",
       "type": "hackerspace",
@@ -793,6 +740,59 @@
         "luma_source": false,
         "luma_host": null,
         "google_calendar_link": "https://www.google.com/calendar/event?eid=NjVpamlwOWdjY3IzMmJiNDcwb200YjlrNmRpNjhiOW9jNWo2Y2I5bjcwcjNjZTlpY2xqNjRkYjE3MCBwMm0yYXY5ZGhyaDRuMXViN2psc2M2OHM3b0Bn"
+      }
+    },
+    {
+      "id": "evt_gcal_com_nyc_resistor_bdf3e8e2",
+      "name": "Simple Pneumatics: An intro to air-powered projects with Arduino",
+      "type": "hackerspace",
+      "locationId": "loc_nyc_resistor",
+      "communityId": "com_nyc_resistor",
+      "description": "RSVP https://www.eventbrite.com/e/simple-pneumatics-an-intro-to-air-powered-projects-with-arduino-tickets-2007770782458\n\nLearn the basics of programming pumps and valves to control positive pressure, vacuum &amp; ambient air.Simple programmable pneumatics can be a convenient method to control inflatable projects/soft robotics, add a new mode of sensing, include quick/powerful linear actuation, and more. By learning to manipulate balloons by Arduino on the Programmable Air board, we will cover:\nUsing pumps and valvesWorking with positive pressure, vacuum &amp; ambient airAir Flow vs Air PressureBasics of rate of exchangeWorking with an onboard air pressure sensorAdding an external sensor to your projectDIY Pressurized airThis will be a 5 hour workshop with one 30 minute break.\nWho is this class for:\nPeople who already have some experience with coding in Arduino, can bring a laptop with the Arduino IDE installed, who are curious about the potential of building air powered projects.\nProgrammable Air:\nProgrammable-Air is a hardware kit that allows makers to control air. It was developed by Amitabh Shrivastava under the guidance of Kari Love at ITP, NYU.\nProgrammable-Air was built to control inflatable soft robots, but it has since been used to make everything from an air spray gun and pick and place tools, to breathing balloon sculptures and Halloween props.\nThe guiding principle behind Programmable-Air is cost effectiveness, portability and ease of use. And it is completely open source(OSHWA UID #US000159)\nWhile we will be learning on Programmable Air, learning the basics of pneumatics will also support working with air if you intend to build your own hardware. There is no take-home hardware from the class, but Amitabh will make units available to purchase if after working with them you decide you\u2019d like to own your own.\nThe instructors:\nAmitabh Shrivastava's life long pursuit has been to become a one person army to convert any hardware project idea into a prototype as fast as humanly possible. \"Make Stuff Today, Everyday\" is overriding driving principle. Amitabh is a proponent for Open Source Hardware and free sharing of all that is known. They are an active participant in various communities like Hackster, HackADay, Instructables, NY Hardware Startup Meetup, and OSHWA.\nKari Love teaches soft robotics at NYU-ITP in Brooklyn, NY. She is a consultant for soft goods innovation design, a Broadway and puppet costumer, a former NASA spacesuit contractor, and co-author of the book Make: Soft Robotics. She has been teaching students to work with Programmable Air ever since Amitabh developed.\nThere are 2 spots reserved for students who cannot access the class at the full price, so please make use of one of these need-based tickets if that is your situation. Checkout Code: AIR-ACCESSTIX\nThis is a masks optional workshop.\nWe are a proactively inclusive space, and prioritize creating opportunities for the whole community to engage with our events, across all identities of race, creed, ethnicity, age, religion, gender, gender identity, sexual orientation, physical appearance, and ability; please read our Code of Conduct to familiarize yourself with our community's values before attending. We are also an 18+ space, and accessibility information can be found here.\nPlease note that refunds must be requested 24 hours in advance. If you have any questions, please email classes@nycresistor.com.\n",
+      "startDate": "2027-01-09T13:00:00-05:00",
+      "endDate": "2027-01-09T18:00:00-05:00",
+      "category": [
+        "hackerspace",
+        "maker",
+        "hardware",
+        "electronics",
+        "laser cutting",
+        "3d printing",
+        "microcontrollers",
+        "robotics"
+      ],
+      "price": {
+        "amount": 0,
+        "type": "Free",
+        "currency": "USD",
+        "details": ""
+      },
+      "capacity": null,
+      "registrationRequired": true,
+      "tags": [],
+      "image": "",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://www.eventbrite.com/e/simple-pneumatics-an-intro-to-air-powered-projects-with-arduino-tickets-2007770782458",
+        "original_event_id": "38ta86g3ak9u4djc90nci9r1tk",
+        "organizer": {
+          "name": "NYCResistor",
+          "website": "",
+          "instagram": "",
+          "email": "p2m2av9dhrh4n1ub7jlsc68s7o@group.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "NYC Resistor\n87 Third Avenue\nBrooklyn, NY 11217",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": false,
+        "luma_host": null,
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=Mzh0YTg2ZzNhazl1NGRqYzkwbmNpOXIxdGsgcDJtMmF2OWRocmg0bjF1YjdqbHNjNjhzN29AZw"
       }
     },
     {
@@ -3923,5 +3923,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-23T15:27:05.767566"
+  "timestamp": "2026-12-24T15:22:28.911562"
 }
