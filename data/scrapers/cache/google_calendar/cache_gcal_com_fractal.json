@@ -1,55 +1,6 @@
 {
   "events": [
     {
-      "id": "evt_gcal_com_fractal_3bdd35fc",
-      "name": "Video & Film Creators IRL (S2E12)",
-      "type": "tech",
-      "locationId": "",
-      "communityId": "com_fractal",
-      "description": "Find more information on https://luma.com/nyc-tech",
-      "startDate": "2026-12-28T23:00:00Z",
-      "endDate": "2026-12-29T01:30:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0,
-        "type": "Free",
-        "currency": "USD",
-        "details": ""
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/nyc-tech",
-        "original_event_id": "_cdgmopbm5l1kqoi665ikss3hctom8e2q6p06atj5dpq76bjcekn6qo8",
-        "organizer": {
-          "name": "Fractal Campus NYC",
-          "website": "",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "https://partiful.com/e/FhIgSoWbjuUmE9nHkJsd?c=iiSxLZq8",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": null,
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2NkZ21vcGJtNWwxa3FvaTY2NWlrc3MzaGN0b204ZTJxNnAwNmF0ajVkcHE3NmJqY2VrbjZxbzggdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_3ff62bf9",
       "name": "fractal brunch",
       "type": "tech",
@@ -1802,60 +1753,6 @@
       }
     },
     {
-      "id": "evt_gcal_com_fractal_d1782e64",
-      "name": "Jhana NYC Meditation",
-      "type": "tech",
-      "locationId": "",
-      "communityId": "com_fractal",
-      "description": "This is a social event hosted for jhana meditators and those who are curious about jhana meditation. During the meeting we will meditate but there will be no instruction; you're welcome to meditate however you like or to sit quietly for an hour.\n\nThere are a few meditation cushions but not enough for everyone.  Please bring whatever you need to make yourself comfortable.  We will be meeting in The Lounge.\nDIRECTIONS\nThere are two grey doors at the address. Enter the one on the RIGHT (to the right of Savino's Quality Pasta) and proceed straight up the stairs to the second floor.",
-      "startDate": "2027-02-07T19:00:00Z",
-      "endDate": "2027-02-07T23:00:00Z",
-      "category": [
-        "tech",
-        "startup",
-        "innovation",
-        "education"
-      ],
-      "price": {
-        "amount": 0.0,
-        "type": "Free",
-        "currency": "USD",
-        "details": "General Admission"
-      },
-      "capacity": null,
-      "registrationRequired": false,
-      "tags": [],
-      "image": "events/luma-event-39b7587a.jpg",
-      "status": "upcoming",
-      "metadata": {
-        "source": "Google Calendar",
-        "source_url": "https://luma.com/3sj5f4km",
-        "original_event_id": "_clr78bbq8lh6kubpah8msq2eb4qjei20clr6arjkecn6ot9edlgg",
-        "organizer": {
-          "name": "Jhana.NYC",
-          "website": "https://luma.com/calendar/cal-Hl2i5yr1fumfqWY",
-          "instagram": "",
-          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
-        },
-        "venue": {
-          "name": "",
-          "address": "111 Conselyea St\n111 Conselyea St, Brooklyn, New York",
-          "type": "Offline"
-        },
-        "speakers": [],
-        "social_links": [],
-        "featured": false,
-        "luma_source": true,
-        "luma_host": {
-          "name": "Jhana.NYC",
-          "url": "https://luma.com/calendar/cal-Hl2i5yr1fumfqWY",
-          "image": "https://images.lumacdn.com/uploads/6d/165fb0da-7792-4255-ab8b-e75bc6c1bf4d.jpg",
-          "type": "Organization"
-        },
-        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJxOGxoNmt1YnBhaDhtc3EyZWI0cWplaTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
-      }
-    },
-    {
       "id": "evt_gcal_com_fractal_7f4e6948",
       "name": "Foundations of New York",
       "type": "tech",
@@ -2383,6 +2280,60 @@
           "type": "Organization"
         },
         "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmIyZjlqajBsanFkOXFsZWwzaGUxZ21hcTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_d1782e64",
+      "name": "Jhana NYC Meditation",
+      "type": "tech",
+      "locationId": "",
+      "communityId": "com_fractal",
+      "description": "This is a social event hosted for jhana meditators and those who are curious about jhana meditation. During the meeting we will meditate but there will be no instruction; you're welcome to meditate however you like or to sit quietly for an hour.\n\nThere are a few meditation cushions but not enough for everyone.  Please bring whatever you need to make yourself comfortable.  We will be meeting in The Lounge.\nDIRECTIONS\nThere are two grey doors at the address. Enter the one on the RIGHT (to the right of Savino's Quality Pasta) and proceed straight up the stairs to the second floor.",
+      "startDate": "2027-02-21T19:00:00Z",
+      "endDate": "2027-02-21T23:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-39b7587a.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/3sj5f4km",
+        "original_event_id": "_clr78bbq8lh6kubpah8msq2eb4qjei20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Jhana.NYC",
+          "website": "https://luma.com/calendar/cal-Hl2i5yr1fumfqWY",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "",
+          "address": "111 Conselyea St\n111 Conselyea St, Brooklyn, New York",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Jhana.NYC",
+          "url": "https://luma.com/calendar/cal-Hl2i5yr1fumfqWY",
+          "image": "https://images.lumacdn.com/uploads/6d/165fb0da-7792-4255-ab8b-e75bc6c1bf4d.jpg",
+          "type": "Organization"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmJxOGxoNmt1YnBhaDhtc3EyZWI0cWplaTIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
       }
     },
     {
@@ -3559,5 +3510,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-26T14:39:45.269291"
+  "timestamp": "2026-12-27T15:02:32.115720"
 }
