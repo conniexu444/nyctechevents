@@ -212,6 +212,114 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_373ddb91",
+      "name": "cozy cafe @ fractal",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Join us for cozy cafe hour @ fractal \u2615\ufe0f happy 2027!!\nThere will be coffee, ambient music, and cozy vibes. come read, write, and cowork with friends. Chatting is recommended in small groups only, like at a cafe. Stickies for intentions and ways to connect will be available.\nthere is a piano and a guitar! if you want to play some ambient music that would be lovely.\npicnic style- pls bring snacks, fruit, baked goods, coffee beans, cider, wine, hot chocolate, chess, tarot, etc.\nfeel free to bring a +1. you don't have to be a fractal member. see you there! \u2728\nhttps://partiful.com/e/glJ3hS7k7EYvcjqcRIvK\n-\ncozy cafe is sponsored by cuties.app\nalso check out fractalaccelerator.com",
+      "startDate": "2027-01-07T19:00:00Z",
+      "endDate": "2027-01-07T22:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-c1cb255b.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/tl6hbqd8",
+        "original_event_id": "_clr78b9m9co42eace1akmlrjcgr64ta0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "christineist",
+          "website": "https://luma.com/user/usr-cvXaB7zRXlvNrfl",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "christineist",
+          "url": "https://luma.com/user/usr-cvXaB7zRXlvNrfl",
+          "image": "https://images.lumacdn.com/uploads/t4/577199bd-5429-429f-8635-83103bce79ca.jpg",
+          "type": "Person"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YjltOWNvNDJlYWNlMWFrbWxyamNncjY0dGEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
+      "id": "evt_gcal_com_fractal_e8320192",
+      "name": "Formalize all the math!",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "How do we build one central library of all mathematics, verified in Lean?\nProve2Me (prove2.me) is one answer: an open library of Lean proofs that anyone can add to. I'll start with a short explanation of how it works and how you can take part in this grand human project.\nThen we'll get to work. Together we'll formalize as many papers and textbooks as we can, including papers from recent conferences like STOC and QIP, and more.\nWe'll end by talking about what's possible now that formalization is cheap.\nFree, with pizza. Bring a laptop.",
+      "startDate": "2027-01-07T23:00:00Z",
+      "endDate": "2027-01-08T01:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-b3c894f6.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/c4ije2o3",
+        "original_event_id": "_clr78bb96hb74pqhaph4mm1o8l830pq0clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Kunal",
+          "website": "https://luma.com/user/usr-MNMcqhVolYAEtij",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Kunal",
+          "url": "https://luma.com/user/usr-MNMcqhVolYAEtij",
+          "image": "https://cdn.lu.ma/avatars-default/avatar_39.png",
+          "type": "Person"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmI5NmhiNzRwcWhhcGg0bW0xbzhsODMwcHEwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_3d94dc73",
       "name": "Foundations of Political Parties",
       "type": "tech",
@@ -3510,5 +3618,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-27T15:02:32.115720"
+  "timestamp": "2026-12-28T18:25:13.183108"
 }
