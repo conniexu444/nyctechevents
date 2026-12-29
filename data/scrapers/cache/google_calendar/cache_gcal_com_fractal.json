@@ -320,6 +320,60 @@
       }
     },
     {
+      "id": "evt_gcal_com_fractal_a57a2119",
+      "name": "Brave New Worlds: Speculative Worldbuilding Presentations",
+      "type": "tech",
+      "locationId": "loc_fractal",
+      "communityId": "com_fractal",
+      "description": "Final presentations for the fall 2026 cohort of the speculative worldbuilding course at FractalU! All are welcome to come experience the fictional worlds we've created!\nApplication for the winter 2027 class here: https://forms.gle/CTogHXMLJcUCnhpb6\nMore info: this interdisciplinary seminar explores how fictional worlds operate as structured models of society, drawing on speculative fiction, history, anthropology, and political theory. Students analyze how environments, institutions, culture, memory, and technology shape social order, while building a single evolving fictional world across the semester. The course culminates in a cohesive \"world dossier\" integrating these elements into a fully realized speculative society that can be used as a platform for creative projects.",
+      "startDate": "2027-01-08T23:00:00Z",
+      "endDate": "2027-01-09T01:00:00Z",
+      "category": [
+        "tech",
+        "startup",
+        "innovation",
+        "education"
+      ],
+      "price": {
+        "amount": 0.0,
+        "type": "Free",
+        "currency": "USD",
+        "details": "General Admission"
+      },
+      "capacity": null,
+      "registrationRequired": false,
+      "tags": [],
+      "image": "events/luma-event-c126e4e9.jpg",
+      "status": "upcoming",
+      "metadata": {
+        "source": "Google Calendar",
+        "source_url": "https://luma.com/zzid7j88",
+        "original_event_id": "_clr78ba6f4p3ipppckr6mdqbc9bl6t20clr6arjkecn6ot9edlgg",
+        "organizer": {
+          "name": "Sarah",
+          "website": "https://luma.com/user/usr-jImy8pXPdoV9Rs4",
+          "instagram": "",
+          "email": "t3v2rsoufffl206jh102tva3jeekfgme@import.calendar.google.com"
+        },
+        "venue": {
+          "name": "Fractal Tech",
+          "address": "111 Conselyea St, Brooklyn, NY 11211",
+          "type": "Offline"
+        },
+        "speakers": [],
+        "social_links": [],
+        "featured": false,
+        "luma_source": true,
+        "luma_host": {
+          "name": "Sarah",
+          "url": "https://luma.com/user/usr-jImy8pXPdoV9Rs4",
+          "image": "https://images.lumacdn.com/uploads/r0/ec2a4233-729c-41b8-9dcf-0cf634c09153.jpg",
+          "type": "Person"
+        },
+        "google_calendar_link": "https://www.google.com/calendar/event?eid=X2Nscjc4YmE2ZjRwM2lwcHBja3I2bWRxYmM5Ymw2dDIwY2xyNmFyamtlY242b3Q5ZWRsZ2cgdDN2MnJzb3VmZmZsMjA2amgxMDJ0dmEzamVla2ZnbWVAaQ"
+      }
+    },
+    {
       "id": "evt_gcal_com_fractal_3d94dc73",
       "name": "Foundations of Political Parties",
       "type": "tech",
@@ -3618,5 +3672,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-28T18:25:13.183108"
+  "timestamp": "2026-12-29T16:11:57.336238"
 }
