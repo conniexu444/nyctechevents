@@ -1408,7 +1408,7 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-347fac21.jpg",
+      "image": "events/luma-event-7e1d8cbf.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -1781,7 +1781,7 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-2a1f8b81.jpg",
+      "image": "events/luma-event-2a414381.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -2046,7 +2046,7 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-9e5b7358.jpg",
+      "image": "events/luma-event-adaab79a.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -2311,7 +2311,7 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-2afbfc30.jpg",
+      "image": "events/luma-event-a4e649ba.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -2630,7 +2630,7 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-b477833c.jpg",
+      "image": "events/luma-event-1dd2dd51.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -2895,7 +2895,7 @@
       "capacity": null,
       "registrationRequired": false,
       "tags": [],
-      "image": "events/luma-event-d2489c8d.jpg",
+      "image": "events/luma-event-883bb8d4.jpg",
       "status": "upcoming",
       "metadata": {
         "source": "Google Calendar",
@@ -3672,5 +3672,5 @@
       }
     }
   ],
-  "timestamp": "2026-12-29T16:11:57.336238"
+  "timestamp": "2026-12-30T15:44:39.263377"
 }
